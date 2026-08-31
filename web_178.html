@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kho Phim - Web 178</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f8fafc; padding: 20px; color: #0f172a; margin: 0; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        .header { background: #1e3a8a; color: white; padding: 15px 20px; border-radius: 8px; margin-bottom: 20px; }
+        .movie-card { background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .movie-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; margin-bottom: 8px; }
+        .movie-title { font-size: 16px; font-weight: bold; color: #1e3a8a; text-decoration: none; }
+        .badge { background: #dbeafe; color: #1e40af; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th, td { border-bottom: 1px solid #e2e8f0; padding: 10px; text-align: left; vertical-align: top; }
+        th { background: #f1f5f9; }
+        .btn-play { background: #ef4444; color: white; text-decoration: none; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold; display: inline-block; }
+        .pagination { display: flex; justify-content: center; align-items: center; gap: 15px; margin: 25px 0; }
+        .btn { padding: 8px 16px; background: #2563eb; color: white; border-radius: 5px; text-decoration: none; font-weight: bold; font-size: 13px; }
+        .current { font-weight: bold; font-size: 14px; color: #475569; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h2 style="margin:0;">📁 KHO PHIM LƯU TRỮ - WEB_178.HTML</h2>
+        <p style="margin:5px 0 0 0; font-size:12px; opacity:0.8;">Đã lấy tiêu đề chuẩn & Gộp đoạn văn bản hoàn chỉnh!</p>
+    </div>
+
+    <div class="pagination"><a href="web_177.html" class="btn">◀ web_177.html</a><span class="current">🌐 WEB 178 / 455</span><a href="web_179.html" class="btn">web_179.html ▶</a></div>
+    
+        
+
+
+
+<div style="margin: 20px auto; text-align: center; background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #e2e8f0;">
+    <input type="text" id="globalSearchInput" placeholder="🔍 Nhập từ khóa để tìm nhanh nội dung thoại..." oninput="filterTable()" style="padding: 10px 15px; width: 60%; border: 2px solid #3b82f6; border-radius: 6px; outline: none; font-size: 16px; background: #fff;">
+</div>
+<script>
+function filterTable() {
+    var input = document.getElementById("globalSearchInput");
+    var filter = input.value.toLowerCase().trim();
+    
+    // Tìm tất cả các bảng trên trang (hoặc các khối dòng)
+    var rows = document.querySelectorAll("table tr");
+    
+    for (var i = 1; i < rows.length; i++) { // Bắt đầu từ 1 để bỏ qua dòng tiêu đề th
+        var row = rows[i];
+        var textContent = row.textContent || row.innerText;
+        
+        if (filter === "" || textContent.toLowerCase().indexOf(filter) > -1) {
+            row.style.display = ""; // Hiển thị nếu khớp hoặc ô tìm kiếm trống
+        } else {
+            row.style.display = "none"; // Ẩn đi nếu không khớp
+        }
+    }
+}
+</script>
+
+<div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=qRfmaZBn80o" target="_blank" class="movie-title">🎬 Có THỊT XAY làm theo cách này ngon chưa từng thấy!</a>
+                <span class="badge">16 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: c,t,x,l,t,c,n,n,c,t,t | Cột 5: ó,h,a,à,h,á,à,g,h,ừ,h</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:03.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">Hello, xin chào tất cả các bạn đã đến với kênh Nấu ăn Ngon TV. Hôm nay mình chia sẻ các một món cực kỳ kết hợp với thịt xay, đó là ớt nhồi chiên giòn. này mình làm dựa trên một món ăn đường phố nổi tiếng của Hàn Quốc nhưng mà Việt hóa lại để hợp với khẩu vị người hơn. Và ớt sừng thì có cái độ cay rất là nhẹ, còn không</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=3s" target="_blank">▶ Xem (3s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:20.640</code></td>
+                <td style="line-height:1.6; font-size:14px;">cay bằng tương ớt nữa. Chúng ta có thể làm để ăn với cơm hoặc làm đểi tiệc thì cũng rất lạ và đặc biệt. lớp vỏ giòn tan luôn. Bây giờ mời các bạn vào bếp với mình nha. Đầu tiên thì đi làm phần nhân trước nhá. Bao gồm 500 g thịt xay, 20 g mọc nhĩ, nửa củ hành tây, một quả trứng gà vài nhánh lá. Riêng với thịt xay</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=20s" target="_blank">▶ Xem (20s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:50.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">thì mình có thể biến tấu đa dạng thành thịt gà hoặc thịt bò đều được. Nửa củ tây mình sẽ cắt và băm nhỏ ra. Vài nhánh hành lá đập dập cái phần gốc đi thái để trộn cùng luôn. Mục nhĩ sau khi đã ngâm nở thì mình rửa sạch cái phần mảng trắng bám bên ngoài và cũng băm nhỏ ra nhé. Bây giờ mình đập vào một quả trứng gà</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=50s" target="_blank">▶ Xem (50s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:35.479</code></td>
+                <td style="line-height:1.6; font-size:14px;">và nêm gia vị luôn nhá. Mình thêm vào một thìa canh nước mắm, nửa hạt nêm, đường, tương cho nó thơm và nhiều tiêu xay nhá. Mình sử dụng khoảng một thìa canh. Cuối cùng thêm vào dầu ăn. Đeo bao tay vào, bóp trộn đều lên. thì mình cũng có thoa một lớp gió ăn mỏng rồi. Bây giờ để đó ướp khoảng tầm 20 phút và sơ chế phần ớt nha.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=95s" target="_blank">▶ Xem (95s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:18.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">Ở Việt Nam thì phổ biến nhất là loại ớt sừng xanh chứ không có được cái khổng lồ như của bên Hàn. Hôm nay mình chuẩn bị là 20 quả. Mình đã rửa sạch và để ráo nước rồi. Lưu ý khi làm món này nên giữ lại cái phần cuống ớt một lát nữa mình cầm nhúng bột sẽ dễ hơn. Tuy nhiên thì nó vẫn có một cái vị cay nhẹ. Nếu ai</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=138s" target="_blank">▶ Xem (138s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:36.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">không ăn được cay thì vẫn lưu ý nha. Bây giờ mình cắt dọc phần thân quả ớt ra. Đó cứ đều từ đầu đến đuôi như vậy hết một lượt. Cái phần hạt bên trong mình loại bỏ đi nhá. Dùng chuôi thìa như thế này này đưa vào và cạo hết đi. Cái quả ớt nó cũng rất là chắc chắn nên không có sợ bị rách hay toạc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=156s" target="_blank">▶ Xem (156s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:06.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">ra đâu. Xong xuôi hết rồi thì mình bắt đầu nhồi thịt nhá. Đây là cái công đoạn mà thích nhất các bạn ạ. Đó, cứ banh rộng cái quả ớt ra như thế này để nhồi cho nó được nhiều. Không biết các bạn có giống mình không? Mình luôn thích những cái công đoạn như là nhồi này, gói hoặc là cuốn chẳng hạn. Mình có thể để cho cái phần thịt nó lồi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=186s" target="_blank">▶ Xem (186s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:27.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">lên một chút như thế này cũng được, càng ngon. Nhớ là phải nhồi thịt đều từ đầu xuống đuôi để không bị đoạn nào bị rỗng nha. Phần nhân vẫn còn dư một chút như thế này thì mình cất đi làm việc khác. vỏ bột sử dụng một loại đó chính chiên giòn nha các bạn. Đây là bột đã nêm sẵn gia vị của mezan. có thể dùng loại nào cũng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=207s" target="_blank">▶ Xem (207s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:56.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">được. Nếu là loại bột chưa được nêm gia vị thì các bạn hãy vào một chút muối tiêu nhé. Phần bột ướt này mình chuẩn bị 150 g để ra một cái đĩa nông để dễ nhúng hơn. Phần bột khô cũng sử dụng là 150 cho vào một thố sâu khi tẩm không bị bắn ra ngoài. Để pha bột ướt thì mình sử dụng là nước đá lạnh nhá. Như vậy khi chiên lên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=236s" target="_blank">▶ Xem (236s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:16.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">bột sẽ giòn hơn. Các bạn cứ đổ từ từ vào cho tới khi nào đạt được cái độ lỏng như trong video là ok. Đó, vậy nha. Đặc hơn hoặc loãng một chút cũng không sao cả. Trước khi các bạn nhúng bột thì chuẩn bị sẵn một chảo dầu đun nóng bên cạnh nha. Và dĩ nhiên rồi món này sẽ cần nhiều một chút. Trên lần một mình để mức lửa</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=256s" target="_blank">▶ Xem (256s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:46.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">trung bình nhá. Rồi bây giờ thì trước tiên mình tẩm bột khô trước, cho vài quả ớt vào và sóc lăn đều lên. Tiếp theo sang nhúng bột ướt. Đó, khi mình để cái cuống như thế này thì cầm nhúng rất là dễ. Sau đó thả luôn vào chảo dầu đang sôi. nhỏ như này mình chỉ chiên được ba trái một lần thôi. Nhớ hớt bỏ các cái bột thừa để tránh bị</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=286s" target="_blank">▶ Xem (286s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:24.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">cháy nhá. Mình chiên chân lửa vừa đâu đó khoảng tầm 5 6 phút cho tới khi lên màu vàng đẹp như vậy thì vớt ra. Mình sẽ chiên hết lần một. Sau đó mình tẩm lại lớp bột nữa và thứ hai để tạo cái độ giòn xốp vỏ xù xì hơn. Đó, mới chiên lần một thôi mà cũng đã rất là giòn rồi. Cái phần bột ướt này thì vẫn còn nhưng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=324s" target="_blank">▶ Xem (324s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:55.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">mà nó bị lẩn vẩn mấy cái thịt xay ý nên là mình sẽ tận dụng nốt phần bột khô. Đổ nước vào để nhúng chiên lần hai nha. Vẫn cứ thêm cho tới khi đạt được cái độ lỏng sệt là được, không cần phải chờ nguội đâu. Mình nhúng vào và chiên lần hai luôn. lúc này sẽ để bếp với mức lửa lớn nha. tạo lớp vỏ giòn bên ngoài vì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=355s" target="_blank">▶ Xem (355s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:22.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhân cũng đã chín rồi. Do là dầu bị cạn bớt nên là cho vào chiên mình cũng phải xoay đều luôn như thế này. Lần hai thì khá là nhanh. Đâu đó khoảng tầm 2 phút cho tới khi lên màu vàng ruộng như này được nha. Đó, nhìn ngon quá trời luôn. Vậy là mình đã chia sẻ xong cách làm món ớt nhồi thịt chiên siêu giòn.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=382s" target="_blank">▶ Xem (382s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:53.479</code></td>
+                <td style="line-height:1.6; font-size:14px;">Đó, lớp vỏ bên ngoài giòn rụm và giòn được rất lâu. trông vậy thôi nhưng mà ăn thì hương vị là ngon và đặc biệt. Do là bao bởi lớp bột nên phần thịt bên trong thì vẫn mềm mọng nước. Kết hợp với mùi thơm của ớt, món này mình ăn chấm kèm tương thì rất là ngon luôn. Còn như người Hàn họ sẽ thường cắt ra thế này.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=413s" target="_blank">▶ Xem (413s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:21.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">Nếu có dịp thì các bạn hãy thử làm nhé. Mình thể để ăn với cơm hoặc đãi tiệc nha. Cảm ơn tất cả các bạn quan tâm theo dõi. Nếu thích thì hãy ủng hộ mình bằng cách like và đăng ký kênh. Tạm biệt và hẹn gặp lại bạn ở những video tiếp theo.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=qRfmaZBn80o&t=441s" target="_blank">▶ Xem (441s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=Ci_SoYlGMtM" target="_blank" class="movie-title">🎬 Tin Bão Số 1: Dự Báo Thời Tiết Hôm Nay Mới Nhất Ngày 2/7 | Dự Báo Thời Tiết 3 Ngày Tới Mới Nhất</a>
+                <span class="badge">18 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: t,b,s,1,d,b,t,t,h,n,m,n,n,2,|,d,b,t,t,3,n,t,m,n | Cột 5: i,ã,ố,:,ự,á,h,i,ô,a,ớ,h,g,/,-,ự,á,h,i,-,g,ớ,ớ,h</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">Quý vị đang theo dõi bản tin dự báo thời tiết hôm nay mùng tháng , Phương Thanh rất vui được đồng hành cùng quý vị. Trước khi bắt đầu chương trình, đừng quên ấn like và đăng ký kênh để luôn cập nhật những bản tin thời tiết mới nhất mỗi ngày. Thưa quý vị, trong ngày hôm nay mưa đang có xu hướng gia tăng ở trên cả ba miền của đất nước. Tại Bắc Bộ thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:18.760</code></td>
+                <td style="line-height:1.6; font-size:14px;">tiếp tục có mưa rào, nhiều nơi và giải rác dông, cục bộ to. Trong khi đó tại Trung thì mưa gia tăng nhiều hơn về thời điểm chiều và tối. Còn tại các tỉnh thành cao nguyên Trung Bộ Nam Bộ thì mưa cũng xuất hiện sớm và gia tăng cả về diện và lượng. Mở đầu bản tin với khu vực Bắc Bộ. Trong ngày hôm nay, Bộ nằm rìa</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=18s" target="_blank">▶ Xem (18s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:40.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">phía Bắc của giải hội tụ nhiệt đới lại kết hợp với vùng gió trên các mực khí quyển cao. Vì vậy mà trong sáng ngày hôm nay toàn khu vực tiếp tục có mưa rào ở nhiều nơi và giải rác dông. Cục bộ to. Riêng khu vực trung du vùng núi phía Bắc có mưa vừa, to, cục bộ nơi rất to. Nhiệt độ đêm và sáng sớm ít thay đổi,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=40s" target="_blank">▶ Xem (40s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:01.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">dao động quanh ngưỡng 23 đến 26 độ. Riêng vùng núi có nơi thấp hơn, thời tiết khá là mát mẻ. Còn mức nhiệt cao nhất trong ngày hôm nay tại miền Bắc sẽ phổ biến từ 30 đến 33 độ. Dự báo trong ngày mùng tháng , mưa dông tại Bắc Bộ có xu hướng giảm và chủ yếu là còn mưa, rào giải rác nơi có dông. Thời gian sẽ tập trung vào</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=61s" target="_blank">▶ Xem (61s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:23.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">đêm và sáng, còn ban ngày thì trời sẽ có nắng. Tuy nhiên nhiều khả năng sang đến ngày mùng 4 tháng mưa dông sẽ có xu hướng gia tăng trở lại. Lui xuống Trung Bộ, gió mùa Tây Nam cũng là tác nhân gây mưa rào và rông tại các tỉnh phía của miền Trung. Đối với khu vực từ Đà Nẵng trở vào đến phần phía đông của các tỉnh Quảng Ngãi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=83s" target="_blank">▶ Xem (83s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:45.399</code></td>
+                <td style="line-height:1.6; font-size:14px;">xuống cho đến Lâm Đồng, cục bộ có nơi mưa to với thời gian mưa chủ yếu là tập trung vào chiều tối và tối. Ban ngày khu vực này vẫn có nắng nhiệt độ cao nhất trong hôm nay sẽ dao động trong khoảng từ 32 đến 35 độ, chỉ cục bộ có nơi cao hơn. khi đó, khu vực phía Bắc của miền Trung từ thành phố Huế trở</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=105s" target="_blank">▶ Xem (105s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:05.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">ra cho đến tỉnh Thanh Hóa chịu tác động của giải hội tụ nhiệt đới nên ban ngày có nắng gián đoạn và cục bộ có nơi có mưa. Đến chiều tối tối nay mưa tăng lên với phạm vi giải rác và to. Nhiệt độ cao nhất trong trưa chiều nay phổ biến khoảng từ 31 đến 34 độ, cục bộ có nơi cao hơn. Dự báo trong các ngày mùng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=125s" target="_blank">▶ Xem (125s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:27.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">đến 4 tháng , kiểu thời tiết ban ngày có nắng, chiều tối và tối xuất hiện mưa rào dông giải rác sẽ tiếp tục duy trì tại các tỉnh thành Trung Bộ. Lưu ý là cục vẫn có khả năng xuất hiện những điểm mưa to. Trong cơn dông thì người dân cần đề phòng lốc, sét và gió giật mạnh. Ở phía Nam, sự xuất hiện của áp thấp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=147s" target="_blank">▶ Xem (147s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:47.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhiệt đới cũng là tác nhân khiến cho gió mùa Tây Nam tiếp tục mạnh lên với cường độ từ trung bình đến mạnh. Vì vậy mà trong ngày hôm nay, mưa dông tại khu vực cao nguyên Trung Bộ cũng như là cả Nam sẽ gia tăng. Nhiệt độ về đêm và sáng sớm duy trì ở mức mát mẻ, dễ chịu với nền nhiệt thấp nhất tại cao</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=167s" target="_blank">▶ Xem (167s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:07.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">nguyên Trung Bộ khoảng từ 20 đến 23 độ. Còn Nam nhiệt trong 24 27 ngày hôm nay, sáng cho trưa, cả hai khu vực vẫn có những khoảng thời gian tạnh ráo, nắng gián đoạn xen kẽ với nhiều mây. Đến chiều và tối thì mưa sẽ xuất hiện lan rộng khắp Nam Bộ cũng như là khu vực cao nguyên Trung Bộ. Diện mưa đạt mức nhiều nơi và giải rác</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=187s" target="_blank">▶ Xem (187s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:30.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">có dông, cường độ phổ biến mưa vừa, cục bộ nơi to đến rất to và thể kèm theo với dông mạnh. Trong cơ dông có khả năng xảy ra lốc, sét gió giật mạnh. Nhiệt độ cao nhất ngày tại ngôn Trung Bộ dao động khoảng từ 29 đến 32 độ, còn Nam phổ biến trong 30 33 độ. Riêng một số nơi ở miền Tây Bộ mưa sẽ đến sớm hơn nên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=210s" target="_blank">▶ Xem (210s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:52.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhiệt độ thấp hơn. Dự báo trong hai ngày tiếp theo, gió mùa Tây Nam vẫn duy trì cường độ từ trung bình cho đến mạnh nên khu vực cao nguyên Bộ và cả Nam Bộ tiếp tục có mưa, phổ biến mưa vừa giải giác có dông. Nhiệt độ nơi to vào chiều tối. cao nhất trong ngày tại khu vực nguyên sẽ không vượt quá 31 độ, còn Nam Bộ phổ biến 33 độ.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=232s" target="_blank">▶ Xem (232s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:19.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">Chuyển sang thông tin thời tiết biển với diễn biến về áp thấp nhiệt đới đang hoạt động ở trên Đông. Trong sáng ngày hôm nay, áp thấp nhiệt sẽ tiếp tục di chuyển theo hướng tây tây bắc với tốc độ khoảng 15 đến 20 km/h và có khả năng mạnh lên thành bão. Cơn bão số ảnh hưởng đến nước ta trong mùa lũ năm nay. 1300 chiều nay, vị trí tâm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=259s" target="_blank">▶ Xem (259s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:40.840</code></td>
+                <td style="line-height:1.6; font-size:14px;">số 1 ở vào khoảng 16,2 độ vị Bắc, 114,2 kinh đông trên vùng biển phía nam khu vực Đông, cách đặc Hoàng Sa khoảng 290 km về nam, cường độ mạnh cấp 8, giật cấp 10. Dự báo sang đến ngày mai mùng tháng bão sẽ di chuyển chủ yếu theo hướng Tây Bắc, mỗi giờ đi được khoảng 15 đến 20 km và tiếp tục có khả năng mạnh thêm. 13</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=280s" target="_blank">▶ Xem (280s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:07.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngày mùng tháng , vị trí tâm bão ở vào khoảng 18,2 độ Bắc, 111,2 độ kinh đông trên vùng biển phía đông nam đảo Hải Nam, Trung Quốc. Cường có thể đạt cấp 8 đến cấp 9 giật cấp 12, sau đó bão khả năng di chuyển vào vịnh Bắc Bộ. Do ảnh hưởng của áp thấp nhiệt đới là bão số 1, khu vực và giữa biển Đông bao gồm đặc Hoàng Sa, có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=307s" target="_blank">▶ Xem (307s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:30.600</code></td>
+                <td style="line-height:1.6; font-size:14px;">gió mạnh cấp sáu đến cấp 7, giật cấp 9 10. Riêng vùng gần tâm bão đi qua mạnh 8 đến 9, 11 cấp 12, biển động mạnh, sóng biển cao từ 4 5 m. Đối với vùng Khánh Hòa trở vào đến Cà Mau phía tây khu vực nam Đông bao gồm vùng đặc Trường Sa có gió mạnh cấp sáu, giật 7 đến tá8 biển động, sóng cao từ 2 3 m. Ngoài ra tại khu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=330s" target="_blank">▶ Xem (330s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:02.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">vực vịnh Bắc Bộ, vùng biển phía đông nam khu Đông, khu giữa và của bao gồm đặc Trường Sa, vùng biển từ Lâm Đồng đến Cà Mau, Cà Mau An Giang và vịnh Thái Lan có mưa rào dông giải rác. Trong khả năng xảy ra lốc xoáy, gió giật mạnh cấp 7 đến cấp 8, sóng biển cao trên 1,5 m. Tàu thuyền hoạt động trong các vùng nguy hiểm nói đều có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=362s" target="_blank">▶ Xem (362s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:26.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">khả năng chịu tác động của dông, lốc, gió mạnh và sóng lớn. Vừa rồi là những thông tin thời tiết đáng chú ý trong ngày hôm nay. Nếu thấy hữu ích, quý vị hãy ấn like và đăng ký kênh để ủng hộ những người làm chương trình. Xin kính chào và hẹn gặp lại trong các bản tin tiếp theo.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=Ci_SoYlGMtM&t=386s" target="_blank">▶ Xem (386s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=THcawPpVXlY" target="_blank" class="movie-title">🎬 Phụ Nữ Muốn Khỏe Đẹp Khi Tắm Chỉ Cần Cọ Thật Sạch 3 Chỗ Này Tốt Cho Sức Khỏe, Kéo Dài Tuổi Thọ</a>
+                <span class="badge">25 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: p,n,m,k,đ,k,t,c,c,c,t,s,3,c,n,t,c,s,k,k,d,t,t | Cột 5: h,ữ,u,h,ẹ,h,ắ,h,ầ,ọ,h,ạ,-,h,à,ố,h,ứ,h,é,à,u,h</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">anh đi học Trung Quốc cho rằng trên các kênh mặt cơ thể con người có 381 vị hàng ngày chỉ cần nhẹ nhàng xoa bóp bấm huyệt các này bạn sẽ cảm nhận được tác dụng rất tốt cho sức khỏe đặc biệt là với phụ nữ Nếu thường xuyên chú ý làm tại mesa ba bộ phận sau đây sẽ Cải thiện sức khỏe có thể giúp kéo dài tuổi thọ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:27.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">chị em thường rất là khách rãi trong định vệ sinh thân thể nhưng cũng có thể lại không biết đến ba vị trí quan trọng này trên cơ của mình đâu cùng lắng nghe để trồng khắp thể thật tốt nhé Phụ nữ muốn vừa khỏe vừa đẹp khi tắm chỉ cần có thật sạch 3 chỗ này cho sức khỏe lại kéo dài tuổi thọ việc sử của chị em phụ nữ không chỉ làm sạch</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=27s" target="_blank">▶ Xem (27s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:53.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">cơ thể mà còn giúp cơ thể giảm đi sự phát triển của vi khuẩn Tuy nhiên nhiều người phụ nữ ở trên cơ thể mình có 3 vị trí rất quan trọng nếu thực du lịch làm sạch thì có thể đạt thông các huyệt đạo tốt cho cơ và kéo dài được tuổi thọ trông Nghi rằng trên tĩnh mạch cơ thể con người có 360 huyệt vị hàng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=53s" target="_blank">▶ Xem (53s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:15.939</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngày chỉ cần nhẹ nhàng xoa bóp bấm huyệt các vị này bạn sẽ cảm nhận được tác dụng rất tốt đối với sức khỏe vì vậy mỗi khi tắm phụ nữ Nếu thường xuyên chú ý làm sạch massage 3 bộ phận này sẽ góp phần cải thiện sức khỏe giúp nâng cao kéo dài tuổi thọ một hố tam giác ở tay theo y học Trung Quốc cố trên nếu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=75s" target="_blank">▶ Xem (75s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:40.750</code></td>
+                <td style="line-height:1.6; font-size:14px;">được tác động thường xuyên rất có lợi cho sức khỏe vị trí của Tam sát là phần đỉnh vành tai giữa ở nước Mỹ và cờ đội lân làm sạch tay chỗ phụ nữ dễ dàng bỏ qua nhất bình thường chỉ khi nào lấy ráy tai kiểu mới nghĩ tới tay Tuy nhiên rất ít người biết rằng tắm đ khi massage cũ tam giác có thể hiểu tiết</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=100s" target="_blank">▶ Xem (100s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:02.929</code></td>
+                <td style="line-height:1.6; font-size:14px;">các dây thần kinh và não làm giảm đi các triệu chứng suy nhược không có tác dụng hạ huyết áp nhất định đối với người bị cao chúng ta phải biết rằng vấn đề lớn phụ nữ là giấc mộng Đông khó ngủ và những người có chất lượng tốt mới có thể sống thọ sau vậy nên thường xuyên làm sạch vùng hố tăng tác ở tay cũng giúp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=122s" target="_blank">▶ Xem (122s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:25.430</code></td>
+                <td style="line-height:1.6; font-size:14px;">phụ nữ ngủ ngon hơn tuy nhiên Nên nhớ thì massage cũ tam giác động tác nhẹ nhàng chà ngón tay và khối đến khi nóng là được hai vùng nách ra dưới phần hơi Mỏng sao vậy phụ nữ nên dùng khăn để chà xát nhẹ nhàng và rửa sạch với nước trên thực tế vệ sinh vùng nách đúng cách có thể giúp kéo dài tuổi thọ bởi vì với một huyệt</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=145s" target="_blank">▶ Xem (145s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:50.780</code></td>
+                <td style="line-height:1.6; font-size:14px;">đạo rất quan trọng gọi là thật Tuyền theo học cổ truyền trung Quốc Việt động này thông tin thường xuyên massage huyệt đạo cực quyền có thể nâng cao sức khỏe làm giảm nguy cơ mắc bệnh về tim mạch và có não đặc biệt phụ nữ khi tắm dành thời gian trả phát mắt nách nhẹ nhàng cũng có thể giúp cải thiện chất lượng giấc ngủ và giảm đau thắt ngực 3 đầu ngón</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=170s" target="_blank">▶ Xem (170s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:15.420</code></td>
+                <td style="line-height:1.6; font-size:14px;">chân nhiều phụ nữ không biết rằng họ cần phải kỳ rửa thật sạch ngón khi tắm massage ngâm chân hầu hết mọi người đều biết thì nhưng ít ai biết rằng thực sự cần phải massage đầu ngón chân người đều nói bàn chính ở đoạn cuối của các sư thực tế mới là cấp mỗi ngày khi tắm massage đầu ngón chân có thể thúc đẩy tuần hoàn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=195s" target="_blank">▶ Xem (195s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:41.489</code></td>
+                <td style="line-height:1.6; font-size:14px;">máu giữ ấm bàn chân y học Trung Quốc nó rằng massage đầu ngón có thể trì hoãn lão hóa của bàn chân cũng thúc đẩy tiêu giúp cơ loại bỏ phù nề ngoài xa nếu bạn muốn có được sức khỏe mà không tốn tiền cần phải ghi nhớ đó là tự tắm Anh bình thường mọi người sau khi gội đầu bắt đầu rửa mặt và toàn thân</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=221s" target="_blank">▶ Xem (221s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:05.530</code></td>
+                <td style="line-height:1.6; font-size:14px;">thực tế thứ tự tắm Đúng là trước tiên rửa mặt toàn thân cuối cùng mới đến gội đầu đầu ngày vì khi tắm ra khi nóng sẽ kích thích lỗ chân lông Nếu bạn không sử mặt kịp thời thì khiến bụi bẩn xâm nhập vào lỗ chân nên sau rửa mặt cũng sẽ không phải nó còn có thể dẫn tới viêm nang lông trên xuất hiện nhiều mụn da thô ráp và những nếp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=245s" target="_blank">▶ Xem (245s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:29.260</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhăn không khí nóng cũng sẽ kích thích cơ thể thành chất thải trong quá trình trao đổi sau vậy thời gian này sửa phạt là tốt nhất đồng khí nóng cũng thúc đẩy quá trình trao đổi chất của ta và kích thích các huyệt đạo trên cơ thể rất tốt cho tuổi thọ cuối cùng khi cổ đầu hơi nóng đã thích các huyệt đạo vội massage có thể giúp thư</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=269s" target="_blank">▶ Xem (269s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:53.740</code></td>
+                <td style="line-height:1.6; font-size:14px;">giãn có lợi cho việc giảm mệt mỏi cải thiện chất lượng giấc ngủ và nâng cao tuổi thọ ở phụ nữ sau 30 thường phải tìm đến rất nhiều biện pháp làm đẹp khác nhau để giữ gìn vóc dáng và làn da Vì từ Độ tuổi này trở đi quá trình lão hóa diễn ra nhanh chóng khiến do phụ nữ rồi khí tự ti với ngoại hình của mình chị em có thể</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=293s" target="_blank">▶ Xem (293s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:16.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">có những bí quyết riêng để giữ dáng dưỡng da như là sử dụng mỹ phẩm uống thực chức năng tập Gym tập yoga thế nhưng có 3 loại sau đây và nếu phụ nữ tích cực ăn thì chưa đầy 1 tháng sẽ thấy hiệu quả làm đẹp ngay Gặp đất quá tuyệt vời phải không đao tìm được nách nhỏ với chị em ngày sau đây là phụ nữ ăn 3 loại thực phẩm này chỉ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=316s" target="_blank">▶ Xem (316s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:43.580</code></td>
+                <td style="line-height:1.6; font-size:14px;">cần chưa đầy 1 tháng cơ thể sẽ thon gọn giải độc chính là xa nghị bảng trẻ trung hơn đặc biệt sức khỏe tốt hơn phụ nữ đặc đánh người đã sinh con hoặc tuổi tác không còn trẻ cơ thể và ngoại hình có nhiều biến đổi theo chiều hướng xấu đi nếu không biết chăm sóc bảo vệ cơ thể của mình thì rất dễ bị tự ti và từ đó</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=343s" target="_blank">▶ Xem (343s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:05.750</code></td>
+                <td style="line-height:1.6; font-size:14px;">ảnh hưởng nhiều đến chất lượng cuộc sống do đó phụ nữ cần phải biết chọn cho mình những loại thực phẩm tốt để cơ thể có khỏe mạnh da dẻ tươi hồng đặc biệt vóc dáng thon gọn hơn chuyên gia dinh dưỡng khuyên phụ nữ ăn 3 loại thực phẩm chỉ cần chưa để một tháng cơ thể sẽ thon gọn giải độc khiến làm xa mịn màng trẻ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=365s" target="_blank">▶ Xem (365s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:27.020</code></td>
+                <td style="line-height:1.6; font-size:14px;">trung hơn đặc biệt là sức khỏe tốt hơn 1 khoai lang sấy khô khoai lang sấy khô có chứa rất nhiều xenlulozơ và party thể kích thích tiết dịch tiêu hóa phấn kể từ đó có tác dụng nhuận tràng giải độc khoai lang khô cũng chứa vitamin phong phú có lợi cho quá trình chuyển hóa tế bào da tác dụng làm đẹp nhất định xúc giảng hết nhân chưa phạt và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=387s" target="_blank">▶ Xem (387s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:52.620</code></td>
+                <td style="line-height:1.6; font-size:14px;">mờ các nốt ngắm ngoài ra A vitamin D trong khoai lang có tác dụng hỗ trợ miễn dịch và tăng cường sức khỏe các phần dưới sau hệ xương tim mạch thần kinh doanh và tuyến giáp phải hoạch lượng Kali có trong khoai lang chính là chất điện quan trọng giúp kiểm soát nhịp tim và các tín hiệu thần kinh cũng như chất điện li khác Kali đảm nhiệm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=412s" target="_blank">▶ Xem (412s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:15.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhiều chức năng thiết yếu trong đó có thư giãn co thắt cơ giảm cơ giảm sưng bảo vệ và kiểm soát hoạt động của thận khoai lang chứa ít năng lượng dầu chất xơ xúc giảm mỡ máu kinh tạo cảm giác no nên được xem là thực phẩm hàng đầu cho những người muốn giảm cân hay xong về rau dền là loại rau phổ biến có chứa</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=435s" target="_blank">▶ Xem (435s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:38.669</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhiều dinh dưỡng anh tình Có Thể Khống Chế Cơ thể hấp thụ trong các từ sau đó làm giảm hàm lượng cholesterol máu ăn liên tục có mạch hiệu quả hơn nữa trong xanh đền chứa chất xơ rất phong phú thể thức để tiêu hóa và ngăn ngừa tình trạng táo bón rau dền có học lượng sắt Cao cực kỳ lợi cho máu trong cơ thể thường</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=458s" target="_blank">▶ Xem (458s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:01.450</code></td>
+                <td style="line-height:1.6; font-size:14px;">xuyên Ăn rau dền có thể cải thiện lượng hemoglobin và than hoạt bóng giúp lưu máu của bạn một cách tự nhiên Hàm lượng protein trong giao tiền giúp làm giảm Insulin máu giải phóng một hormone có vai trò ngăn chặn cơn đói nghĩa là nó giúp giảm cảm giác thường xuyên hàm lượng chất xơ công suất nên đói có hiệu quả trong việc giảm cân dầu vitamin rau</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=481s" target="_blank">▶ Xem (481s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:27.910</code></td>
+                <td style="line-height:1.6; font-size:14px;">dền tăng cường Collagen có tác dụng như một chất chống Oxy hóa rau không chỉ bao gồm các lợi ích cho sức khỏe mà còn có lẽ chẳng đẹp Hàm lượng vitamin trong rau về giúp cải thiện ở xa nhiều sửa chữa các tế bào chết phát triển mới đồng thời giúp trì hoãn do hóa Ba nhậu ong có mật ong rất giàu chất sắt thể thúc đẩy lưu thông</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=507s" target="_blank">▶ Xem (507s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:53.119</code></td>
+                <td style="line-height:1.6; font-size:14px;">máu của cơ thể và sư trì chức năng bình thường nó nó cũng có làm đẹp da bổ sung nước nên ngứa bị khô rồi cho ta khỏe mạnh giảm sự hình thành nếp nhăn và làm Đảng ra bóng bị bạo hơn và mùa đông phụ nữ thường nhiều ong có thể giúp thanh hoạch bổ máu nhập còn tác dụng đặc biệt đối với những người bị suy nhược thần kinh mất ngủ hay</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=533s" target="_blank">▶ Xem (533s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:17.389</code></td>
+                <td style="line-height:1.6; font-size:14px;">quên và chứng vô sinh ở phụ nữ đi nhậu ong rất tốt đối với người vậy yếu còi xương chậm phát triển thể chất ngoài ra phụ nữ muốn có làn da đẹp và sức khỏe tốt thì cần phải ngủ đủ giấc của việc này cực kỳ quan trọng để duy trì sức khỏe cũng như là đẹp da khiến người phụ nữ tên đi ngủ trước 11</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=557s" target="_blank">▶ Xem (557s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:38.550</code></td>
+                <td style="line-height:1.6; font-size:14px;">giờ tối để giúp làn da phát huy khả năng tự phục hồi ngăn ngừa xỉn màu và trì hoãn lão hóa đồng thời giúp các cơ quan trong thể được nghỉ ngơi hồi phục [âm nhạc] à</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=THcawPpVXlY&t=578s" target="_blank">▶ Xem (578s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=a-kt889hwFY" target="_blank" class="movie-title">🎬 Đàn ông ăn 4 loại thịt này, càng ăn càng sung khỏe, thi nhau rủ mua về ăn</a>
+                <span class="badge">31 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: đ,ô,ă,4,l,t,n,c,ă,c,s,k,t,n,r,m,v,ă | Cột 5: à,n,n,-,o,h,à,à,n,à,u,h,h,h,ủ,u,ề,n</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">ừ ừ em xin kính chào quý vị và các bạn trong sức khỏe của nam giới có ảnh hưởng lớn đến phong độ sự thành công của họ họ tăng cường sức khỏe của thận không chỉ có thể làm cho nam giới tràn đầy năng lượng Cải thiện sức khỏe mà còn làm cho cuộc sống của họ hài hòa Hơn gì để bổ thận đề tài được Cánh mày</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.920</code></td>
+                <td style="line-height:1.6; font-size:14px;">râu quan tâm dưới đây xin gợi ý các bạn 4 loại thịt mà đàn ông nào cũng nên biết giúp bổ thận tráng dương càng ăn càng khỏe mời các bạn cùng tham khảo đàn ông bún loại thịt này sung khỏe thay nhau dù mua về ăn sức khỏe của nam giới mạnh yếu quyết định lớn đến phong độ và sự thành công họ ở hầu hết các lĩnh vực do đó mà đàn mới</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:50.350</code></td>
+                <td style="line-height:1.6; font-size:14px;">được gọi là phái mạnh tăng cường sức khỏe của thận không chỉ có thể làm cho nam giới tràn đầy năng lượng Cải thiện sức khỏe mà còn cuộc sống của họ hài hòa hơn Vì vậy Việc ăn uống bổ thận luôn là đề tài được nam giới bàn tán sôi nổi rỉ tai nhau ăn món này món kia một thì cá chạch trắng thường sinh tinh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=50s" target="_blank">▶ Xem (50s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:16.250</code></td>
+                <td style="line-height:1.6; font-size:14px;">á cá chạch là một trong những món thịt đứng đầu bảng về bổ dương vì ăn này chứa nhiều protein chất lượng cao chất béo vitamin vitamin B1 niacin cũng như sắt Photpho canxi và các nguyên tố lượng cáp cần thiết cho cơ thể con người theo nghiên cứu của Đông thì chạch có vị ngọt tính bình và có tác dụng bổ sung khí nuôi dưỡng thận lợi cho</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=76s" target="_blank">▶ Xem (76s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:42.770</code></td>
+                <td style="line-height:1.6; font-size:14px;">việc sản xuất tinh trùng đồng thời có tác dụng tốt trong tăng cường chức năng tình dục trạch cũng một loại Protein mới giúp khả vận động của tinh trùng đàn ông trưởng thành nên ko Chạy như một loại thuốc bổ giúp tinh trùng di chuyển tốt hơn tăng khả năng thụ thai ô hay thịt lừa Hoàng thay thế bằng kiều như một giai thoại từng nổi tiếng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=102s" target="_blank">▶ Xem (102s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:09.869</code></td>
+                <td style="line-height:1.6; font-size:14px;">trong dân gian trên trời thì có thịt rồng dưới đất lừa nhiều vị ngon đặc biệt của nó mà được lan truyền rộng rãi trong dân gian thịt lừa không chỉ có hương vị thơm ngon đặc biệt mà còn giàu protein ít chất béo và cholesterol nghiên cứu đông y cho thấy thịt lừa có vị ngọt mắt có tác dụng nuôi dưỡng khí bổ máu nuôi âm và điều trị chứng bất lực</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=129s" target="_blank">▶ Xem (129s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:37.250</code></td>
+                <td style="line-height:1.6; font-size:14px;">ở ngoài xa thận lừa cũng tốt cho việc kích thích chức năng hoạt động của Tăng cường cơ bắp và giúp rừng chắc khỏe nó có tác dụng điều hòa tốt đối với chứng bất lực đau vùng thắt lưng và thuyên tắc khó chịu ở đầu gối 3 hàu rất giàu kẽm sắt phốt pho canxi các nguyên tố vi lượng khác cũng như một số lớn protein chất cao</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=157s" target="_blank">▶ Xem (157s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:01.010</code></td>
+                <td style="line-height:1.6; font-size:14px;">đường và các chất dinh dưỡng khác hương vị của hà hơi lạnh mặn có tác dụng nuôi dưỡng âm và kích thích tình dục đồng thời thể tăng cường thận điều hòa các chức năng sản xuất tinh trùng ở nam giới thường xuyên hầu có thể cải thiện chất lượng và cũng giúp tăng cường chức năng tình dục hàu có tác dụng điều hòa tốt đối với tinh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=181s" target="_blank">▶ Xem (181s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:24.540</code></td>
+                <td style="line-height:1.6; font-size:14px;">trùng thiếu thận và chứng bất lực 34 thịt chim cút trứng cút không chỉ là một món ăn đặc biệt ngon mà còn bổ dưỡng tăng cường sức khỏe tổng thể rất tốt các nghiên cứu về dinh đã chỉ ra rằng thì chim cút giàu muối vô cơ lexitin và axit amin cần thiết cho thể con người trứng cút cũng là một chất bổ xung kích thích tình dục tốt đông y cho rằng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=204s" target="_blank">▶ Xem (204s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:50.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">thì chim cút có tác dụng bổ sung dưỡng chất cần thiết cho cả năm cực quan nội tạng mang lại lợi ích tinh trùng bổ máu làm ấm thận và tăng cường dương khí bồi cho quý ông ở ngoài xa Nam giới nhiều thịt chim cút có thể tăng cường cơ bắp khỏe xương và cải thiện chức năng tình dục một cách tuyệt vời bạn thân mến lá ổi cung</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=230s" target="_blank">▶ Xem (230s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:14.230</code></td>
+                <td style="line-height:1.6; font-size:14px;">cấp Oxy và duy trì sự sống cho cơ thể một lá phổi khỏe mạnh sẽ giúp tăng tuần hoàn máu dồi dào năng lượng hơn một cách đơn giản để nhận biết xem của bạn có khỏe hay không Bí mật đó nằm ngay trong bàn tay Dù là nam nữ thì nếu như của bạn có bao biểu hiện dưới đây chắc chắn Phổi đang rất khỏe mạnh đấy</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=254s" target="_blank">▶ Xem (254s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:36.490</code></td>
+                <td style="line-height:1.6; font-size:14px;">Cho dù là nam hay nữ bàn tay có 3 dấu hiệu này chứng tỏ phổi đang rất khỏe thực tế để kiểm tra hoạt động tốt hay không hoàn toàn có thể thông qua những biểu hiện trên bàn tay để xác định nếu như bạn em Có ba này chứng tỏ Phổi của đang rất khỏe mạnh i10 bị tê tay Nếu mắc các bệnh liên quan đến phổi cơ thể sẽ phát ra rất nhiều tín</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=276s" target="_blank">▶ Xem (276s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:02.300</code></td>
+                <td style="line-height:1.6; font-size:14px;">hiệu để thông báo cho bạn nếu không có cảm giác tê 2 tay điều đó chứng tỏ vội của bạn đang hoạt động khá tốt rất nhiều người hay bị tê tay trường hợp này có thể do chức năng phổi đã có dấu hiệu suy giảm duy trì trạng thái khỏe mạnh cho tác dụng tăng cường khả năng hô hấp giúp cơ thể hấp thụ oxy kịp thời và thải ra CO2 đ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=302s" target="_blank">▶ Xem (302s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:26.210</code></td>
+                <td style="line-height:1.6; font-size:14px;">ở trong kỳ đó Oxy và máu được cung cấp cho mọi bộ phận trên cơ thể thì tay chân mới có khả năng duy trì hoạt động tự nhiên nếu chức phổi suy giảm nhiều người xu hướng bị tê tay cho sự tuần hoàn máu kém hay không có ngón chân nào bị vòng phồng là hiện tượng tay hai phát triển to hơn này xảy ra rất</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=326s" target="_blank">▶ Xem (326s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:49.970</code></td>
+                <td style="line-height:1.6; font-size:14px;">có thể do cơ thể đang gặp vấn đề về hệ hô hấp bây giờ chức năng phổi suy giảm khiến khả thụ oxy không thường xuyên liên tục gây ra hiện tượng thiếu ở các đầu ngón tay nằm hai đầu của cơ thể nguồn máu cung cấp đến thường không đổ Nếu bị thiếu oxy thì các đầu ngón tay sẽ ảnh hưởng từ đó gây ra bệnh mãn tính trong</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=349s" target="_blank">▶ Xem (349s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:14.810</code></td>
+                <td style="line-height:1.6; font-size:14px;">Móng Tay Năm Ngón tay bị phồng ra nếu bạn không xuất hiện hiện tượng này chứng tỏ rằng Phổi của vẫn đang rất khỏe mạnh và đầu ngón tay cái có tính đàn hồi tốt phần các của chúng thường mềm và đặc biệt là đầu ngón tay cái sau khi ấn có thể nhanh chóng đàn hồi trở lại trạng thái ban đầu nhưng nếu bạn thấy tốc độ của ngón tay cái</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=374s" target="_blank">▶ Xem (374s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:41.480</code></td>
+                <td style="line-height:1.6; font-size:14px;">nên rất chậm Thậm chí không có tính đàn hồi thì bạn chú ý hơn bởi vì lượng khí vận chuyển trong phổi không lưu thông thì đâu ngón tay cái rất dễ xảy ra hiện tượng này lý do đó nếu các đầu của bạn vẫn chưa chị khả năng đàn hồi tốt thì chứng tỏ vội đang hoạt động chúng ta cần quan tâm chú ý thường xuyên theo dõi những biến đổi của các bộ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=401s" target="_blank">▶ Xem (401s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:05.370</code></td>
+                <td style="line-height:1.6; font-size:14px;">phận trên cơ thể duy trì chế độ sinh hoạt lành mạnh để bảo vệ hoạt động tốt cho phổi anh như thế cơ thể sẽ khỏe hơn trứng chim cút hay còn gọi là trứng cút được coi món ăn lạ ở nhiều nơi trên thế giới nhưng mà lại sử dụng rất phổ biến trong y học Trung Quốc để điều trị các bệnh khác nhau những quả trứng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=425s" target="_blank">▶ Xem (425s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:26.070</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhỏ bôi dưỡng này là sản phẩm của chim cút một loài có kích thước trung bình được tìm thấy ở nhiều nơi ở châu Âu và Á bồi dưỡng gấp 34 lần trứng gà chương trình cốt mang lại nhiều lợi ích cho sức khỏe và sắc đẹp Tuy nhiên thì có 3 nhóm người dưới đây Tốt nhất là không nên ăn món này bổ dưỡng gấp đến 4 lần</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=446s" target="_blank">▶ Xem (446s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:46.290</code></td>
+                <td style="line-height:1.6; font-size:14px;">so với trứng gà 1 trứng cút có nhiều lợi ích cho sức khỏe và sắc đẹp nhưng 3 nhóm người tốt nhất không nên ăn trứng chim cút cút được coi là món lạ ở một số nơi trên thế giới nhưng lại được sử dụng rất phổ biến trong y học Trung Quốc để điều trị các bệnh khác nhau những quả trứng nhỏ bổ dưỡng này là</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=466s" target="_blank">▶ Xem (466s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:06.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">sản phẩm của chim cút chim có kích thước trung bình được tìm thấy nhiều ở châu Âu và top 10 lợi ích cho sức khỏe sắc đẹp của trứng cút một có thể giúp điều trị rối loạn hô hấp nghiên cứu được công bố trên food Dragon và dinh dưỡng cho thấy bổ sung chế độ ăn uống với trứng cút có hiệu quả trong việc làm giảm các</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=486s" target="_blank">▶ Xem (486s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:31.690</code></td>
+                <td style="line-height:1.6; font-size:14px;">triệu chứng viêm mũi dị ứng hay có thể làm giảm nguy cơ thiếu máu sắt là một thành phần cấu trúc quan trọng của các tế bào hồng cầu chúng ta mang oxy đến tất cả cơ thể thiếu sắt có gây máu trứng cút là một nguồn giàu chất do đó nên bổ sung cả trong chế độ ăn uống của bạn có thể cải thiện hệ thống tuần</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=511s" target="_blank">▶ Xem (511s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:54.010</code></td>
+                <td style="line-height:1.6; font-size:14px;">hoàn của cơ thể trứng cút có lượng Kali gấp 5 lần so với gà mà là một khoáng chất thiết yếu liên quan đến số chức năng trọng của cơ thể Ừ nó là một thứ thuốc giãn mạch tự nhiên Vì vậy có mở và thư các máu rất tốt điều này giúp giữ huyết áp trong kiểm soát chỉnh tăng và có thể thải độc cho cơ thể</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=534s" target="_blank">▶ Xem (534s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:17.450</code></td>
+                <td style="line-height:1.6; font-size:14px;">trứng cút chứa chất chống Oxy hóa như beta carotene Vitamin D và E lại các gốc tự do có hại độc tố giúp loại bỏ chúng khỏi cơ thể hàm lượng nước trong trứng cút cũng cao Góp phần giúp loại bỏ độc tố thể A4 có cải thiện tầm nhìn trứng rất giàu vitamin vitamin bảo vệ mắt của bạn khỏi sự thoái hóa và giảm nguy cơ đục thủy tinh thể tăng giáp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=557s" target="_blank">▶ Xem (557s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:47.310</code></td>
+                <td style="line-height:1.6; font-size:14px;">năm có thể cải thiện khả năng miễn dịch và tăng cường trao đổi chất trứng cút rất giàu chống Oxy hóa Vitamin B những dinh dưỡng này có thể cải thiện sự trao đổi chất vì chúng tham gia vào các quá trình tế bào khác nhau chẳng hạn như tăng trưởng điều hòa tế ô lê ô sin một loại axit amin rất cần thiết trong việc duy trì hệ thống miễn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=587s" target="_blank">▶ Xem (587s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:11.140</code></td>
+                <td style="line-height:1.6; font-size:14px;">dịch mạnh mẽ cũng được tìm thấy trong trứng trứng cút 6 có thể giúp ngăn ngừa ung thư nồng độ chất chống Oxy hóa cao trong trứng cút giúp loại bỏ độc tố khỏi cơ thể sự hiện diện của chất chống Oxy hóa ở nồng cao có giúp giảm stress sau khi không được kiểm soát các gốc tự do làm tăng nguy cơ đột biến dna và ung</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=611s" target="_blank">▶ Xem (611s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:34.220</code></td>
+                <td style="line-height:1.6; font-size:14px;">thư lòng đỏ trứng cút chứa lecithine lasseter có liên quan đến sửa chữa tế bào và chống lại tổn thương bào trứng cút cũng chứa ev1 coi một chất ung thư ức chế sự phát triển của khối 7 có thể cải thiện sức khỏe làn da như đã nói trứng cút chứa chất chống Oxy hóa những này có thể giúp bảo vệ da khỏi tác hại của ánh nắng mặt</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=634s" target="_blank">▶ Xem (634s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:01.820</code></td>
+                <td style="line-height:1.6; font-size:14px;">trời và chống lại các dấu hiệu lão hóa trứng cút chứa Lysin một loại axit amin giúp sản xuất Collagen Collagen rất cần thiết cho làn da khỏe mạnh vì nó chịu trách nhiệm tính đàn hồi của Do đó trứng cút có thể giúp kiểm soát mụn cá và cải thiện làn da à A8 chất lượng tóc trứng chim cút chứa kẽm sắt stiren axit amin và Vitamin B và có lợi cho và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=661s" target="_blank">▶ Xem (661s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:28.310</code></td>
+                <td style="line-height:1.6; font-size:14px;">da đầu khỏe mạnh ngăn ngừa rụng tóc những chất chống Oxy hóa trong trứng cút có thể giúp kiểm soát các công tự do độc hại tóc và giảm rụng tóc tóc bạc sớm chính có thể giúp điều trị rối loạn tình dục trứng cút được sử dụng trong Y Học Cổ Truyền Trung Quốc để điều trị rối loạn tình dục và cải thiện khả năng sinh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=688s" target="_blank">▶ Xem (688s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:47.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">sản các chất dinh dưỡng trong trứng cút được cho là có lợi cho tuyến tiền liệt Mặc dù nghiên cứu trong lĩnh vực này khan hiếm một được thực hiện trên Chuột mắc bệnh tiểu đường cho thấy lòng đỏ trứng cút có thể giúp sửa chữa tổn thương tinh hoàn i10 giảm trầm cảm trứng chứa các chất dinh dưỡng như taurin và vitamin rất cần thiết cho sức khỏe của</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=707s" target="_blank">▶ Xem (707s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:10.380</code></td>
+                <td style="line-height:1.6; font-size:14px;">não jean rất quan trọng trong việc tổng hợp chất dẫn truyền thần kinh vitamin D có thể có hiệu quả trong giảm các triệu chứng trầm cảm Mặc dù cần nhiều nghiên cứu hơn trong lĩnh vực này à</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=730s" target="_blank">▶ Xem (730s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=a-kt889hwFY" target="_blank" class="movie-title">🎬 Đàn ông ăn 4 loại thịt này, càng ăn càng sung khỏe, thi nhau rủ mua về ăn</a>
+                <span class="badge">21 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: đ,ô,ă,4,l,t,n,c,ă,c,s,k,t,n,r,m,v,ă | Cột 5: à,n,n,-,o,h,à,à,n,à,u,h,h,h,ủ,u,ề,n</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">Yes, yes, I would like to greet you all. Men's health greatly influences their performance and success. Strengthening kidney health not only makes men more energetic and improves their overall health, but also leads to more harmonious life. What eat nourish the kidneys is topic of great interest men. Below, suggest four types meat that every man should know help nourish the kidneys and boost male vitality; the more you eat, the</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:31.840</code></td>
+                <td style="line-height:1.6; font-size:14px;">healthier you become. Please refer to following: men eating vermicelli with this type of meat more vigorous and healthy. Whether you buy them, man's health, whether strong or weak, greatly determines his performance and success most areas. That's why men called the stronger sex. Strengthening kidney health not only makes men more energetic and improves their overall health, but also leads to more harmonious life. Therefore, eating foods that nourish the kidneys is always</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=31s" target="_blank">▶ Xem (31s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:06.310</code></td>
+                <td style="line-height:1.6; font-size:14px;">topic of lively discussion among men, whispering to each other about eating this or that dish. One example white eel, which said to produce sperm. Among the top meats for aphrodisiac properties, this dish contains high-quality protein, fat, vitamin A, vitamin B1, niacin, as well as iron, phosphorus, calcium, and essential trace elements for the human body. According to Traditional Chinese Medicine research, loach has sweet taste and neutral properties, and</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=66s" target="_blank">▶ Xem (66s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:39.860</code></td>
+                <td style="line-height:1.6; font-size:14px;">nourishes the kidneys and is beneficial for sperm production, while also improving sexual function. Loach contains new type of protein that enhances the motility sperm adult men, acting as tonic to improve movement and increase chances of conception. Oh, donkey meat? It's like famous folk tale: "In heaven there is dragon meat, on earth donkey meat." Its unique and delicious flavor has made widely known in folklore. Donkey meat not only delicious</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=99s" target="_blank">▶ Xem (99s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:22.410</code></td>
+                <td style="line-height:1.6; font-size:14px;">but is also rich in protein, low in fat, and cholesterol. Traditional Chinese Medicine research shows that donkey meat has sweet taste and nourishes the blood, replenishes yin, treats impotence. Donkey kidneys are also good for stimulating function, strengthening muscles and making the forest strong. They have good regulating effect impotence, lower back pain, and knee pain. Oysters are rich zinc, iron, phosphorus, calcium, other trace elements, as well as</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=142s" target="_blank">▶ Xem (142s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:59.300</code></td>
+                <td style="line-height:1.6; font-size:14px;">large amount of high-quality protein, sugar, and other nutrients. The slightly cold salty taste of oysters nourishes yin and stimulates libido. They can also enhance kidney nourishment regulate sperm production in men. Regularly eating oysters can improve sperm quality and also enhance sexual function. have good regulating effect sperm deficiency and impotence. Quail meat eggs are not only particularly delicious dish but also nutritious very good for overall health. Nutritional studies have shown that</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=179s" target="_blank">▶ Xem (179s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:38.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">quail meat is rich in inorganic salts, lecithin, and essential amino acids for the human body. Quail eggs are also good aphrodisiac supplement traditional Chinese medicine. Quail meat provides essential nutrients for all five internal organs, benefiting sperm, enriching blood, warming the kidneys, and enhancing male vitality. Men who eat lot of quail meat can strengthen muscles, improve bone health, and significantly enhance sexual function. Dear friends, guava leaves provide oxygen and sustain life in the body.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=218s" target="_blank">▶ Xem (218s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:16.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">Healthy lungs help increase blood circulation, giving the body more energy. simple way to know if your lungs are healthy is right in hands. Whether male or female, if your show following signs, lungs are definitely very healthy. Whether male or female, having these three on your hands indicates very healthy lungs. fact, to check if are functioning well, you can completely determine it through the signs your hands. If are numb... These three indicate</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=256s" target="_blank">▶ Xem (256s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:51.819</code></td>
+                <td style="line-height:1.6; font-size:14px;">your lungs are very healthy. i10 numb hands. If have related diseases... When the lungs reach the body, they send out many signals to inform you. If you don't feel numbness your hands, it means lungs are functioning quite well. Many people frequently experience numbness their hands; this could be due to signs of declining lung function. Maintaining healthy lungs enhances respiratory capacity, helping the body absorb oxygen and expel CO2 effectively.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=291s" target="_blank">▶ Xem (291s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:26.210</code></td>
+                <td style="line-height:1.6; font-size:14px;">Oxygen and blood are supplied to all parts of the body, allowing the hands feet to maintain natural function. If lung declines, many people tend experience numbness their hands due poor blood circulation. Or, if any fingers or toes are missing, or if fingers or become enlarged, this phenomenon likely due to respiratory problems. Decreased lung function causes irregular oxygen absorption, leading deficiency the fingertips, which are located at the ends of the body.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=326s" target="_blank">▶ Xem (326s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:07.190</code></td>
+                <td style="line-height:1.6; font-size:14px;">If the body lacks oxygen, fingertips will be affected. fingers will be affected, leading to chronic diseases. Swelling of the thumb fingernails sign that your lungs are still very healthy and thumb tip is elastic. The tips of fingers usually soft elastic, especially thumb tip. After pressing, the can quickly spring back to its original state. However, if you notice that the elasticity of your thumb becomes very slow or even non-</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=367s" target="_blank">▶ Xem (367s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:43.700</code></td>
+                <td style="line-height:1.6; font-size:14px;">existent, you should pay more attention because if the air transport in lungs is not circulating properly, this phenomenon very likely to occur at thumb tip. Therefore, if your fingertips still have good elasticity, it shows that lungs are functioning well. We need to pay attention to and regularly monitor changes the body parts, maintain healthy lifestyle protect proper functioning of your lungs, and thus the body will be healthier.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=403s" target="_blank">▶ Xem (403s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:14.270</code></td>
+                <td style="line-height:1.6; font-size:14px;">Quail eggs, also known as quail eggs, are considered strange food in many places around the world, but... These small, nutritious quail eggs are widely used in Chinese medicine to treat various diseases. They are product of quail, medium-sized bird found in many parts Europe and Asia. They are 34 times more nutritious than chicken eggs and offer many health beauty benefits. However, there are three groups of people who should ideally avoid</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=434s" target="_blank">▶ Xem (434s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:42.810</code></td>
+                <td style="line-height:1.6; font-size:14px;">eating them. Quail eggs are considered rare food some parts of world but widely used in Chinese medicine to treat various diseases. These small, nutritious eggs are product of quail, medium-sized bird found in many parts Europe and Asia. Top 10 health beauty benefits of quail eggs: one can help treat respiratory disorders. study published in Food Dragon and Nutrition showed that supplementing the diet... Eating quail eggs is effective reducing</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=462s" target="_blank">▶ Xem (462s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:31.690</code></td>
+                <td style="line-height:1.6; font-size:14px;">symptoms of allergic rhinitis and may reduce the risk iron-deficiency anemia. Iron crucial structural component of our red blood cells, carrying oxygen to all the body's cells. Iron deficiency can cause anemia, and quail eggs are rich source of iron. Therefore, including in your diet can improve body's circulatory system. Quail eggs contain five times more potassium than chicken eggs, and potassium is an essential mineral involved in several important bodily functions.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=511s" target="_blank">▶ Xem (511s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:04.610</code></td>
+                <td style="line-height:1.6; font-size:14px;">It's a natural vasodilator, can open and relax blood vessels effectively. This helps keep blood pressure under control and regulate hypertension, can help detoxify the body. Quail eggs contain antioxidants such as beta-carotene, vitamins A, D, and E, which fight harmful free radicals toxins, helping to remove them from the body. high water content quail eggs also contributes to removal of toxins can improve vision. They are rich vitamin A, which</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=544s" target="_blank">▶ Xem (544s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:41.860</code></td>
+                <td style="line-height:1.6; font-size:14px;">protect your eyes from degeneration and reduce the risk of cataracts hyperthyroidism. They can improve immunity and boost metabolism. Quail eggs are rich in antioxidants vitamin B. These nutrients can improve metabolism as they participate in various cellular processes such as growth and regulation. Oleic acid, amino acid essential maintaining strong immune system, is also found quail eggs. Quail eggs can help prevent cancer. The high concentration of antioxidants in quail eggs helps remove toxins from</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=581s" target="_blank">▶ Xem (581s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:21.190</code></td>
+                <td style="line-height:1.6; font-size:14px;">body. presence of antioxidants at high concentrations can help reduce oxidative stress after uncontrolled free radicals increase the risk of DNA mutations and cancer. Quail egg yolks contain lecithin ( lasseter), which is involved cell repair and fighting damage. Quail eggs also contain EV1, considered anti-cancer agent that inhibits the growth of... Number 7: Quail eggs can improve skin health. As mentioned, contain antioxidants. These can help protect skin from sun damage</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=621s" target="_blank">▶ Xem (621s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:01.820</code></td>
+                <td style="line-height:1.6; font-size:14px;">and fight signs of aging. Quail eggs contain lysine, amino acid that helps produce collagen. Collagen is essential for healthy skin because it responsible its elasticity. Therefore, quail eggs can help control acne and improve skin. Number 8: Quail eggs hair quality. contain zinc, iron, styrene, amino acids, and vitamins A, B, and which are beneficial for healthy hair and scalp, preventing loss. The antioxidants quail eggs can help control harmful free radicals. They promote</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=661s" target="_blank">▶ Xem (661s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:34.910</code></td>
+                <td style="line-height:1.6; font-size:14px;">hair growth and reduce hair loss. They can also help treat sexual dysfunction. Quail eggs are used in Traditional Chinese Medicine to sexual dysfunction and improve fertility. The nutrients quail eggs are believed to be beneficial for prostate gland. Although research in this area is scarce, one study was conducted. Studies in diabetic mice have shown that quail egg yolks may help repair testicular damage. eggs reduce depression. Quail contain nutrients such as taurine and</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=694s" target="_blank">▶ Xem (694s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:08.070</code></td>
+                <td style="line-height:1.6; font-size:14px;">vitamin D, which are essential for brain health. is crucial the synthesis of neurotransmitters and may be effective in reducing symptoms of depression. Although more research is needed this area...</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=a-kt889hwFY&t=728s" target="_blank">▶ Xem (728s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=jj3ATuC5MKA" target="_blank" class="movie-title">🎬 Đã tìm ra nguyên nhân khiến hoa hậu Thu Thủy đột quỵ khi đang chạy bộ</a>
+                <span class="badge">24 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: đ,t,r,n,n,k,h,h,t,t,đ,q,k,đ,c,b | Cột 5: ã,ì,a,g,h,h,o,ậ,h,h,ộ,u,h,a,h,ộ</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">Xin kính chào quý vị và các bạn mới gần đây thông tin về sự ra đi đột ngột của hoa hậu Thu Thủy đã khiến cho nhiều người bàng hoàng giật mình mới tuổi 45 còn rất trẻ trung và khỏe mạnh nhưng căn bệnh được bị không báo trước đã ẩm đến lấy lạnh của bất kỳ ai biết hoa hậu Thu Thủy là một người có lối sống rất lành mạnh và chăm tập</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:26.220</code></td>
+                <td style="line-height:1.6; font-size:14px;">thể dục thể thao đều đặn mỗi ngày nhưng vẫn khó tránh khỏi tình trạng đột quỵ bất ngờ dưới đây là nguyên nhân khiến cho sự việc đáng tiếc này xảy ra mà kỳ ai trong chúng ta cũng cần biết để tránh em đã tìm nguyên nhân khiến Hoa hậu Thu Thủy đột quỵ đàn chạy bộ mới gần đây thông tin Nguyễn qua đời ngột ở tuổi 45 được em trai</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=26s" target="_blank">▶ Xem (26s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:50.750</code></td>
+                <td style="line-height:1.6; font-size:14px;">của mình chia sẻ khiến cho nhiều người không khỏi bàng hoàng Nguyễn Thu Thủy sinh năm 1976 tại Hà Nội cô đăng quang Hoa hậu Việt Nam 1994 khi mới 18 tuổi người đẹp này cũng rảnh giải ứng xử hay nhất tại cuộc thi cô từng là giám khảo của Phụ nữ thế kỷ 21 Sau khi đăng quang Thu Thủy có thời gian du học tại Mỹ trở về nước cô</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=50s" target="_blank">▶ Xem (50s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:17.509</code></td>
+                <td style="line-height:1.6; font-size:14px;">không xuất hiện nhiều trong các hoạt động Showbiz thay vào đó cô dành thời gian cho kinh doanh viết sách làm MC Theo như thông tin hoa hậu Thu Thủy bị trụy tim sau khi chạy bộ vào sáng sớm từ trần lúc 4 giờ 30 phút ngày mùng 5 tháng 6 năm 2021 cách đây khi chợ hoa hậu Thu Thủy cũng tưởng cho Thiền trong chương trình mà thường xuyên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=77s" target="_blank">▶ Xem (77s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:42.030</code></td>
+                <td style="line-height:1.6; font-size:14px;">Việt với một câu chuyện truyền cảm hứng đối cô chạy bộ mang lại sức khỏe niềm vui cần bản trong cuộc sống Hoa hậu Thu Thủy từng có nói chương trình mà thường xuyên Việt vào năm 2019 như sau với mỗi km chạy mỗi tiếng đồng hồ nỗ lực tôi sẽ kêu gọi cộng mạng có thể đóng góp tiền gây cho quỹ từ thiện mang lại nụ cười giúp em bé bị</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=102s" target="_blank">▶ Xem (102s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:05.490</code></td>
+                <td style="line-height:1.6; font-size:14px;">sứt môi Chúng tôi sẽ chạy từ 68 cho tới 10 tiếng vì lỗ lực của mỗi người đây là những kế hoạch mà chúng tôi sẽ chinh phục để cự ly lớn hơn trong vòng 1 tháng tới ngoài chạy bộ ra thì Hoa hậu Thu Thủy cũng chăm chỉ tập luyện Yoga ngày nào đều như phát tranh bất chấp thời tiết có giờ làm sao cô hàng say tới mức đã tham gia mu 21 được</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=125s" target="_blank">▶ Xem (125s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:30.870</code></td>
+                <td style="line-height:1.6; font-size:14px;">gọi là một chiến dịch giúp nâng cao ý thức tập luyện xây dựng thói quen sống lành mạnh cho cộng đồng người dân Việt Nam của tập đoàn TNG Asia đến lần thứ ba Chạy bộ hay là yoga đều những thói quen chăm sóc sức khỏe giữ gián đồng thời có thể hướng đến một lối sống lành mạnh thế dừng việc tập luyện quá sức nhất trong thời</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=150s" target="_blank">▶ Xem (150s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:52.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">tiết nóng bức chéo dài như hiện nay lại không phải là một lựa chọn lành mạnh thì mà chăm sóc sức khỏe thậm chí đây chính là nguyên nhân để dẫn tới tình trạng say nắng say nóng đột quỵ hoặc thậm chí là tử vong các chuyên gia thì mạch cũng cảnh báo về việc vận động quá sức có thể gây ra tai biến tử vong cao</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=172s" target="_blank">▶ Xem (172s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:10.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">chia sẻ với giáo sư phạm Gia Khải Nguyên chủ tịch hội đồng tim mạch Việt Nam cho hay trong nhiều năm gần đây Các vụ tai biến xảy ra khi vận động được cảnh báo ngày càng nhiều đáng tiếc nhất là những trường hợp đột tử mà trước đó thì bệnh nhân hoàn toàn khỏe mạch không có biểu hiện đáng ngờ bạn thân tiết lộ nguyên nhân chúng tôi đều bàng Hoàn không</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=190s" target="_blank">▶ Xem (190s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:32.860</code></td>
+                <td style="line-height:1.6; font-size:14px;">khi đột ngột qua đời như thế nhà thiết kế Tôn Hiếu anh xúc động chia sẻ đi tìm từ giác định Hoa hậu Nguyễn Thu Thủy thông tin hóa học Thủy qua đời vào sáng ngày mùng 5 tháng 6 khiến cho giới người mẫu hoa hậu trong Nam ngoài Bắc bàng hoàng sửng sốt Thu Thủy qua đời khi mới ở tuổi 45 là một những người đầu tiên viết tin buồn từ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=212s" target="_blank">▶ Xem (212s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:55.790</code></td>
+                <td style="line-height:1.6; font-size:14px;">gia đình của hoa hậu Nguyễn Thu Thủy nhà thiết kế Tôn Hiếu Anh có nói cho tới bây giờ tôi vẫn không thể tin được người bạn thân thiết của ra đi đột ngột như thế theo Tôn Hiếu Anh theo nguồn tin từ người cô ruột của hoa hậu Nguyễn Thu Thủy thì mất vì bị đột tử tôi và nhiều người nháo luật từ tinh mơ cho tới</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=235s" target="_blank">▶ Xem (235s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:15.200</code></td>
+                <td style="line-height:1.6; font-size:14px;">khi biết tin thu thủy qua đời trong lúc gia đình của đàng hoàng mạnh bối rối cho nên tôi cũng không tiện hỏi kỹ chỉ có nghe thông tin từ cô ruột của Thủy nói lẽ Thủy bị đột tử vì bệnh tim chúng tôi được bàng hoàng không ngờ thì có thể đột ngột qua đời như thế ai cũng nói rằng thật tin được một người tập thể dục</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=255s" target="_blank">▶ Xem (255s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:37.710</code></td>
+                <td style="line-height:1.6; font-size:14px;">em sống xanh như thủy lại có thể đột tử nhanh chóng thế là người chúng tôi ngưỡng mộ và cách ăn uống giữ gìn sức khỏe vậy mà mọi đều cảm thấy shop nhà thiết kế Tôn Hữu anh chia sẻ lại kèo thì giữa báo hậu Nguyễn Thị Thủy có một tình bạn lâu dài Tôi luôn trân trọng và ngưỡng Thủy Anh nói anh chia sẻ thêm chúng tôi chưa với nhau từ những</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=277s" target="_blank">▶ Xem (277s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:03.630</code></td>
+                <td style="line-height:1.6; font-size:14px;">năm 94 từ ngày Thủy đi thi hoa hậu Việt Nam tôi còn nhớ tôi và người mẫu trần thanhhà cho Thủy đi thi từ vòng sơ khảo tới chung kết của toàn quốc và đỡ chúng tôi chở nhau trên một chiếc Chaly bé tí cho đến ngày Thủy đăng quang Hoa hậu đó là cả hành trình thân thiết về đời sống Diệt Từ thăng trầm của Thủy thì tôi không tiện Chắc tới bởi vì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=303s" target="_blank">▶ Xem (303s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:26.700</code></td>
+                <td style="line-height:1.6; font-size:14px;">đó là một chuyện cá nhân của tôi khi chúng trưởng thành chỉ quan tâm nhau là mày khỏe hay là không thủy gặp bất kỳ một tin đồn vì tôi cũng chính người đầu tiên nhắn anh hỏi thằng cô ấy lúc nào cô ấy thẳng thắn trả lời tôi bất kỳ tin đồn sang đến cũng hỏi và thầy biết rằng lo cho Thủy mà chúng chơi với nhau từ bé tới lớn hiểu nhau có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=326s" target="_blank">▶ Xem (326s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:51.370</code></td>
+                <td style="line-height:1.6; font-size:14px;">những lúc xa nhau u hồn lúc gần nhau Nhưng mà chúng tôi đều trân trọng cuộc sống của trước khi thủy mất lâu rồi chúng tôi cũng không gặp nhau nữa mọi người trao đổi đều qua mạng qua điện thoại với từ xưa đến giờ như thế có những lúc hai đứa bón tin nhau cả vài năm đỡ này đi Mỹ kia nhưng mà chỉ cần liên lạc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=351s" target="_blank">▶ Xem (351s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:12.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">là cảm giác thân thiết trân trọng không có gì thay đổi cần nguy cơ say nắng nóng đột quỵ do tập luyện quá sức vào mùa hè Xin chào như trước đó có chiều ngày mùng 9 tháng 12 năm 2020 cố nghệ sĩ Chí Tài danh hài cũng qua đời sau một cơn đột quỵ thì mà đang tập luyện trong chung cư nơi ông sống theo phó giáo sư tiến sĩ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=372s" target="_blank">▶ Xem (372s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:34.930</code></td>
+                <td style="line-height:1.6; font-size:14px;">Nguyễn Xuân Minh phó Viện trưởng Viện Y học ứng dụng của Việt Nam cảnh báo với thời tiết nắng nóng như hiện nay người dân cần phải cẩn trọng bảo vệ sức khỏe để có thể tránh mắc những bệnh nguy hiểm gặp trong điều kiện thời tiết khắc nghiệt như thế này đột quỵ là một chứng bệnh thường gặp và có thể đe dọa bất kỳ ai dù xa hay trẻ kể cả</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=394s" target="_blank">▶ Xem (394s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:55.870</code></td>
+                <td style="line-height:1.6; font-size:14px;">người trẻ khỏe tập luyện thể dục thể thao hàng ngày nhắc tới bệnh đột quỵ do nắng nóng chắc chắn chúng ta còn nhớ một trường hợp bác sĩ trẻ tuổi và Hà Nội bị đột quỵ thì mày đi đá bóng về bệnh nhân là nam bác sĩ 31 tuổi công tác tại viện Phụ sản Trung ương dù có được đưa đến bệnh Đại học Y Hà Nội cấp cứu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=415s" target="_blank">▶ Xem (415s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:15.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">này là tức lúc đó bác sĩ này đã hôn mê ngừng tuần hoàn và tử vong sau khi đi vào bệnh viện ít nhất là đối với những người luyện tập thể dục vào mùa nắng nóng thì càng cần lưu ý đến nguy cơ tụt vị Nguyên nhân là Bởi khi mà Chạy bộ hay tập luyện nói chung thì nhịp tim trước thay đổi nhanh hơn đập hơn khi mà tập nếu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=435s" target="_blank">▶ Xem (435s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:35.470</code></td>
+                <td style="line-height:1.6; font-size:14px;">như không kiểm soát nhịp tim thì rất nguy hiểm vì tăng huyết áp cũng khi đó xuất hiện các cơn thiếu máu thoáng qua có thể sau vài phút thì người bệnh trở lại trạng thái bình thường nhưng mà Đây chính là một dấu hiệu dự báo cơn đột quỵ sắp xảy ra vào mùa nắng nóng nhất khoảng thời gian đột ngột kéo dài vận động tăng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=455s" target="_blank">▶ Xem (455s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:56.740</code></td>
+                <td style="line-height:1.6; font-size:14px;">cường vào khoảng thời gian như thế này cơ thể sẽ bị mất nước nhanh hơn tập luyện mệt nếu quá sức tưởng nguy cơ đột quỵ là chuyện rất dễ xảy ra theo như chuyên gia các dấu hiệu đột quỵ ở người vận động quá sức và chính là mắt mờ nhìn tôi đau đầu choáng váng cứng cổ buồn nôn Ngoài ra có thể đột ngột cảm giác tê tay hay là yếu liệt</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=476s" target="_blank">▶ Xem (476s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:19.150</code></td>
+                <td style="line-height:1.6; font-size:14px;">ở tay chân hoặc là mặt ổ cứng thường xảy ra một bên của cơ thể như nữa người đột ngột không hỏi được giọng nói bị méo hoặc là bệnh nhân nhạc vô nghĩa có hiểu được lời đột ngột mất đi thị lực đặc biệt triệu chứng xuất hiện ở một bên mắt đột ngột đau đầu dữ dội ngay khi xuất hiện những dấu hiệu như thế này</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=499s" target="_blank">▶ Xem (499s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:42.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">tập luyện cũng như là đang làm bất cứ một việc gì thì nên dừng lại ngay ngồi xuống Gọi trợ suốt để phòng những chuyện đáng tiếc có thể xảy ra à</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=jj3ATuC5MKA&t=522s" target="_blank">▶ Xem (522s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=fdvXcw65sR8" target="_blank" class="movie-title">🎬 Mỗi ngày xoa bóp huyệt này ở dưới chân tốt hơn cả uống sâm, người khỏe hẳn ra khi biết điều này</a>
+                <span class="badge">23 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: m,n,x,b,h,n,ở,d,c,t,h,c,u,s,n,k,h,r,k,b,đ,n | Cột 5: ỗ,g,o,ó,u,à,-,ư,h,ố,ơ,ả,ố,â,g,h,ẳ,a,h,i,i,à</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">em xin kính chào quý vị và các bạn trong Đông y bàn chân đóng vai trò vô cùng quan trọng tin rằng lòng có rất nhiều huyệt vị có thể kích thích các này đều mang lại hiệu quả dưỡng sinh bảo vệ sức khỏe về tủi bàn chân thời gian dài còn giúp tăng tuần hoàn máu khả năng của não bộ chiều bệnh ở chân cũng rất tốt cùng tham</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:26.580</code></td>
+                <td style="line-height:1.6; font-size:14px;">khảo ngay những mày dưỡng sinh bằng chân trần tuyệt vời dưới đây nhé ở mỗi ngày stop hiện này tốt hơn cả uống sâm người khỏe hẳn ra khi biết điều dưỡng sinh chân trần là một loại phương pháp rất đặc biệt bởi vì lòng bàn chân có nhiều huyệt vị đi lại bằng trần thể kích thích lòng bàn chân do đó dẫn đến hiệu quả dưỡng sinh bảo vệ sức khỏe đi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=26s" target="_blank">▶ Xem (26s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:56.030</code></td>
+                <td style="line-height:1.6; font-size:14px;">bằng chân trần giúp tăng cường khả năng chống lạnh khiến cơ thể ít sinh mệnh con có kích thích đầy đủ lòng bàn chân do đó tăng cường khả năng của não bộ kích thích huyệt vị thời gian dài sẽ làm tăng tuần hoàn máu trị liệu bệnh ở chân cũng rất tốt những điểm tốt của dưỡng sinh bằng trần một lăn quả bóng tennis giảm đau lưng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=56s" target="_blank">▶ Xem (56s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:18.650</code></td>
+                <td style="line-height:1.6; font-size:14px;">bạn có thể thử Đem quả bóng tennis đặt ở dưới lòng bàn chân chậm chậm lăn từ gót đến ngón và ngược lại làm trong 2 3 phút là có thể dẫn cơ vùng lưng cách giảm đau nhức hai vừa xem tivi vừa giẫm lên đậu tương có thể béo bài đọc ở phía trước ghế sofa dài một ít hạt đậu tương Sau đó mỗi ngày xem tivi thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=78s" target="_blank">▶ Xem (78s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:42.630</code></td>
+                <td style="line-height:1.6; font-size:14px;">đồng thời dùng chân trần dẫm lên bởi vì động tương có kích thước thích hợp kích vừa phải huyệt vị lòng bàn chân giúp tăng cường chuyển hóa nên đặt được tác dụng bài đọc đốt ớ ớ D3 smush sách lòng bàn chân làm đẹp da mỗi ngày sau khi rửa xong lấy xơ mướp dùng sức phát lên lòng bàn cho đến khi nóng thì dừng làm như vậy giúp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=102s" target="_blank">▶ Xem (102s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:06.979</code></td>
+                <td style="line-height:1.6; font-size:14px;">tuyến thượng thận tăng cường bài tiết hoóc môn dẫn đến rằm lắng đọng sắc tố do đó khiến da trắng nõn mà đàn hồi 4 tập quạt ngón chân giúp tăng cường chức năng dạ dày ruột nếu như dạ dày sinh Nhược thì bạn có thể tập luyện gặp ngón chân hoặc Dùng ngón 2 và bạc để cặp đồ vật như vậy sẽ kích thích tình Lặc Nếu kiên trì thực hiện</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=126s" target="_blank">▶ Xem (126s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:32.840</code></td>
+                <td style="line-height:1.6; font-size:14px;">thì các triệu chứng nhiệt tiêu hóa không tốt táo bón chảy sẽ được cải thiện và phương pháp tập bàn chân một tấm lòng ở buổi tối trước khi đi ngủ dùng nắm đấm và bàn chân có thể tiêu trừ mệt nhọc của cả một ngày dài tăng cường tuần hoàn máu toàn thân khiến cho chức năng bài đọc của nội tạng được nâng cao hoàn máu lưu thông không trở ngại đồng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=152s" target="_blank">▶ Xem (152s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:59.030</code></td>
+                <td style="line-height:1.6; font-size:14px;">thời tăng cường tốc độ điều đốt mỡ cách làm lấy lòng bàn chân làm trung tâm tiến hành có tiết tấu lực đấm sao cho hơi có cảm giác đau Đấu Trường 100 lần khoảng 2 phút là hoàn thành hay đung đưa hai chân tuần máu không tốt sẽ dẫn đến mất cân bằng chức năng nội tạng và bài tiết Hóc Môn độc trong cơ thể không kịp thời loại bỏ tốc trao đổi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=179s" target="_blank">▶ Xem (179s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:26.390</code></td>
+                <td style="line-height:1.6; font-size:14px;">chất quá chậm dẫn đến tích lũy mỡ gây béo phì chỉ cần kích thích vùng chân là có thể gia tăng tuần hoàn máu tăng nhanh chuyển hóa cách làm nằm ngửa trên giường hoặc sàn nhạc ở giữa hai chân lên sau đó hai chân động tác như đạp xe đạp thực hiện 2 phút sẽ khiến tuần hoàn máu thông suốt Thiếu đốt mỡ ngoài xa còn có thể cải thiện</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=206s" target="_blank">▶ Xem (206s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:50.329</code></td>
+                <td style="line-height:1.6; font-size:14px;">giấc ngủ Ba đi lại bằng chân trần ưu điểm lớn nhất của phương pháp này là khiến cho lòng bàn có cơ hội được rèn luyện đi lại thì cố gắng để chân kích thích như chân trần trên nền đá cuội hoa hồng chuẩn bị một tấm thảm có những chỗ gồ tròn mịn các bạn hay đau mỏi cổ không rất có thể là đã bị thoái hóa đốt sống</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=230s" target="_blank">▶ Xem (230s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:14.450</code></td>
+                <td style="line-height:1.6; font-size:14px;">nếu hay đau mỏi quấy đây là căn bệnh của thời hiện đại khi mà chúng ta thường xuyên làm việc với máy tính trong gian dài ít vận động một khi đã mắc thì rất là khó trị bệnh nhanh tốn công sức và tiền của chất lượng cuộc sống cũng giảm theo theo các chuyên gia thuộc trung tâm sức khỏe Khanh khí thần của Quốc muốn chữa hiệu quả buộc phải</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=254s" target="_blank">▶ Xem (254s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:34.910</code></td>
+                <td style="line-height:1.6; font-size:14px;">dựa vào nhiều giải pháp kết hợp sau đây là lời khuyên mà bạn đi tham khảo ở phòng và chữa thoái hóa đốt sống cổ cực kỳ đơn giản ai cũng nên biết sớm bệnh thoái hóa đau mỏi đang tấn công nhiều người cây cà giới trẻ làm giảm chất lượng sống Hãy tham khảo phương pháp này của chuyên gia Trước Khi Quá muộn bệnh thoái hóa đốt</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=274s" target="_blank">▶ Xem (274s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:59.500</code></td>
+                <td style="line-height:1.6; font-size:14px;">sống cổ đang trở thành Căn bệnh của dân công sở thời hiện đại vì lượng người mắc ngày càng đông những mức độ khác nhau một khi đã bệnh thì rất khó điều trị nhanh tốn công sức và tiền của chất lượng sống giảm có nhiều người hỏi vậy là bệnh này chữa được không khi nhiều khỏi một thời gian rồi lại tái đau theo các chuyên thường</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=299s" target="_blank">▶ Xem (299s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:23.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">trung tâm sức khỏe Khanh khí thần Trung Quốc muốn chữa bệnh hiệu quả buộc phải dựa vào nhiều giải pháp kết hợp sau đây là lời khuyên chi tiết bạn nên tham khảo ở một giải pháp bấm huyệt thả lỏng các cơ Hãy tất cả kinh mạch trên thể massage xoa bóp thể đều đặn đặc biệt là vùng cổ thả lỏng bàng quang dọc hai bên cơ thường</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=323s" target="_blank">▶ Xem (323s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:47.059</code></td>
+                <td style="line-height:1.6; font-size:14px;">xuyên bấm các huyệt Phong Trì Phong Phủ Dương Long Tuyền một số thói quen làm hỏng xương cổ cần thay đổi hoặc điều chỉnh gấp như tư thế đứng ngồi nằm đọc sách xem điện thoại hai bài tập cần rèn luyện hàng ngày này rất đơn giản nhưng giúp cải thiện nhanh tình trạng viêm đau thoái hóa đốt sống cổ của người mắc bệnh nhanh chóng và ổn định</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=347s" target="_blank">▶ Xem (347s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:11.300</code></td>
+                <td style="line-height:1.6; font-size:14px;">người khỏe cũng nên tập để phòng bệnh sớm dùng từng tay xoa bóp quanh cổ cho đến khi cảm thấy dễ chịu hơn ra nóng là dừng lại quay đầu sang trái 90 độ khoảng 3 giây sau đó đổi bên phải dừng thực hiện 8 lần cố gắng cúi đầu xuống mức thấp nhất tâm trạm hướng ngược giữa con ngựa sắt sau hết bà dại thực hiện 8 lần để tay gập buông nhẹ trên vai</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=371s" target="_blank">▶ Xem (371s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:39.810</code></td>
+                <td style="line-height:1.6; font-size:14px;">ốp lòng bàn tay xuống dưới quay về phía trước 20 đến 30 cái ngược lại ra sau lần tay trái để sau lưng phải trước ngực bàn dựng đứng đồng thời đầu quay sang bên giữ nguyên ít dây trong khả năng sau đó đổi tay và đầu làm như vậy 4 đến 5 lần quay theo hướng vòng tròn 360 độ từ kim đồng hồ rồi đổi chiều</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=399s" target="_blank">▶ Xem (399s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:08.580</code></td>
+                <td style="line-height:1.6; font-size:14px;">thực hiện Mỗi 5 vòng làm chậm có thể nhắm mắt để không bị chóng mặt hai bàn tay đan chéo chặt vùng cổ phía sau gáy rồi kéo đầu xuống với một lực mạnh trong khi đâu cố gắng ngửa ra tạo thành tư thế đầu tay đối kháng thực hiện khoảng 5 lần Giơ hai lên cao quá đầu các ngón tay đan chéo bàn tay hướng trên ngừa hết cỡ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=428s" target="_blank">▶ Xem (428s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:33.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">a mắt nhìn bàn tay giữ nguyên trong khoảng 5 giây di chuyển theo chiều kim đồng hồ sau đó nhắm mắt Xuân nóng bàn tay xong up lên một lát mở to hết cỡ nhìn ra thật ra tốt nhất là vào những tán cây cổ thụ nhìn màu xanh Huyệt Hợp Cốc nằm ở hoãn xương giữa điểm kết nối giữa ngón trỏ và cái dùng tay cái này</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=453s" target="_blank">▶ Xem (453s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:58.660</code></td>
+                <td style="line-height:1.6; font-size:14px;">bấm huyệt cho tay kia và đòi bên thường xuyên này sẽ hỗ trợ điều trị bệnh đau răng mỏi mắt Nhức đầu đau cổ sưng họng bụng và các triệu chứng khác huyệt Hợp Cốc là một điểm quan trọng đặc biệt rất tốt cho sức khỏe của bạn ở một số giải pháp hỗ trợ các cách chọn gối nên có chiếc gối có thể lọt xuống ở vùng đầu độ cao 10 đến 15cm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=478s" target="_blank">▶ Xem (478s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:25.889</code></td>
+                <td style="line-height:1.6; font-size:14px;">đảm bảo cổ Được chạm vào gối được gối đỡ chắc chắn không nên có khoảng trống ở vùng cổ khi ngủ quá lâu người thói quen nằm nghiêng nên chuẩn bị trước cuối của chiều cao bằng với vai để đảm bảo đầu thẳng khi ngủ thì không nên vừa nằm ngồi kiểu đọc sách dày được tay lên Quá chán khi ngủ hạn chế vận động mức để phòng và chữa bệnh thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=505s" target="_blank">▶ Xem (505s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:50.640</code></td>
+                <td style="line-height:1.6; font-size:14px;">tốt nhất là không nên bắt cổ phải làm việc quá sức giảm tải gánh nặng cho một cách tối đa đến khi tình trạng được hồi phục cẩn thận di chuyển cần đi lại nhiều hoặc du lịch phải ngồi trên xe bạn nên mang theo chức khối đỡ cổ để đảm bảo rằng cổ không bị vặn vẹo quá mức một số thói quen làm hồng sâm cần thay đổi hoặc điều chỉnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=530s" target="_blank">▶ Xem (530s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:12.750</code></td>
+                <td style="line-height:1.6; font-size:14px;">gấp như tư thế đi đứng anh đọc sách xem điện thoại à</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=fdvXcw65sR8&t=552s" target="_blank">▶ Xem (552s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=RD-fhU8c1CE" target="_blank" class="movie-title">🎬 Sau tuổi 45, người có 3 chỗ này càng sạch thì càng sống thọ, biết càng sớm càng tốt</a>
+                <span class="badge">29 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: s,t,4,n,c,3,c,n,c,s,t,c,s,t,b,c,s,c,t | Cột 5: a,u,5,g,ó,-,h,à,à,ạ,h,à,ố,h,i,à,ớ,à,ố</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">ừ ừ em xin kính chào quý vị và các bạn Các thân mến sau tuổi 45 con người đã đi qua hết thời kỳ sức khỏe cường tráng nhất lúc này các loại bệnh tật rất là dễ tìm đến bạn nếu không biết cách chăm sóc tốt bản thân bác sĩ cho rằng khoảng thời gian kéo dài 10 năm từ năm 45 tuổi đến 55 là kỳ nguy hiểm cao</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:29.119</code></td>
+                <td style="line-height:1.6; font-size:14px;">với tính mạng vì thế mà ở độ tuổi trung niên chúng ta nên nhớ có 3 nơi trên cơ thể nếu càng giữ tại thọ càng dày công tìm hiểu ngay để tránh mọi bệnh tật bạn nhé từ sau tuổi 45 người có 3 chỗ này càng sạch thì sống thọ biết sớm tốt trong quan niệm của nhiều sau tuổi 40 năm là khoảng thời gian được</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=29s" target="_blank">▶ Xem (29s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:56.450</code></td>
+                <td style="line-height:1.6; font-size:14px;">ví như độ tuổi Hoàng Kim nhờ sự nghiệp vững chắc tâm Tính chín chắn và sức khỏe ổn định Tuy nhiên Độ tuổi này cũng được giới khoa coi là thời kỳ bùng nổ của các loại bệnh tật các bác sĩ cho rằng khoảng thời gian kéo dài 10 năm từ năm 45 đến 55 tuổi là kỳ nguy hiểm cao với tính mạng anh bởi sau lúc nhiều căn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=56s" target="_blank">▶ Xem (56s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:20.830</code></td>
+                <td style="line-height:1.6; font-size:14px;">bệnh có thể Bộc Phát hoặc xuất hiện nên những người đang độ trung niên cơ 3 nơi càng sạch tuổi thọ càng dài nếu mọi người biết sớm tốt một mạch máu sạch Tôi có câu nói rằng con và động cùng tuổi thọ không sẽ đẩy nhanh quá trình lão hóa trong cơ thể dẫn đến hệ thống các cơ quan bị suy giảm sự gia tăng của tuổi tác tích tụ giác trong</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=80s" target="_blank">▶ Xem (80s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:47.500</code></td>
+                <td style="line-height:1.6; font-size:14px;">mạch máu dễ hình thành cục máu đông và trạm các gây ra bệnh tim não Thậm chí có thể cái chết đột ngột lý do đó điều quan trọng cần phải giữ cho mạch máu sạch sẽ cách để làm sạch một ăn nhiều hơn 5 loại rau Mỗi ngày ít nhất có thể giúp bảo vệ mạch máu ăn củ quả tươi rất lợi cho sức khỏe mỗi loại</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=107s" target="_blank">▶ Xem (107s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:15.510</code></td>
+                <td style="line-height:1.6; font-size:14px;">rau có màu sắc khác nhau sẽ chứa các chất dinh dưỡng ăn càng nhiều loại rau Cơ thể hấp thụ được toàn diện các chất dinh dưỡng giàu chứa vitamin anthocyanin xơ mà cơ thể con người không thể tổng hợp được có lợi cho việc chống Oxy hóa đào thải độc tố và duy trì tính đàn hồi của mạch máu ông hi vận động thường xuyên giúp tắm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=135s" target="_blank">▶ Xem (135s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:40.270</code></td>
+                <td style="line-height:1.6; font-size:14px;">rửa mạch máu Ừ bác sĩ ikey-tiny Toshiro Nhật Bản đã dành hơn 30 năm nỗ lực nghiên cứu và sáng chế ra bài tập thể dục làm sạch mạch máu mà bất kỳ lứa tuổi nào cũng có thể thực hiện cách tập rất đơn giản bạn chỉ cần đứng yên một chỗ thả lỏng vai vận động cách tự nhiên bụng hấp lại chạy trong vòng 1 phút rồi Dừng lại</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=160s" target="_blank">▶ Xem (160s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:03.560</code></td>
+                <td style="line-height:1.6; font-size:14px;">mỗi ngày thực hiện 3 lần duy trì đều đặn thì mạch máu sẽ trẻ hóa được khoảng 95 so với tuổi lá phổi sạch chứng tỏ người rất khỏe ở là bộ lọc tự nhiên bảo vệ cơ thể khỏi các bệnh nhiễm trùng và ô nhiễm không khí hệ hô hấp có bị ảnh hưởng vì các chất hại trong mà chúng ta hít thở mỗi ngày ho khan đau</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=183s" target="_blank">▶ Xem (183s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:26.190</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngực khó thở có thể là dấu hiệu cảnh báo bệnh phổi nghiêm trọng như hen suyễn viêm phế quản mãn tính Tắc mạch và nhiều bệnh khác vì vậy phổi càng sạch sức khỏe tổng thể tốt giúp tăng cường tuổi thọ 3 cách để làm sạch phổi một một số thực phẩm chống viêm giúp đường thờ có thể gây triệu chứng khó thở khiến ngực cảm thấy nặng nề và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=206s" target="_blank">▶ Xem (206s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:50.350</code></td>
+                <td style="line-height:1.6; font-size:14px;">tắc nghẽn việc tiêu thụ thực phẩm chống viêm có thể làm giảm các triệu chứng ảnh hưởng đến phổi thực phẩm giúp viêm bao gồm nghệ đậu năng của ôliu óc chó Anh Đào Việt Quất hay trà xanh làm sạch phổi chứa nhiều chất chống Oxy hóa có thể giúp lạc trà xanh giảm viêm trong phổi những hợp chất này Thậm chí có bảo vệ mô khỏi tác hại của tình trạng hết</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=230s" target="_blank">▶ Xem (230s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:20.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">phải có thuốc một nghiên cứu gần đây ở hơn 1.000 người lớn Hàn Quốc cho thấy những uống ít nhất hai tách trà xanh mỗi ngày có chức năng phổi tốt hơn so với những người không uống D3 xông hơi liệu pháp xông hơi nước được dùng để mở đường thở và làm giảm chất nhầy phổi khi các triệu chứng người bệnh thường trở nên nghiêm trọng hơn tiếp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=260s" target="_blank">▶ Xem (260s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:43.230</code></td>
+                <td style="line-height:1.6; font-size:14px;">xúc với không khí lạnh hoặc khô do có thể làm màng nhầy trong đường thở và hạn chế lưu lượng máu D3 the sạch người ác xe X7 có câu nói muốn sống lâu đầu tiên cần phải làm ruột Tuy nhiên hiện nay thực phẩm rất nhiều chúng sau khi đi vào cơ thể sẽ được các quan tiêu hóa xử lý hết trong vòng 24 giờ một chế độ ăn uống kém</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=283s" target="_blank">▶ Xem (283s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:07.920</code></td>
+                <td style="line-height:1.6; font-size:14px;">dinh dưỡng có thể sẽ làm chậm lại quá trình chuyển hóa thực phẩm khiến việc tiêu đôi kéo dài lên tới 70 giờ thằng tả kg chất thải sẽ tích tụ trong đại tràng táo bón là hiện tượng thường thấy ngoài ra với sự gia tăng của tuổi tác chức năng tiêu hóa suy giảm và ảnh hưởng đến các loại vi khuẩn có lợi trong đường ruột chuyên gia chỉ ra rằng 90</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=307s" target="_blank">▶ Xem (307s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:31.639</code></td>
+                <td style="line-height:1.6; font-size:14px;">phần trăm bệnh của con người có liên quan đến ruột không sạch cách để làm một ăn rau bina sử dụng rau trong thức dưa được hoàn toàn là loại xanh rất có lợi giúp bỏ vấn đề dạ dày và cải thiện hệ tiêu hóa chất flavonoid chất trong rau bina hoạt động như một chống Oxy hóa em làm tăng khả năng làm tăng khả năng miễn dịch của cơ thể bằng cách tiêu thụ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=331s" target="_blank">▶ Xem (331s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:01.220</code></td>
+                <td style="line-height:1.6; font-size:14px;">nó trong món salad hệ thống tiêu hóa sẽ khỏe hơn và thức ăn dễ hơn 2 uống nước lọc nước là một trong những yếu tố quan trọng để giữ cho ruột sạch và được bôi trơn Uống nhiều nước có thể làm giảm sự hình thành thải khí hại chồng ruột lợi cho sức khỏe đường nước sưởi ấm ở 35 đến 40 độ là lựa chọn tốt nhất thường xuyên uống</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=361s" target="_blank">▶ Xem (361s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:23.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">có thể ngăn ngừa ung thư đại trực tràng và tập dục đều đặn hoạt động chất thuốc kích thích hệ tiêu hóa để tăng khả năng đi cho việc duy trì lối sống lành mạnh giúp bạn đảm bảo đường ruột được khỏe và hoạt động tốt cần tập thể dục thường xuyên mỗi ngày hoặc ít nhất mỗi tuần 3 lần hàng ra ngoài đi bộ khoảng 30</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=383s" target="_blank">▶ Xem (383s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:44.900</code></td>
+                <td style="line-height:1.6; font-size:14px;">phút hoặc lên lịch đến phòng riêng tập mỗi tuần 3 lần để đốt cháy calo và duy trì sức khỏe vụ áp lực cuộc sống ngày càng gia tăng khiến con người nhanh gấp thậm chí là vội vàng quên ngủ thế nhưng khi tuổi trung niên đến bạn mới nhận ra rằng lúc này sức khỏe quý giá như thế nào để giữ cho cơ thể luôn mạnh phòng cháy tốt hơn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=404s" target="_blank">▶ Xem (404s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:08.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">thì ngoài việc duy trì một chế độ sinh hoạt điều lành mạnh Bạn nên nhớ có 5 việc sau đây làm càng chậm thể càng khỏe mạnh ít bệnh tật chứ không phải cứ nhanh tốt 5 việc này càng chậm cơ thể càng khỏe ít bệnh tật những người sau khi bước vào tuổi trung niên phải đối mặt với rất nhiều áp lực lớn trong cuộc sống đồng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=428s" target="_blank">▶ Xem (428s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:32.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">thời tuổi trung niên cũng là bước ngoặt với tỷ lệ mắc bệnh cao Do đó việc chăm sóc sức khỏe phòng ngừa tật là điều vô cùng quan trọng Nhiều người khi bước vào độ tuổi trung niên sẽ phải đối mặt với rất nhiều áp lực lớn trong cuộc sống sức khỏe gia đình tiền bạc con cái thứ cộng dồn khiến những mẹo giữ gìn khỏe sẽ sớm kiệt quệ Vì cả tinh thần và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=452s" target="_blank">▶ Xem (452s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:56.130</code></td>
+                <td style="line-height:1.6; font-size:14px;">thể chất ở độ tuổi trung niên là một bước ngoặt vô cùng lớn với tỷ lệ mắc bệnh cao việc chăm sóc sức khỏe và phòng ngừa tật vô cùng quan trọng nhiều người cứ nghĩ càng nhanh nhẹn tháo vát trong tất cả mọi việc thì chứng tỏ người đó có sức khỏe dồi dào sống thọ và sống lâu ở Tuy nhiên làm việc khi bước vào</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=476s" target="_blank">▶ Xem (476s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:17.270</code></td>
+                <td style="line-height:1.6; font-size:14px;">tuổi trung niên càng nam châm thì lại giúp cơ thể được khỏe mạnh mà nhiều người không biết một ăn chậm anh với tốc độ khi nhai càng tốt mỗi bữa ngay ít nhất 20 đến 30 lần ăn khiến thức nước bọt Hòa lẫn vào nhau điều này có lợi cho tiêu hóa hấp thụ thức ăn làm giảm gánh nặng đường nguy cơ mắc các bệnh về ruột chậm nhai kỹ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=497s" target="_blank">▶ Xem (497s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:48.220</code></td>
+                <td style="line-height:1.6; font-size:14px;">thực phẩm được chưa nhỏ hơn khi vào dạ dày cơ thể rất có quá trình tiêu hóa tốt hơn truyền thực tế nếu bạn nhai thức ăn đúng cách quá trình tiêu bắt đầu ngay trong miệng có thể sẽ phải mất ít năng lực hơn cho việc tiêu hóa Đây là một trong những lợi ích sức khỏe chính của việc nhà chậm anh hai đi vào giấc ngủ đi vào giấc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=528s" target="_blank">▶ Xem (528s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:10.330</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngủ chậm ở đây có nghĩa là ngủ sớm bất kể công việc bận thế nào Bạn nên đi trước 22 giờ trước khi bỏ qua tất cả mọi suy nghĩ đầu óc được thư giãn để không ảnh hưởng đến chất lượng của giấc ngủ chất lượng giấc tốt mới giúp cơ thể tràn đầy năng và trạng thái tinh thần và thức dậy chậm mất dạy quá nhanh có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=550s" target="_blank">▶ Xem (550s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:33.250</code></td>
+                <td style="line-height:1.6; font-size:14px;">gây đột quỵ sau một đêm ngủ Máu Chạy chậm và đập buổi sáng là thực kỳ nguy hiểm của bệnh tim mạch Vì vậy hãy cẩn thận khi bạn thức dậy vào buổi sáng quá nhanh sẽ gây thiếu máu cục bộ ngắn trong não từ đó có thể ra tai nạn như đột quỵ Do sau khi thức dậy vào buổi sáng bạn nên nhắm mất trong 3 phút nằm yên trên giường cử động</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=573s" target="_blank">▶ Xem (573s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:58.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">chân tay trong khoảng 5 phút và từ từ ngồi dậy 4 uống nước chậm vào mùa hè cơ thể mất rất nhanh khi chờ đợi đến khi khát mới đặc biệt là uống sẽ uống nhiều điều này làm cho dạ dày đầy và tăng gánh nặng đường tiêu hóa do đó cần phải uống nước với tốc độ chậm uống từng ngụm nhỏ mỗi lần khoảng 200 ml nên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=598s" target="_blank">▶ Xem (598s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:23.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">số lượng ít và nhiều lần nằm tâm trạng chậm sau tuổi trung niên bạn phải đối mặt với nhiều áp lực của xã hội và công việc cơ thể thường mệt mỏi nên hai cắt hỏng một cách bất cảm xúc tức giận sẽ không tốt cho sức khỏe đồng thời thể giải quyết bất kỳ vấn đề nào do đó cần rất tâm trạng chậm tức là thường xuyên duy trì thái độ tích cực</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=623s" target="_blank">▶ Xem (623s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:44.620</code></td>
+                <td style="line-height:1.6; font-size:14px;">khi đó chuyện công vui nên nghe nhạc đọc sách hoặc chia sẻ với những người thân trong gia đình hay bạn bè xung quanh tỷ lệ quyên để bảo vệ sức khỏe các loại thực phẩm khác nhau bằng lại giá trị dinh dưỡng trong cơ thể vì vậy cần phải chú ý đến chế độ ăn uống đa dạng mỗi ngày nên khoảng 12 loại thực phẩm ít nhất là năm tuần</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=644s" target="_blank">▶ Xem (644s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:08.480</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngày ăn 500g rau và 200g trái cây để đảm bảo dinh dưỡng toàn diện cho cơ thể ở ngoài ra ăn nhiều ngũ cốc và rau quả chứa chất xơ có thúc đẩy Nhu động đường tiêu hóa giúp đào thải những độc tố trong cơ thể ra ngoài phát triển thói quen đi đại tiện mỗi ngày để duy trì sự trao đổi tốt trong cơ thể bỏ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=668s" target="_blank">▶ Xem (668s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:29.239</code></td>
+                <td style="line-height:1.6; font-size:14px;">thói quen xấu như hút thuốc uống rượu và thức khuya duy trì tập thể dục vừa phải có làm tăng tốc độ trao đổi chất cơ bản cải thiện chức năng tim phổi cường thể lực và ngăn ngừa vi khuẩn gây bệnh xâm nhập cơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=RD-fhU8c1CE&t=689s" target="_blank">▶ Xem (689s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=XJl9qJrlQg8" target="_blank" class="movie-title">🎬 QUÁ SỐC Trước Lời Tiên Tri Mới Của Thần Đồng Ấn Độ Về Đại Dịch COVID-19 ĐẠI~HỌA SẮP ẬP ĐẾN</a>
+                <span class="badge">40 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: q,s,t,l,t,t,m,c,t,đ,ấ,đ,v,đ,d,c,đ,s,ậ,đ | Cột 5: u,ố,r,ờ,i,r,ớ,ủ,h,ồ,n,ộ,ề,ạ,ị,o,ạ,ắ,p,ế</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">em [âm nhạc] xin kính chào quý vị và các bạn Chào mừng đã quay trở lại với kênh tuyển tập giác ngộ kính chúc anh chị các bạn sẽ hơi mạnh khỏe bình mỗi ngày thưa quý vị đại thì có biết 19 đã gây ra rất nhiều khó khăn cho nền kinh tế đời sống xã hội trên toàn thế giới suốt 2 năm trở lại đây tuy nhiên thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.490</code></td>
+                <td style="line-height:1.6; font-size:14px;">thần đồng tên chị Ấn Độ người từng được chúng tôi nhắc tới trong những video trước đây bởi lời tiên tri đã thành hiện thực mới lại đưa ra tiết lộ về đại dịch có biết 19 theo đó thế giới sẽ tiếp tục phải đối mặt với những khó khăn thưa những làm sóng đại diện mới trong năm 2022 đã 5 lần dự đoán thành công về Chị không biết 19 liệu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:45.600</code></td>
+                <td style="line-height:1.6; font-size:14px;">những lời tiên đoán mới đây của thực vật tri này cứ tiếp tục trở thành hiện cùng đón xem trong video ngày hôm khi thần đồng tiên tri Ấn Độ đưa già tiết lộ mới về đại diện của pic 19 cả thế giới sẽ có biến động lớn năm 2022 khi thần đồng tiên tri Ấn apdl anand vừa phát hành một đoạn video mới vào ngày 19 tháng 7 qua đưa ra dự</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=45s" target="_blank">▶ Xem (45s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:10.210</code></td>
+                <td style="line-height:1.6; font-size:14px;">đoán rằng thế giới sẽ phải đối mặt với làn sóng dịch thứ ba trong vài tháng tới Nhưng đây chỉ phần nổi của tảng băng chìm thời kỳ tồi tệ nhất sẽ rơi vào tháng tư năm sau bồn mốc gian quan trọng anh giữa 7 2021 lúc này thế giới sẽ phải đối mặt với thay đổi mạnh mẽ phát sinh rất nhiều sự kiện Tuy nhiên đây mới chỉ là phần nổi của tảng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=70s" target="_blank">▶ Xem (70s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:35.750</code></td>
+                <td style="line-height:1.6; font-size:14px;">băng chìm ngoài ra sau khi sau một bắt đầu di chuyển ngược vào ngày 21 tháng 7 tình huống xấu sẽ thể hiện càng rõ rệt Ừ từ 6 đến 11 năm 2021 bất luận là quốc gia nào cũng đều phải đối mặt với làn sóng bệnh dịch lần thứ 3 Nhưng quy mô của đợt này sẽ nhỏ hơn là sóng 2 đã diễn ra trước đó video dịch có biết 19 chấn động</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=95s" target="_blank">▶ Xem (95s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:01.600</code></td>
+                <td style="line-height:1.6; font-size:14px;">lớn nhất sẽ diễn ra vào khoảng tháng tư năm 2022 khi sao mộc sao Thổ gặp nhau vì vậy có lẽ nó chỉ có thể được coi là làn sóng dịch thứ 2,5 từ ngày 21 tháng 12 năm 2002 một thời điểm Sao Hỏa và Sao Thổ gặp nhau sau khi bước vào mùa đông tình hình dịch bệnh sẽ tồi tệ hơn nhưng kinh tế bắt đầu hồi phục và không phải đối</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=121s" target="_blank">▶ Xem (121s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:30.260</code></td>
+                <td style="line-height:1.6; font-size:14px;">mặt với một cú sốc khác cho đến khoảng tháng tư năm 2022 mới phải đối diện những khó khăn ba thời điểm sao mộc và Thổ gặp nhau biến động lớn chính thức bắt đầu cả thế giới sẽ phải đối mặt với sự kiện và thay đổi khác nhau nền kinh tế cũng bị ảnh hưởng giai đoạn biến động này sẽ đến tình hình toàn cầu trong tương lai</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=150s" target="_blank">▶ Xem (150s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:56.690</code></td>
+                <td style="line-height:1.6; font-size:14px;">ừ ừ khi thần đồng tiên tri Ấn Độ chỉ đích danh khu vực chứa kho tàng tiêu diệt cô biết 19 cách Việt Nam không xa có một cậu bé tiên tri người Ấn Độ cho rằng thế giới cần sử dụng phương pháp chữa bệnh truyền thống để chống lại cô viết 19 v-app hirent một cậu bé được mệnh danh là thần đồng tiền chị Ấn Độ cho đến nay</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=176s" target="_blank">▶ Xem (176s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:22.610</code></td>
+                <td style="line-height:1.6; font-size:14px;">đã 5 lần dự đoán đúng diễn biến của đại dịch cô viết 19 và các thảm họa thiên nhiên toàn cầu đang chú ý trong thời gian gần đây anan đã nhắc cụ thể tới Đài Loan Trung Quốc và nói rằng thế giới cần học theo các phương pháp chữa bệnh truyền thống để chống lại dịch bởi đó là phương đã được nhân loại làm theo trong hàng ngàn năm nay</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=202s" target="_blank">▶ Xem (202s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:46.500</code></td>
+                <td style="line-height:1.6; font-size:14px;">anh kể từ khi được dịch có biết 19 Mới bùng phát annan đã nhiều dự đoán đúng vì vậy mỗi khi cậu tung ra một video mới có rất nhiều người quan tâm theo dõi các lời sấm của cậu theo mới nhất anan nói sẽ có thêm thảm họa vào mùa đông năm nay nhưng nền kinh tế sẽ dần phục hồi nhân loại sẽ phải đối mặt với một sự kiện chấn động mới cho</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=226s" target="_blank">▶ Xem (226s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:11.580</code></td>
+                <td style="line-height:1.6; font-size:14px;">đến sau tháng tư năm sau ở trong đoạn video mới anan còn nêu cụ thể rằng người dân đảo Đài Loan Trung Quốc đại lục và Đông Nam Á có dùng y học cổ truyền để chống lại bệnh tật nói về vấn đề này kênh hình tivi VPS Đài Loan cho rằng anan muốn nhắc tới các loại thuốc đông chống viêm phổi đồ uống thảo dược và một</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=251s" target="_blank">▶ Xem (251s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:37.890</code></td>
+                <td style="line-height:1.6; font-size:14px;">miếng dán giúp người khỏe mạnh tăng cường điều hòa miễn dịch anh theo chu tâm Hán của bác sĩ đông y tại chi nhánh nhân ái bệnh viện Thống Nhất Đài Bắc về từ đầu đại dịch có biết 19 các bác sĩ Trung Quốc đã sử dụng bài thuốc đông y và còn khuyến nghị một số cách thước để tăng hệ miễn dịch ở bvps dẫn lời bác sĩ Chu cho rằng việc sử</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=277s" target="_blank">▶ Xem (277s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:02.410</code></td>
+                <td style="line-height:1.6; font-size:14px;">dụng miếng dán lên các huyệt đạo ở lưng hồng chỉ dùng có tác chữa dị ứng do hen thể điều hòa Vấn đề đường ruột và dạ dày học hiện đại cũng đã xác nhận rằng tăng cường chức năng tiêu hóa có thể cơ chế miễn dịch sau đó ông Chu đề nghị rằng trong giai đoạn này người dân cần tăng cường Cải thiện sức khỏe Nói chung để tránh những nguy cơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=302s" target="_blank">▶ Xem (302s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:26.020</code></td>
+                <td style="line-height:1.6; font-size:14px;">tiềm ẩn từ coban 19 các bạn với những biến chủng mới nguy hiểm hơn lây lan nhanh hơn cả thế giới liên quan minh chống chọi với đại gia cô biết 19 số ca mắc mới mỗi ngày càng tăng dù các quốc đã có nhiều biện pháp kiềm chế nguy cơ lây lan của bệnh dịch cong wh tô vẫn đưa ra dự đoán về kịch bản thế giới sẽ cán mốc 300</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=326s" target="_blank">▶ Xem (326s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:48.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">triệu cao cô biết 19 và làm tới đâu lại một lần nữa nhắc nhở các quốc gia Không được chủ quan lơ là Trương dịch bệnh mà phải đi cao cảnh sát ngay cả khi vậy đã được kiểm soát tốt cùng lắng nghe những phân tích của wh trong phần tiếp theo video gạch a&amp;w Mio dự đoán thế giới cán mốc 300 triệu ca cô biết 19 vào năm tới kêu gọi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=348s" target="_blank">▶ Xem (348s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:11.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">cả thế giới hành động ở trong cuộc họp báo ngày 11 tháng 8 Tổng giám đốc tổ chức tế thế giới wh kêu gọi các nhà lãnh đạo góp phần làm chậm sự lây lan của cô viết 19 các tổ chức tế thế giới về các câu vừa cảnh báo rằng số ca nhiễm trên toàn cầu có thể vượt mốc 300 triệu người vào đầu năm tới nếu đại dịch tiếp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=371s" target="_blank">▶ Xem (371s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:36.029</code></td>
+                <td style="line-height:1.6; font-size:14px;">tục diễn biến theo xu hướng hiện tại cnpc đưa tin wh Oh kêu gọi các nhà lãnh đạo thế giới góp phần làm chậm sự lây lan của cô bet19 bằng cách cung cấp thêm vật tư xét nghiệm phương pháp điều trị và vắcxin có viết 19 cho các quốc gia nghèo hơn dự báo này được đưa ra chỉ một tuần sau khi về các bác Tô cáo 200 triệu cá liếm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=396s" target="_blank">▶ Xem (396s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:59.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">cô viết 19 trên toàn thế giới tổng giám đốc với các bác patros album Lee brice sub cho biết tại cuộc họp báo hôm ngày 11 tháng 8 với 4 biến thể đáng lo ngại nằm trong danh sách của wh bao gồm cả biến thể Delta có khả năng lây truyền cao ông khalid cho biết số ca nhiễm câu viết 19 thực tế toàn cầu còn hơn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=419s" target="_blank">▶ Xem (419s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:22.569</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhiều giờ có nhiều ca mắc không được báo cáo khalid nói nữa chúng ta chạm mốc 300 triệu hay và đạt bốc đó nhanh như thế nào phụ thuộc vào tất cả chúng ta khi các quan chức của w hôm mùng 10 tháng 8 cho biết họ cần một khoản tài trợ 7,7 tỷ đô la mỹ để giúp phân phối vắcxin Oxy và cung cấp dịch vụ y tế ở</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=442s" target="_blank">▶ Xem (442s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:47.310</code></td>
+                <td style="line-height:1.6; font-size:14px;">các nước thu nhập thấp ông khalid nhắc lại nhu cầu này hôm 11 tháng 8 năm yêu sự tham gia của các nhân viên chăm sóc sức khỏe được đào tạo thích hợp và sự cổ sùng các lựa chọn điều trị cho bệnh nhân ở tất cả mức độ bệnh lâm sàng từ nhẹ đến nè cho chúng ta đều đang đối mặt với điều này Cùng nhau ông terrace nói</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=467s" target="_blank">▶ Xem (467s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:10.169</code></td>
+                <td style="line-height:1.6; font-size:14px;">hôm 11 tháng 8 nhưng thế giới đang không hành động theo suy nghĩ đó từ tuần trước wh tô đã kêu gọi các quốc gia giàu có hoãn tiêm mũi vắc xin có biết 19 tăng cường để đang phát triển thể bắt đầu tiên cho phần lớn dân số của họ ông tarit trước đây đã đưa ra mục tiêu tiêm chủng 10 trăm dân số thế giới vào cuối tháng 9 và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=490s" target="_blank">▶ Xem (490s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:34.390</code></td>
+                <td style="line-height:1.6; font-size:14px;">40 phần trăm dân số vào tháng 12 w bạn ao ước tính chỉ dưới hai Châu Phi được tiêm chủng đầy đủ và một số quốc gia này vẫn chưa bắt đầu vắcxin để so sánh hơn nửa dân số Mỹ đã được tiêm có biết 19 đầy đủ theo trung tâm kiểm soát và phòng ngừa dịch bệnh Mỹ Vâng thưa quý vị có biết 19 khiến đảo</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=514s" target="_blank">▶ Xem (514s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:00.180</code></td>
+                <td style="line-height:1.6; font-size:14px;">lộn là vậy nhưng mà Nguồn gốc của loại virus này hiện vẫn câu hỏi gây nhiều tranh cãi cho các nhà khoa học và giới chuyên gia điều rằng virus này có nguồn gốc từ phòng thí nghiệm nào đúng xuất hiện lần đầu tiên tại Vũ Hán Trung Quốc vào cuối năm 2019 nhưng tốc độ lây lan của virus đã chóng toàn cầu đe dọa mạng sống hàng tỷ dân trên thế</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=540s" target="_blank">▶ Xem (540s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:19.350</code></td>
+                <td style="line-height:1.6; font-size:14px;">giới trong một nghiên cứu mới đây một nhóm các nhà khoa học hàng đầu thế đã cùng nhau xem xét lại bằng chứng khoa học về nguồn gốc của loại virus nguy hiểm này vậy trực Sao lại rút này tới từ động cùng lắng nghe hay nhưng sao đây khi phân tích mới nhất về nguồn gốc có biết 19 và tuyên bố bất ngờ của các nhà</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=559s" target="_blank">▶ Xem (559s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:39.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">khoa học hàng đầu khi một nhóm các nhà bao gồm virus thế giới và người từng đoạt giải Nobel đã cùng nhau xem lại các bằng chứng khoa học về nguồn gốc có biết 19 sau khi thế giới vượt qua cột mốc 4 triệu ca tử vong do coban và các biến thể mới gây ra sự hỗn loạn ở cộng đồng Chưa được tiêm vắcxin cuộc tranh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=579s" target="_blank">▶ Xem (579s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:04.980</code></td>
+                <td style="line-height:1.6; font-size:14px;">luận về nguồn gốc có biết 19 tiếp tục diễn ra sôi nổi và mới đây nhất một nhóm các nhà khoa học bao gồm virus học hàng đầu thế giới và một người từng đoạt giải Nobel đã cùng nhau xem xét lại Các bằng chứng khoa học và kết luận rằng hiện không có nào cho thấy sát Coffee 2 xuất phát từ phòng thí nghiệm nhà virus học là tác giả chính của bài</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=604s" target="_blank">▶ Xem (604s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:28.180</code></td>
+                <td style="line-height:1.6; font-size:14px;">phân tích ourmatch cho biết phân tích cẩn thận và quan trọng của chúng tôi về dữ liệu hiện có không cung cấp bằng chứng ủng hộ ý tưởng sắc Coffee 2 nguồn gốc từ phòng thí nghiệm biết rằng không thể loại trừ hoàn toàn giải quyết cô viết 19:00 rỉ từ phòng thí nghiệm nhóm các nhà khoa học đã Tóm tắt các bằng chứng cho thấy xác Coffee 2 có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=628s" target="_blank">▶ Xem (628s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:50.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">nguồn gốc tự nhiên và lập luận rằng các hoạt động của con người chẳng hạn như phá rừng và buôn bán vật hoang dã đã nhiều lần đưa chúng ta tình huống va chạm với các loại virus mới khoa học cũng cảnh báo rằng việc tập trung vào giả thuyết phòng thí nghiệm đang làm sao nhãn các nhiệm vụ khoa học cấp bách hơn chẳng hạn như điều tra động</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=650s" target="_blank">▶ Xem (650s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:12.110</code></td>
+                <td style="line-height:1.6; font-size:14px;">vật mang virus Coffee 2 hoặc chuẩn bị cho đại dịch tiếp theo nhà học ronald onstage từ viện Francis crick người không tham gia vào bản phân tích này nhận định thân này cung cấp một mô tả rõ ràng hợp lý về các sự kiện virus học đã xảy ra trong thời gian bú xuất hiện bằng chứng củng cố giả thuyết xác Coffee 2 có nguồn gốc tự</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=672s" target="_blank">▶ Xem (672s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:36.980</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhiên được tìm thấy trong các group có mối liên hệ chặt chẽ với sát Coffee 2 ở rơi và tt và thông qua việc con người tương tác với những động vật đó bài phân tích viết mở đang được bình duyệt cũng trích dẫn Các bằng chứng khác không cùng cố giải quyết rò rỉ từ phòng thí nghiệm Ví dụ như Xác ub20 có khả năng lây nhiễm sang chuột một mô</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=696s" target="_blank">▶ Xem (696s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:01.370</code></td>
+                <td style="line-height:1.6; font-size:14px;">hình động vật được lựa chọn để nghiên cứu khả năng lây nhiễm của virus và nếu ai đó tạo ra một cách nhân trong phòng thí nghiệm sẽ có dấu hiệu di chuyển qua quá trình đó tự xác Coffee 2 và cho đến nay chưa có dấu hiệu nào như vậy được tìm thấy các nhà khoa học biết Ông tây nói bài phân tích ủng hộ mạnh mẽ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=721s" target="_blank">▶ Xem (721s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:24.770</code></td>
+                <td style="line-height:1.6; font-size:14px;">giả thuyết nguồn gốc tự nhiên của virus và việc sau đó đã thích ứng với con người mặc dù một số ca mắc có viết 19 được ghi nhận ban đầu liên quan đến khu chợ hải sản ở Vũ Hán Nhưng hiện vẫn chưa có bằng chứng dịch tễ học nào kết nối xác Coffee 2 với Viện virus Vũ Hán lời các nhà khoa nghiên cứu về loại Corona ở rơi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=744s" target="_blank">▶ Xem (744s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:50.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">Steven một nhà virus học ở viện Chibi ở Sydney Úc cho biết trong tác giả thuyết này nguồn lây chính có thể là một nhân viên bị nhiễm bệnh Và đã mang virus về nhà sau khi trong phòng thí nghiệm tuy nhiên điều này không được lại bất kỳ KF không chỉ định nào cho tổng giám đốc wh loại trừ khả năng của biết 19 xuất phát từ phòng thí</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=770s" target="_blank">▶ Xem (770s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:13:16.769</code></td>
+                <td style="line-height:1.6; font-size:14px;">nghiệm Vũ Hán anh nhìn chung các chuyên gia Hiện đồng ý rằng kịch bản có thể xảy ra nhất là virus đã lưu hành trong động vật hoang dã lây lan sang người sau tiếp xúc với con và đó tiến hóa tự nhiên để thích nghi người ở Tuy nhà miễn dịch học nikola lifepak Sky từ đại flinders Úc ít chắc chắn hơn nói rằng bản thân tích mới</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=796s" target="_blank">▶ Xem (796s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:13:42.269</code></td>
+                <td style="line-height:1.6; font-size:14px;">cùng cấp bằng chứng tối thiểu và không có kết luận chắc chắn petryk ai nói nguồn gốc thực sự của virus vẫn còn là một phán quyết mở giữa hai khả năng kiện lan truyền tự nhiên từ 1 vật trung gian vẫn chưa được xác định hoặc một tai nạn trong phòng thí nghiệm dựa trên kiến thức thực tế cho đến nay không có khả năng nào có thể được chứng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=822s" target="_blank">▶ Xem (822s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:14:05.639</code></td>
+                <td style="line-height:1.6; font-size:14px;">minh nhà dịch tễ học bệnh truyền nhiễm rèm hút tại Đại Cambridge cho biết họ xem xét những điều không chắc chắn luôn tồn tại xung quanh các cuộc tra bà cũng lưu ý rằng thể loại trừ hoàn toàn một tai nạn trong phòng thí nghiệm nhưng họ cũng muốn nhấn mạnh điều này rất khó xảy ra theo nhóm nghiên cứu việc top Virus lây truyền từ động vật giành động vật và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=845s" target="_blank">▶ Xem (845s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:14:29.819</code></td>
+                <td style="line-height:1.6; font-size:14px;">sau đó sang người trong lịch sử là bằng chứng Củng cố thêm cho nguồn gốc động vật của sắt Coffee 2 họ biết tất cả các virus Corona trước đây của con người đều có nguồn gốc từ động vật cũng như đại đa số virus ở người các chuyên gia thừa nhận rằng nguồn gốc động vật chính xác của SAJ Coffee 2 có thể không bao giờ được tìm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=869s" target="_blank">▶ Xem (869s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:14:54.100</code></td>
+                <td style="line-height:1.6; font-size:14px;">thấy điều này có lẽ đã tạo điều kiện cho giả thuyết rò rỉ trong phòng thí nghiệm ngày từ đầu anh thật vậy nguồn gốc động vật của nhiều mầm bệnh nổi tiếng ở người bao gồm virus Ebola virus viêm gan virus bại liệt và các Corona khác vẫn chưa được xác định nhóm nghiên cứu viết ở Tuy nhiên có một số điều chắc chắn hơn các thuyết âm mưu và tin đồn là cực kỳ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=894s" target="_blank">▶ Xem (894s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:15:20.310</code></td>
+                <td style="line-height:1.6; font-size:14px;">nguy hiểm thậm chí gây chết người và chúng ta phải rút ra bài học từ đại dịch này để bảo vệ bản thân vào những lần sau phân tích mới được công bố trên kho dữ liệu nghiên cứu Ronaldo trước đó nhóm 2 nhà khoa học anh và Uy nói rằng họ đã phát hiện ra bằng chứng cho thấy cô biết 19:00 rỉ từ phòng thí nghiệm gần</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=920s" target="_blank">▶ Xem (920s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:15:42.450</code></td>
+                <td style="line-height:1.6; font-size:14px;">đây hai chuyên gia Mỹ cũng khẳng định chắc Coffee hay là quái vật và con người tạo ra [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XJl9qJrlQg8&t=942s" target="_blank">▶ Xem (942s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=eMZU1jl2kys" target="_blank" class="movie-title">🎬 [4K직캠] BABYMONSTER(베이비몬스터) - SHEESH</a>
+                <span class="badge">2 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: [,b,-,s | Cột 5: 4,a,-,h</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:02.520</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Hãy nhìn xem. từ tay Naeulla, người đã ra ngoài. [âm nhạc] Đúng Borani, đây là điệu nhảy chúc phúc, Lee Hot Poom Sự chấn động của khí quyển sẽ là Báo cáo tạm thời Joy [âm nhạc] Đúng Đứng yên nào, tôi Trời lạnh, vậy chúng ta cùng xem nào. [âm nhạc] Đi lên, đi lên Thiết bị Hano Hano Thế giới BAB [âm nhạc] của mon</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=eMZU1jl2kys&t=2s" target="_blank">▶ Xem (2s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:25.920</code></td>
+                <td style="line-height:1.6; font-size:14px;">b m [âm nhạc] Được rồi, đến phần tạo dáng. Hai-một.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=eMZU1jl2kys&t=145s" target="_blank">▶ Xem (145s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+    <div class="pagination"><a href="web_177.html" class="btn">◀ web_177.html</a><span class="current">🌐 WEB 178 / 455</span><a href="web_179.html" class="btn">web_179.html ▶</a></div>
+</div>
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin: 15px 0; background: #fff; padding: 10px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+    <div style="font-weight: bold; color: #1e3a8a;">🔍 TÌM KIẾM NHANH TRONG TRANG</div>
+    
+
+</body>
+</html>

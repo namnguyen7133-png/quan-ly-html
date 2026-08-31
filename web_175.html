@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kho Phim - Web 175</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f8fafc; padding: 20px; color: #0f172a; margin: 0; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        .header { background: #1e3a8a; color: white; padding: 15px 20px; border-radius: 8px; margin-bottom: 20px; }
+        .movie-card { background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .movie-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; margin-bottom: 8px; }
+        .movie-title { font-size: 16px; font-weight: bold; color: #1e3a8a; text-decoration: none; }
+        .badge { background: #dbeafe; color: #1e40af; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th, td { border-bottom: 1px solid #e2e8f0; padding: 10px; text-align: left; vertical-align: top; }
+        th { background: #f1f5f9; }
+        .btn-play { background: #ef4444; color: white; text-decoration: none; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold; display: inline-block; }
+        .pagination { display: flex; justify-content: center; align-items: center; gap: 15px; margin: 25px 0; }
+        .btn { padding: 8px 16px; background: #2563eb; color: white; border-radius: 5px; text-decoration: none; font-weight: bold; font-size: 13px; }
+        .current { font-weight: bold; font-size: 14px; color: #475569; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h2 style="margin:0;">📁 KHO PHIM LƯU TRỮ - WEB_175.HTML</h2>
+        <p style="margin:5px 0 0 0; font-size:12px; opacity:0.8;">Đã lấy tiêu đề chuẩn & Gộp đoạn văn bản hoàn chỉnh!</p>
+    </div>
+
+    <div class="pagination"><a href="web_174.html" class="btn">◀ web_174.html</a><span class="current">🌐 WEB 175 / 455</span><a href="web_176.html" class="btn">web_176.html ▶</a></div>
+    
+        
+
+
+
+<div style="margin: 20px auto; text-align: center; background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #e2e8f0;">
+    <input type="text" id="globalSearchInput" placeholder="🔍 Nhập từ khóa để tìm nhanh nội dung thoại..." oninput="filterTable()" style="padding: 10px 15px; width: 60%; border: 2px solid #3b82f6; border-radius: 6px; outline: none; font-size: 16px; background: #fff;">
+</div>
+<script>
+function filterTable() {
+    var input = document.getElementById("globalSearchInput");
+    var filter = input.value.toLowerCase().trim();
+    
+    // Tìm tất cả các bảng trên trang (hoặc các khối dòng)
+    var rows = document.querySelectorAll("table tr");
+    
+    for (var i = 1; i < rows.length; i++) { // Bắt đầu từ 1 để bỏ qua dòng tiêu đề th
+        var row = rows[i];
+        var textContent = row.textContent || row.innerText;
+        
+        if (filter === "" || textContent.toLowerCase().indexOf(filter) > -1) {
+            row.style.display = ""; // Hiển thị nếu khớp hoặc ô tìm kiếm trống
+        } else {
+            row.style.display = "none"; // Ẩn đi nếu không khớp
+        }
+    }
+}
+</script>
+
+<div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=INjEav3CEOY" target="_blank" class="movie-title">🎬 Tìm Ra Nguyên Nhân Khiến 40 Học Sinh Ngộ Độc Tập Thể Tại Quảng Trị</a>
+                <span class="badge">31 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: t,r,n,n,k,4,h,s,n,đ,t,t,t,q,t | Cột 5: ì,a,g,h,h,0,ọ,i,g,ộ,ậ,h,ạ,u,r</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giác Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. tìm ra nguyên nhân khiến 40 học sinh ngộ độc tập thể tại Quảng Trị. Chi cục an toàn vệ thực phẩm tình Quang ngày mùng 0 tháng 10 cho biết, xét nghiệm viện Pastor Nha Trang đã phát hiện chủng Basilius Sarius chính là nguyên nhân gây ngộ độc có trong mẫu của thực phẩm và bệnh phẩm của</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:54.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">các học sinh bị ngộ độc tập thể ở Quảng Trị. Theo đó, vào khoảng 8 gi ngày 26 tháng có 40 học sinh nghi là bị ngộ độc thức ăn sau bữa sáng tại trường phổ thông dân tộc bán trú tiểu học Kim Thủy. Ngay sau khi vụ dược này xảy ra, nhà trường đã phối hợp với chính quyền và phụ huynh huy động xe để chở học sinh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=54s" target="_blank">▶ Xem (54s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:18.479</code></td>
+                <td style="line-height:1.6; font-size:14px;">đến bệnh viện đa khoa Lệ Thủy để thăm khám và điều trị. Vụ việc này gây ra nhiều luồng thông tin trái chiều bức xúc trên mạng xã hội. Ngày mùng 0 tháng 10, Ủy ban nhân dân Kim Ngân, tỉnh Quang Trị ra quyết định tam đình chỉ công tác 15 ngày đối với phó hiệu trưởng phụ trách bán trú ở trường phổ thông dân tộc tiểu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=78s" target="_blank">▶ Xem (78s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:40.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">học kim thủy. Sáng mùng 7 tháng 10 thì chị cục an toàn vệ sinh thực phẩm, Sở tế Quảng Trị cho biết đã nhận được kết xét nghiệm đến từ viện Pter Nha Trang. Liên quan vụ 40 học sinh trường phổ thông dân tộc bán trú tiểu Kim Thủy thuộc xã Ngân nghi là bị ngộ độc thực phẩm này. Kết quả kiểm nghiệm cho biết phát hiện</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=100s" target="_blank">▶ Xem (100s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:05.159</code></td>
+                <td style="line-height:1.6; font-size:14px;">trủm Pacyus Cerius sinh ra độc tố trong một mẫu thực phẩm và một mẫu bệnh phẩm, ba 11 còn lại không tìm thấy vi khuẩn gây bệnh. pasyus sinh ra độc tố có tên là nonamolic enterotoxin trong mẫu thức ăn và một bệnh phẩm còn ma thực phẩm 11 lại không có phát hiện vi khuẩn gây bệnh độc tố non haemotic enterotoxin sản sinh ra ghi bệnh phát triển trong ruột một trong</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=125s" target="_blank">▶ Xem (125s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:41.760</code></td>
+                <td style="line-height:1.6; font-size:14px;">những nguyên nhân gây ngộ đầu thực phẩm hương liên quan tới được nấu chín nhưng để nguội hoặc là bảo quản không đúng cách. Có một điều đáng nói ngay sau khi vụ độc ngộ độc này xảy ra, có nhiều đơn thư tố cáo đều liên quan đến bà Đỗ Thị Hồng Huế là phó hiệu trưởng của nhà trường. Nội dung tố cáo phụ huynh và giáo viên đờ đây cho</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=161s" target="_blank">▶ Xem (161s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:04.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">rằng bà Huế đã độc quyền bếp ăn, không cho ai tiếp cận của nhà trường. Bà Huế cũng là người ngăn cản việc đưa học sinh đi cấp cứu và ra thông tin rằng vụ ngô độc là do các em mua đồ ăn sáng từ bên ngoài nhằm đánh lửa dư luận. Trước phản ứng quyết liệt của phụ huy học sinh, ngày mùng 0 tháng 10, chính quyền xã Kim Ngân đã ra</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=184s" target="_blank">▶ Xem (184s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:28.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">định tạo địa chỉ công tác của bà Huế để chờ kết quả xử lý vụ việc. Lãnh đạo tỉnh Quảng Trị nói gì về này? Ông Hoàng Nam là Phó Chủ tịch thường trực Ủy ban nhân dân tỉnh Quảng Trị khẳng định sự việc ở trường phổ thông dân tộc bán trú tiểu học Kim Thủy thuộc thầm quyền giải quyết của nhân xã Ngân. Xong các sở ngành cấp tỉnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=208s" target="_blank">▶ Xem (208s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:54.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">phải hỗ trợ tích cực để minh bạch hóa vụ việc này, sớm ổn định dạy học. Niềm tin phụ huynh bị lung lay. Vụ mà hơn 40 sinh trường phổ thông dân tộc bán trú tiểu học Kim Thủy xã Kim Ngân, Quảng Trị nhập viện trong bữa ăn sáng tại trường. Cùng với việc phụ huynh đồng loạt không có đưa 75 học sinh đến lớp đã khiến cho dư luận đặc biệt quan</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=234s" target="_blank">▶ Xem (234s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:17.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">tâm. Sau nhiều cuộc họp, lãnh đạo tỉnh Quảng Trị lên tiếng và phải yêu cầu xử lý dứt điểm để lấy lại niềm tin cho phụ huynh và học sinh. Như báo Tiền Phong đưa tin, sáng 26 tháng có hàng chục học của trường phổ thông du dân tộc bán trú tiểu kim thủy xuất hiện, triệu chứng buồn nôn, đau bụng và phải nhập viện cầp cứu. Clip</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=257s" target="_blank">▶ Xem (257s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:40.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">ghi lại cảnh trong phòng y tế của trường với sự hiện diện ban giám hiệu, trong đó có người được cho là bà Đỗ Thị Hồng Huế, Phó trưởng phụ trách bán trú chỉ đạo nhân viên y tế không cho học sinh đi bệnh viện nếu chưa có ý kiến lãnh đạo càng khiến phụ huynh bức xúc. Ngay sau đó, 75 học sinh bán trú được cha mẹ cho nghỉ học. Nhiều phụ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=280s" target="_blank">▶ Xem (280s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:03.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">huynh khẳng định họ không còn tin tưởng và chất lượng bữa ăn cũng như là sự an toàn của con em tại trường. Nhất khi người phụ trách bán trú lại để xảy ra sự cố nghiêm trọng này. Trước sức ép của phụ huynh, xã Kim Ngân đã quyết định tạm đình chỉ công tác đối với bà Đỗ Thị Hồng Huế để chờ cơ quan chức năng kết luận về vụ việc. Ngay khi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=303s" target="_blank">▶ Xem (303s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:27.560</code></td>
+                <td style="line-height:1.6; font-size:14px;">Huế bị định chỉ công tác, 75 phụ huynh đồng loạt được còn đến trường để tiếp tục học tập. Bà Lê Thị Hương là giám đốc Sở Giáo dục Đào tạo tỉnh Quảng Trị cho biết, phụ huynh đã yêu cầu thay đổi đơn vị cung cấp thực phẩm nhân viên cấp dưỡng và đình chỉ đối với bà Đỗ Thị Hồng Huế. Nếu như sau 15 ngày mà</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=327s" target="_blank">▶ Xem (327s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:49.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">còn trở lại trường, phụ huynh sẽ tiếp tục cho con nghỉ học. Trong khi đó, ngành tế tỉnh Quảng Trị cũng nhìn nhận vụ việc ở Kim Ngân chính là lời cảnh báo lớn. Bà Diệp Thị Minh Quyết giám đốc Sở tế cho biết rằng sẽ phối hợp với Sở Giáo dục kiểm tra đồng loạt bếp ăn trường học, đặc biệt là những nơi phản ánh của dư luận. Chúng ta phải đảm bảo</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=349s" target="_blank">▶ Xem (349s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:13.479</code></td>
+                <td style="line-height:1.6; font-size:14px;">bữa ăn bán trú thực sự được an toàn, chất lượng. Đây là yếu tố căn bản để phụ huynh được tâm. Quan điểm của tỉnh, xã phải chủ trì giải quyết. Phát biểu tại phiên họp thường kỳ ủy ban nhân dân tỉnh tháng 9, ông Hoàng Nam là Phó Chủ tịch thường trực tỉnh Quảng Trị nhấn mạnh trường phổ thông dân tộc bán trú tiểu học Kim Thủy</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=373s" target="_blank">▶ Xem (373s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:39.319</code></td>
+                <td style="line-height:1.6; font-size:14px;">hiện thị trực thuộc Ủy ban nhân dân xã Kim Ngân. Theo phân cấp cán bộ sự của trường nằm trong thẩm lý thẩm quyền quản xã. Vì vậy vụ việc phát sinh đặc biệt liên quan đến trách nhiệm của cán bộ phải do ủy ban nhân dân xã chủ trì giải quyết. Về vấn đề toàn thực phẩm, đặc biệt là sự cố vừa qua ở xã Kim Ngân, Ủy ban nhân</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=399s" target="_blank">▶ Xem (399s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:01.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">dân xã phải là đơn vị chủ trì xử lý vụ việc này. Đây trách nhiệm được phân cấp rõ ràng. Tuy nhiên, không có nghĩa là xã phải tự loay hoay. Các đơn vị chức năng cấp tỉnh, nhất Sở tế và Sở Giáo dục Đào tạo phải hỗ trợ tích cực liên quan đến chuyên môn, quy trình pháp lý để có căn cứ xử lý minh bạch kịp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=421s" target="_blank">▶ Xem (421s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:22.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">thời. Ông Nam nói. Theo ông Hoàng Nam thì việc mà xác định rõ về vai trò thầm quyền của từng cấp chính quyền là một điều hết sức cần thiết. Nếu mà xã không xử lý, đùn đẩy lên cấp trên sẽ làm kéo dài vụ việc gây mất ổn định tình hình dạy và học ở địa phương. Phó Chủ tịch thường trực Ủy ban nhân dân tỉnh Quảng Trị yêu cầu các cơ sở ngành</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=442s" target="_blank">▶ Xem (442s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:45.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">chuyên môn khẩn trương phối hợp kiểm nghiệm đưa ra kết luận chính thức về nguyên nhân vụ độc ngộ độc và trách nhiệm cụ thể của từ người. Trên cơ sở đó ủy ban nhân dân xã Kim Ngân phải có kết quịnh quyết định xử lý dứt điểm đối với cá nhân tập thể liên quan. Các cầ cấp tỉnh cần phải có những lời khẳng định về</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=465s" target="_blank">▶ Xem (465s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:05.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">mặt chuyên môn kết luận mang tính pháp lý rõ ràng. Trên nền đảng đó, xã sẽ có quyết định xử về đảm bảo minh bạch, thuyết phục đối với phụ huynh. Mục tiêu cuối cùng là học sinh sớm trở lại trường và phụ thì phải yên tâm gửi gắm con em, ông Nam Trấn Mạnh. Ông cho biết rằng vụ việc là một bài học kinh nghiệm đắt giá đối với toàn hệ thục giáo</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=485s" target="_blank">▶ Xem (485s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:29.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">dục của tỉnh Quảng Trị. Không thể để xảy ra sự cố rồi mới đi giải quyết được. Cần phải xây dựng cơ chế phòng ngựa, giám sát bệ ăn thường xuyên. Việc xử lý dứt điểm vụ việc không chỉ là trách nhiệm trước mắt mà với phụ huynh học sinh và học sinh ở Kim Ngân còn là thước đo cho toàn bộ hệ thống giáo dục y tế của Kỳ Quảng Trị. Không có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=509s" target="_blank">▶ Xem (509s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:52.519</code></td>
+                <td style="line-height:1.6; font-size:14px;">để sự việc tương tự tái diễn ở bất kỳ trường học nào khác trên địa bàn. Để phòng ngộ độc thực phẩm, cần áp dụng quy trình kiểm ba bước. Bảo làm vệ sinh an toàn phẩm. Học đường một nhiệm vụ lâu dài đòi hỏi đến sự vào cuộc của đồng bộ, nhà trường, phụ huynh, đơn vị cung ứng cơ quan quản lý. Khi mà có sự phối hợp chặt chẽ,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=532s" target="_blank">▶ Xem (532s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:19.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">học sinh mới được bảo vệ an toàn tuyệt đối, qua đó yên tâm tập, rèn luyện, phát triển diện trong một môi trường giáo dục lành mạnh. Để ngăn ngừa tình trạng ngô độc, cô Quang Thị Xuân cho biết, nhà trường đã thiết lập một quy trình kiểm soát nghiêm ngặt bắt đầu từ khâu nhập thực phẩm, chế biến. bảo quán lưu mẫu đến phân phối. Nhà trường</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=559s" target="_blank">▶ Xem (559s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:41.839</code></td>
+                <td style="line-height:1.6; font-size:14px;">chỉ kế ký hết đồng với những nhà cung cấp có giấy tờ pháp lý chứng nhận an toàn đầy đủ, đồng thời yêu cầu cam kết trách nhiệm rõ ràng. Cả BP sẽ được kiểm tra định kỳ hợp giám sát đột xuất, đặc biệt là chú trọng đến khâu bảo quản và thời hạn sử dụng thực phẩm. Cùng với đó, đội ngũ cấp dưỡng sẽ thường xuyên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=581s" target="_blank">▶ Xem (581s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:02.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">được tập huấn, bồi dưỡng kiến thức về vệ sinh an toàn thực phẩm để nâng cao kỹ năng, ý ngành nghiệp. Nhà trường cũng sẽ tăng cường phối hợp với phụ huynh, cơ quan y tế, chính quyền địa phương tạo ra một mạng lưới giám sát nhiều tầng nhằm hạn chế rủi ro. Đối với trường nội trú, nơi học sinh ăn ở hàng ngày, ngoài cái việc đảm bảo về bữa</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=602s" target="_blank">▶ Xem (602s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:23.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">an toàn, do dinh dưỡng luôn luôn là mối quan tơ hàng đầu. Nguyên tắc đầu tiên tất cả thực phẩm đưa vào bếp ăn phải có nguồn gốc rõ ràng, tươi ngon, không tôn dư tổn đọng hóa chất và được kiểm tra kỹ lưỡng trước khi chế biến. Khẩu phần ăn xây dựng cân đối, đảm bảo phải đủ nhóm dưỡng chất cần thiết như là tinh bột, đạm, béo, vitamin và các</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=623s" target="_blank">▶ Xem (623s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:47.519</code></td>
+                <td style="line-height:1.6; font-size:14px;">khoáng chất phù hợp với độ tuổi, giới tính và nhu cầu phát triển của học sinh. Nhà trường cũng phải kết hợp linh hoạt giữa thực phẩm có sẵn tại địa phương với nguồn bổ sung từ bên ngoài vừa bảo đảm dinh dưỡng tiết kiệm chỉ phị. cạnh đó thì công tác vệ sinh và chế biến phục vụ sẽ phải được thực hiện nghiêm ngặt. Khu vực bếp, dụng cụ nấu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=647s" target="_blank">▶ Xem (647s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:09.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">nướng, nơi ăn uống phải được giữ sạch sẽ. Đội ngũ cấp dưỡng tuần thủ quy định về vệ sinh cá nhân. Không chỉ chú trọng yếu tố an toàn, nhà trường cần phải quan tâm đến sự đa dạng, hấp dẫn của thực đơn. Thay đổi món ăn thường xuyên để học sinh ngon miệng, hứng thú hơn với bữa cơm nội trú. Một bữa đầy đủ, an toàn và hấp dẫn không chỉ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=669s" target="_blank">▶ Xem (669s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:32.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">giúp các em đảm bảo sức khỏe mà còn góp phần hình thành thói quen dinh dưỡng lanh mạnh, lâu dài. Cô Xuân nhấn mạnh. Theo thì bảo làm toàn thực phẩm trong trường nhiệm vụ chung, cần phải sự đồng hành của cả nhà trường, cả phụ huynh, cơ quan quản lý và cộng đồng. Chỉ khi có sự phối hợp chặt chẽ từ nhiều phía, học sinh mới thực được bảo vệ,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=692s" target="_blank">▶ Xem (692s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:56.079</code></td>
+                <td style="line-height:1.6; font-size:14px;">yên tâm học tập, rèn luyện, phát triển toàn diện trong môi trường giáo dục an toàn. [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INjEav3CEOY&t=716s" target="_blank">▶ Xem (716s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=XQhYOxL2Ql8" target="_blank" class="movie-title">🎬 Quá Nguy Hiểm Khi Dùng CHANH MUỐI HỘT CHỮA BỆNH, Bác Sĩ Lên Tiếng</a>
+                <span class="badge">34 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: q,n,h,k,d,c,m,h,c,b,b,s,l,t | Cột 5: u,g,i,h,ù,h,u,ộ,h,ệ,á,ĩ,ê,i</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giác Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. Quá nguy hiểm khi dùng chanh mối hột để chữa bệnh. Bác sĩ lên tiếng. Trong thời gian gần đây, tài khoản mạng xã hội, các nhóm chữa lành tự nhiên đang lan truyền chia sẻ rầm rộ với nhau một phương pháp chữa bách bệnh bằng cách sử dụng nước chanh pha với muối hột.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:52.840</code></td>
+                <td style="line-height:1.6; font-size:14px;">Không ít người đã bỏ điều trị để áp dụng phương pháp này. Các chuyên gia cho biết điều vô cùng nguy hiểm, có thể ảnh hưởng trực tiếp đến người bệnh. Chỉ uống nước chanh mối hột để chữa Không ít đã làm theo phương pháp này. Thậm chí có người bỏ điều trị tại cơ sở tế để chữa lành bằng tự nhiên chưa được kiểm chứng. Điển hình một tài khoản có tên Bơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=52s" target="_blank">▶ Xem (52s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:20.799</code></td>
+                <td style="line-height:1.6; font-size:14px;">thực vật với gần 650.000 lượt theo dõi trên trang Facebook. Tài khoản này thường xuyên chia sẻ phương pháp chữa lành tự nhiên bằng cách uống nước chanh mỗi hột tức mỗi hạt. Những video này đăng tài thu hút lượng lớn người xem lẫn bình luận. Trong những video này, nam thanh niên hướng dẫn mọi người uống nước chanh pha với muối để chữa được nhiều bệnh từ trào</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=80s" target="_blank">▶ Xem (80s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:45.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngược, viêm vét dạ dày, các vấn đề liên quan đến đường ruột, táo bón hay là những căn bệnh mà gọi tây y, người ta suy thận, tim mạch vân vân. này hướng dẫn uống nước chanh ấm vào mỗi hột buổi sáng nhưng là khi bụng rỗng, mới thức dậy tối trước đi ngủ. Ban đầu có thể 1/3 thìa cà phê muối, sau đó tăng lên pha với</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=105s" target="_blank">▶ Xem (105s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:13.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">nước chanh ngấm. Chỉ công thức này, nam thanh niên nói là sẽ chữa được bạch bệnh. Tin tưởng nhiều người đã bỏ đơn thuốc của bác sĩ để chữa lành bằng phương pháp này. Những nội dung này khẳng định các mẹo dân gian có thể thay thế hoàn toàn thuốc men, bác bỏ những thành tựu của học hiện đại, thậm chí khiến cho nhiều người có tâm lý ngờ vực cơ sở y tế,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=133s" target="_blank">▶ Xem (133s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:37.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">cho bác sĩ. Các chuyên gia cảnh báo tin giả y khoa có thể dẫn đến trì hoãn việc điều trị, làm bệnh càng ngày càng nặng thêm, gây nguy hiểm cho tính mạng. Phương pháp phản khoa học. Nói về trào lưu này, bác sĩ Nguyễn Huy Hoàng là thành viên Hội học dưới nước và oxy cao áp Việt Nam cho biết, phương pháp này thì thường nhấn mạnh đến khả năng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=157s" target="_blank">▶ Xem (157s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:03.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">thải độc, làm sạch đường ruột và hỗ trợ sức khỏe tổng thể. Tuy nhiên, từ góc nhìn học hiện đại cần phải đánh giá kỹ lưỡng cả lợi ích tiềm năng lẫn rủi ro nghiêm trọng của phương pháp này. Theo bác sĩ Hoàng thì trong quả tranh chứa nhiều vitamin C, flavonoid và axit citric mang lại một số lợi ích lớn như là tăng cường hợ miễn dịch nhờ vitamin</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=183s" target="_blank">▶ Xem (183s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:27.239</code></td>
+                <td style="line-height:1.6; font-size:14px;">C, ngăn ngừa sỏi thận, canxi osalat thông qua cơ chế kiềm hóa nước tiểu. cải thiện hấp thụ sắt không có hme đến từ thực vật, hỗ trợ tiêu hóa nhẹ khi mà dùng liều nhỏ và điều độ. Tuy nhiên thì uống nước chanh với lượng lớn thường xuyên sẽ đối diện nhiều rủi ro như là mòn men răng do tính axit cao làm nặng thêm cái viêm loát dạ dày lợi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=207s" target="_blank">▶ Xem (207s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:55.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">tiểu quá mức gây ra mất nước nếu như dùng nhiều. Bên cạnh đó, người cho muối tức là chất điện giải thiết yếu và nước chanh để uống hàng ngày. Thực tế thì người Việt Nam ta đang tiêu thụ gấp đôi lần khuyến cáo của VFHO, 9,4 g/ên m1 ngày so với nhỏ hơn 5 ngày. Hậu quả việc thừa muối sẽ dẫn đến việc tăng huyết áp, gây hại thận, thúc đẩy suy</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=235s" target="_blank">▶ Xem (235s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:20.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">thận mặt và tăng nguy cơ loãng xương ung thư dạ dày. Vì vậy cái việc là uống nước chanh muối có thể mang lại lợi ích điện giải nhưng mà chỉ đúng khi chúng ta pha loãng. Tuy nhiên để dẫn đến quá tải natri chanh sẽ giúp chống sỏi, muối thì lại thúc đẩy hình thành sỏi. Đặc biệt là việc kết hợp axit cộng với muối sẽ làm kích ứng niêm mạc dạ dày</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=260s" target="_blank">▶ Xem (260s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:45.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mạnh. Các khái niệm như là âm, dương hay hóa hoàn toàn phi khoa học. Bác sĩ giải thích tại sao uống nước chanh pha muối giúp tiêu hóa tốt? Theo như chia sẻ của các video trên mạng xã hội, thức uống này sẽ làm giúp sạch đường ruột, nhuận tràng khiến cho việc tiêu hóa dễ dàng hơn. Bác sĩ Hoàng đều rõ dung dịch muối ưu trương</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=285s" target="_blank">▶ Xem (285s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:12.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">kéo nước từ máu vào mô lòng ruột, hậu quả là tiêu chảy rồi thẩm thấu. Tương tự như thuốc nhuận tràng trong y khoản. Có nhiều người hầu lầm về việc thải độc. Bác sĩ Hoàng nhấn mạnh rằng tiêu chảy không phải là làm sạch mà là rối loạn sinh lý cấp tính. Đặc biệt cái việc giảm cân chỉ là mất nước thì không bền vững. Trong thực tế có thể cơ thể chúng ta đã</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=312s" target="_blank">▶ Xem (312s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:38.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">có gan và thận đảm nhận chức năng thải độc rồi. Bên cạnh đó thì sử dụng thức uống này sẽ còn tiềm ẩn nguy cơ tiêu chảy, cưỡng bức gây ra mất nước, rối loạn điện giải dẫn đến loạn nhịp tim. Quá tải về natri cấp tăng huyết áp và gây ra buồn nôn. phá vỡ cái hệ vi sinh vật đường ruột sẽ gây ra rối loạn tiêu hóa lâu dài. Một</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=338s" target="_blank">▶ Xem (338s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:03.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">điều nguy hiểm hơn là khi áp dụng nước chanh mà pha muối để trị bệnh sẽ gây ra hệ lụy khôn đường. Đối với những người nhân suy thận, thận không thể đào thải natri đến dẫn đến quá trình là tải tải theo tuần hoàn, tăng huyết áp ác tính, phù phôi cấp, suy tim cấp thậm chí có thể gây ra tử vong. Ngay cả với những người khỏe mạnh, nếu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=363s" target="_blank">▶ Xem (363s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:27.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">như uống quá nhiều nước muối có thể sẽ gặp tình trạng tăng natri trong máu. Co giúp tế bào não gây ra xuất huyết, nội sọ. Đối với người tăng áp, bệnh tim mạch có thể làm vọt, gây ra nhồi máu cơ hoặc đột quỵ. Người bệnh lý về dạ dày thì chẫn sẽ xuất huyết ra xuất huyết hệ tiêu hóa. Bác sĩ Hoàng nêu rõ. Phương pháp uống</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=387s" target="_blank">▶ Xem (387s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:50.560</code></td>
+                <td style="line-height:1.6; font-size:14px;">nước chanh muối không phải là một liệu pháp chữa lành mà thực hành phản khoa học nguy hiểm có thể dẫn đến các biến chứng nghiêm trọng, đặc biệt là những người có bệnh nền. Y học hiện đại khẳng định nghĩ rằng lợi ích thì rất hạn chế trong khi rủi ro nó lớn và có khả năng đe dọa tính mạng. Việc thay đổi trong chế độ dinh dưỡng là biện pháp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=410s" target="_blank">▶ Xem (410s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:11.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">thải độc cần phải được tham khảo ý kiến bác sĩ. Sức khỏe không chỉ dựa vào những trào lưu thiếu kiểm chứng mà phải nền tảng khoa học bằng y học rõ ràng. Bác sĩ Hoàng khuyến cáo đi ngược chống lại nền hiện đại. Sau khi báo chí đăng tải, ý kiến của các bác sĩ phân tích về phương pháp chữa bệnh phản khoa học, những tộc hoàng mạng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=431s" target="_blank">▶ Xem (431s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:38.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">xã hội này không những không dừng lại mà còn cảm ơn bởi vì được nhắc đến, bởi lan truyền miễn phí. Đây không chỉ là biểu hiện của sự thiếu hiểu biết mà một thái độ coi thường khoa học, dư luận xã hội cho thấy một sự xem pháp luật. Trong bối cảnh tin giả, tế có thể cướp đi mạng sống của một con người. Đã đến lúc cơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=458s" target="_blank">▶ Xem (458s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:02.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">quan chức năng không thể đứng ngoài. Ở góc độ cá nhân, việc mà một số người chưa hiểu hết cơ chế bệnh tật, dinh dưỡng hay là dực lý là điều có thể cảm thông. Tuy nhiên cái sự thiếu hiểu bớt biết được khoác áo tự tin biến thành các bài viết khẳng định trắc nịch kiểu như muốn nhiên chống đột quỵ hay là tranh kiềm hóa máu chữa ung</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=482s" target="_blank">▶ Xem (482s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:25.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">thư hay là thuốc tây hoàn toàn là hóa chất độc hại vân vân thì nó không còn sự thiếu sót mà sự nguy hiểm có chủ đích. một điều hơn là khi bị báo chí lên tiếng bí giới chuyên môn chỉ rõ về sai lầm. Những người này không không sửa sai, họ lại còn quay sang cảm ơn cộng đồng vì đã giúp lan tỏa thông điệp. Đây là một kiểu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=505s" target="_blank">▶ Xem (505s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:51.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">phản ứng thách thức, giống như là nhiều đối tượng dừng từng buôn ám đa cấp trá hình, càng bị bóc mẽ lại càng khoe khoang sự bất bại của mình. Trong hàng loạt những bài viết các hội nhóm chữa lành có điểm chung là việc hạ thấp uy tín ngành y, coi thuốc tây như hóa chất độc hại, cho rằng bác sĩ chỉ chữa triệu chứng. Ngược lại thì họ tôn vinh các phương</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=531s" target="_blank">▶ Xem (531s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:14.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">pháp thô sơ như là chanh, muối, gừng, sả, gán ghép cho chúng những danh xưng như là giải pháp tận gốc hay là thần dược tự nhiên. Các khái niệm khoa học cũng đã bị bóp méo. PH máu, suất thẩm thấu, cholesterol vân vân trở thành những mành ghép nửa vời để che đậy đi sử ngụy biện. Đây là vi chống lại nền học chính thống. học đã mất</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=554s" target="_blank">▶ Xem (554s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:40.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">hàng thế kỷ nghiên cứu, kiềm chứng và lâm sàng sống lên triệu người. Hạ thấp về khoa học để nâng cao cái sự vô căn cứ chính là gieo rắc niềm tin lệch lại khiến người dân quay lưng với y tế hiện đại. Thái độ thách thức còn thể rõ ở cái cách chống lại dư luận xã hội khi mà báo chí đưa tin, khi mà cơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=580s" target="_blank">▶ Xem (580s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:01.519</code></td>
+                <td style="line-height:1.6; font-size:14px;">quan y tế lên tiếng. Phản ứng thông thường của một cá nhân hay là tổ chức có trách nhiệm sẽ rút bài, xin lỗi hoặc chỉnh sửa. Tuy nhiên, với nhiều tài khoản chữa lành thì phản ứng lại là cảm ơn báo chí đã giúp lan truyền thông điệp của tôi. Đây một kiểu ngụy biện tử vì đạo. Lấy cái việc bị phản đối làm bằng chứng cho rằng mình sở hữu chân lý. Thái</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=601s" target="_blank">▶ Xem (601s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:27.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">độ rừng dưng thậm chí mỉa mai dư luận cho thấy họ không hề quan tâm đến hậu quả mà chỉ coi mạng xã hội như là một sân khấu để phô diễn quan điểm cá nhân. Vô trách nhiệm với cộng đồng gieo rắc niềm tin sai lệch. Hậu quả của sự lan truyền vô trách nhiệm này là khôn lường. Có nhiều người bệnh mất cơ hội sống khi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=627s" target="_blank">▶ Xem (627s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:51.200</code></td>
+                <td style="line-height:1.6; font-size:14px;">mà bỏ thuốc hạ huyết áp, bỏ thuốc huyết hóa trị, tìm vào tranh muối hay là các cách thải độc kỳ quặc để rồi nhập viện muộn, thậm chí tử vong. Gia đình của họ tan nát bởi vì niềm tin mù quáng. Mâu thuẫn nảy sinh khi mà một bên bác sĩ, lại thầy chữa lành. Niềm tin của cộng đồng và ngành bị sói mòn nghiêm trọng xã hội lại phải gánh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=651s" target="_blank">▶ Xem (651s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:16.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">thêm nặng khi mà chi phí điều trị biến chứng tảng vọt trong bệnh hoàn toàn có thể kiểm soát ngay từ đầu. Một điều đáng nói là sự lan truyền này không chỉ chiều, những người đã tin rồi sẽ trở thành giao giảng, chia sẻ và để thuyết phục người khác. Đây chính là cực chế đa cấp từ một cá nhân thiếu hiểu biết biến thành cả</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=676s" target="_blank">▶ Xem (676s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:39.279</code></td>
+                <td style="line-height:1.6; font-size:14px;">mạng lưới tiền giả. Thuật toán mạng xã hội càng khuyến khích những đội dinh gây tranh cãi thì lại giúp loại thông tin này bồng phát. Mỗi một lượt chia sẻ, bình luận vô tình tiếp tay cho việc gieo rắc sự sai lệch. Pháp luật không thể đứng ngoài hiện tượng này. Nếu như một sản phẩm tiêu dùng gian rối bị xử phạt bởi vì lừa rối</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=699s" target="_blank">▶ Xem (699s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:01.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">khách hàng thì với tin giả y tế mức độ nguy hiểm còn cao hơn nhiều bởi vì nó cướp đi cơ hội sống. Đã đến lúc chính quyền các địa phương Bộ Y tế phải lên tiếng cảnh báo nhưng mà chừng đó vẫn là chưa đủ. Khi các tài khoản chữa lành công khai thách thức thì cái việc cười trừ cảm ơn sau mỗi lần bị báo chí phanh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=721s" target="_blank">▶ Xem (721s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:22.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">phui đã đến lúc cần biện pháp mạnh mẽ hơn. Những cá nhân, tổ chức pha tán tin giả cần phải bị xử phạt hành chính nặng tay, thậm truy cứu trách nhiệm hình sự nếu gây hậu quả chết người. Nội dung sai lệch phải buộc bị gỡ bỏ, kênh phát tán xóa nếu tái phạm. Trên hết, các nền tảng mạng xã hội phải hợp tác chặt chẽ với cơ quan chức năng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=742s" target="_blank">▶ Xem (742s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:12:45.760</code></td>
+                <td style="line-height:1.6; font-size:14px;">trong việc hạn chế tin giả y tế. Trong cuộc chữa này, vai trò của báo chí và chuyên môn vô cùng quan trọng. Để không bị lướt bởi thần online, hệ thống tế và báo chí cần phải giải thích, khoa học dễ hiểu, ngắn gọn, gần gũi với đời thường. Báo chí cần phải đẩy mạnh phóng chịu điều tra, kể lại câu chuyện người thật việc thật. Những bệnh nhân sập bẫy</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=765s" target="_blank">▶ Xem (765s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:13:07.839</code></td>
+                <td style="line-height:1.6; font-size:14px;">chữa lành để cảnh tỉnh cho cộng đồng. Bên cạnh đó, kiến thức chính thống cũng phải được lan tỏa bằng các hình hiện đại như là video ngắn, infographic hay talk show thay vì chỉ dừng ở văn bản khô khan. Sự thiếu hiểu biết của cá nhân có thể tha thứ nhưng mà ngụy biện, cố chấp và coi thường dữ luận xã hội khi phát tán tin giảng tế thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=787s" target="_blank">▶ Xem (787s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:13:31.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">không. Chúng ta không thể cười trừ khi mà thấy những lời khuyên sai lệch, tiếp tục giết chết bệnh nhân. Đã đến lúc cơ quan chức năng phải vào cuộc quyết liệt không chỉ bằng cảnh báo mà bằng chế tài dàn đèn thật sự. Mỗi một ngày chậm trễ sẽ có thêm nhiều sinh mạng mất đi vì tin vào một cốc tranh ngui. khác [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=XQhYOxL2Ql8&t=811s" target="_blank">▶ Xem (811s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=INUD306qFRQ" target="_blank" class="movie-title">🎬 Mẹo trị rụng tóc bằng lá tía tô – Tóc MỌC NHANH GẤP 5 LẦN với bí quyết đặc biệt này</a>
+                <span class="badge">19 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: m,t,r,t,b,l,t,t,–,t,m,n,g,5,l,v,b,q,đ,b,n | Cột 5: ẹ,r,ụ,ó,ằ,á,í,ô,-,ó,ọ,h,ấ,-,ầ,ớ,í,u,ặ,i,à</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giápi Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. Mẹo trị dụng tóc bằng lá tía tổ. Tóc mọc nhanh gấp năm lần với bí quyết đặc biệt này. Dụng tóc là một vấn đề mà khiến cho rất nhiều người phải đau đầu. Đặc trong thời điểm môi trường ô nhiễm và áp lực cuộc sống càng ngày càng tăng cao.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:50.719</code></td>
+                <td style="line-height:1.6; font-size:14px;">Tuy nhiên, bạn có biết ngay trong quan bếp nhà mình một loại lá vừa quen thuộc lại hiệu quả giúp hạn chế rụng tóc. và kích thích tóc mọc không. Đó chính là lá tía tô. Trong video ngày hôm nay chúng ta sẽ cùng đi khám phá về công dụng, cách sử dụng cũng như là lưu ý quan trọng khi mà trị tóc bằng lá tía tổ.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=50s" target="_blank">▶ Xem (50s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:14.799</code></td>
+                <td style="line-height:1.6; font-size:14px;">Tại sao nhiều người bị rụng tóc? Trước khi tìm hiểu về cách trị dụng tóc, chúng ta hãy cùng điểm qua những nguyên nhân gây ra phổ biến hiện nay. Đầu tiên là do stress căng thẳng kéo dài sẽ khiến cho tóc bị yếu và rộng nhiều. Tiếp đến là rối loạn lội tố đặc biệt là sũng vụ lữ sau sinh hoặc người lớn tuổi. Nguyên nhân thứ ba thiếu dinh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=74s" target="_blank">▶ Xem (74s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:41.439</code></td>
+                <td style="line-height:1.6; font-size:14px;">dưỡng nhất là vitamin B, kẽm, sắt trong cơ thể. Thứ tư sử dụng hóa chất làm tóc chẳng hạn như dùng thuốc nhựa nhiều, uốn nhiều hay duỗi nhiều. Thứ năm là môi trường ô nhiễm tiếp xúc, với khói bụi, ánh nắng mặt trời và cuối cùng là các bệnh lý về da đầu chẳng hạn như bị nấm, bị viêm vân vân. Những nguyên nhân này cũng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=101s" target="_blank">▶ Xem (101s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:07.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">góp phần gây ra rụng tóc. Tại sao lá tía tô có thể giúp trị dụng tóc? đây là một loại rau gia vị quen thuộc trong bữa ăn của người Việt Nam. Nhưng mà hóa ra nó lại chứa nhiều hoạt chất quý giá hỗ trợ điều trị dụng tóc rất tốt. Theo như các nghiên cứu y học dân gian và hiện đại thì trong lá chito có chứa những chất sau. Đầu tiên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=127s" target="_blank">▶ Xem (127s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:34.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">là vitamin A, C và E. Những loại vitamin này thì giúp tăng cường sức khỏe da đầu, oxy hóa mạnh mẽ, ngăn ngừa về viêm nhiễm. Tiếp đến là tinh dầu tự nhiên với đặc tính kháng khuẩn, chống viêm. Chợ giúp làm sạch da đầu, giảm gu. Đây một nguyên nhân gây ra rộng tóc. Tiếp đến trong nó có sắt, có canxi, có kali và những khoáng chất thiết yếu giúp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=154s" target="_blank">▶ Xem (154s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:02.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">thúc đẩy quá trình mọc tóc và nuôi dưỡng nang từ tận sâu bên trong. Ngoài ra thì lá tê tô còn có tác dụng làm dịu da đầu, giảm ngứa rất hữu ích cho người bị viêm hoặc mẩn đỏ. Phương pháp trị dụng tóc bằng lá tía tô. Một, uống nước tô, thanh lọc cơ thể, tăng cường lưu thông máu. Cách đơn giản nhất chính là sử dụng lá</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=182s" target="_blank">▶ Xem (182s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:34.239</code></td>
+                <td style="line-height:1.6; font-size:14px;">tê tô làm trà để uống mỗi ngày. Nước của lá sẽ giúp thanh nhiệt, giải độc, cải thiện tuần hoàn máu ở dưới da đầu, từ đó giúp cho nang tóc của chúng ta khỏe mạnh hơn. Cách làm như sau. Đầu tiên là rửa sạch một nắm lá lá tía tô tươi. đó thì đun sôi với khoảng 1 lí nước trong 10 phút. Lọc lấy này để uống hàng ngày. Có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=214s" target="_blank">▶ Xem (214s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:01.079</code></td>
+                <td style="line-height:1.6; font-size:14px;">thể thêm một chút mật ong cho nó dễ uống. Thứ hai, xay lá tia tô đắp lên da đầu. Kích thích mọc tóc ngay tại chỗ. Có một phương pháp phổ biến khác đó chính là dùng lá tía tô tươi để xoay nhuyễn. Sau thì đắp trực tiếp lên da đầu của bạn. Đây là một cách giúp cho tinh dầu và dưỡng chất thẩm thấu nhanh, kích thích nang tóc hoạt động</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=241s" target="_blank">▶ Xem (241s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:28.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">hiệu quả. Cách làm như sau. Chuẩn bị khoảng một bó lá tia tô tươi. Rửa sạch, xay hoặc giã nát để lấy nước cốt. Dùng bông gòn thấm lá tia tô. Sau đó thì thoa đều lên da đầu. Tiếp đến là mtage nhẹ nhàng để tăng tuần hoàn máu. Sau đó cuối cùng trong 30 phút rồi gội lại bằng nước sạch. Ba, kết hợp lá tí tô với dầu dừa hoặc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=268s" target="_blank">▶ Xem (268s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:02.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">dầu ôu. Nếu như bạn muốn tăng hiệu quả về dưỡng tóc, có thể kết hợp nước cốt lá tí tô với các loại dầu thiên nhiên như là dầu dừa hoặc ôu. sẽ giúp dưỡng ẩm sâu và bảo vệ tóc khỏi gãy rụng. Cách làm như sau. Xay lá lía tô để lấy nước cốt. Tiếp đến trộn với hai muỗng dầu dừa nguyên chất. Sau đó là thoa hỗn hợp lên da đầu và mát</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=302s" target="_blank">▶ Xem (302s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:31.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">xa nhẹ nhàng nó. Tiếp đến là ổ tóc khoảng một tiếng rồi gội sạch. Làm điều này áp dụng trong hai ba lần một tuần thì sẽ thấy tóc dày hơn, chắc khỏe rõ rệt. Bốn, nấu nước lá tía tô gội đầu. Ngoài những phương pháp trên thì bạn cũng có thể dùng nước của lá tê nấu sôi để gỗi đậu thay cho dầu gội thông thường vẫn dùng hàng ngày. Nước của</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=331s" target="_blank">▶ Xem (331s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:03.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">tê tô sẽ giúp làm sạch ra đầu, giảm viêm nhiễm và phục hồi về nàng tóc. Cách thực hiện như sau. Lấy khoảng một nắm latio, đó rửa sạch. thì đun sôi với chừng 2 nước trong vòng 15 phút. Sau đó để cho nó nguội bớt đi rồi dùng gội đầu mátage nhẹ nhàng trên da đậu. Cuối cùng thì không cần lại bằng nước sạch để dưỡng chất có thể thẩm thấu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=363s" target="_blank">▶ Xem (363s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:34.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">tối đa vào da đầu. Những lưu ý khi sử dụng lá tía tô trị rụng tóc. Mặc dù tê rất an toàn, rất dễ kiếm nhưng mà khi sử dụng để dụng bạn cũng cần lưu ý một số điểm sau. Đầu tiên là lên thử trước trên vùng da nhỏ để đảm bảo không bị dị ứng thì mình mới dùng tiếp. Thứ hai là có lạm dụng quá nhiều,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=394s" target="_blank">▶ Xem (394s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:05.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">làm khoảng chừng từ 1 đến ba lần mỗi tuần đủ. Thứ kết hợp chế độ ăn uống đầy dinh dưỡng, nghỉ ngơi phải lý để có thể tăng hiệu quả của việc trị dụng tóc. Nếu như bị nhiều, bị kéo dài hay là có diấu hiệu ra đầu bất thường, tốt nhất đi khám bác sĩ chuyên khoa liên quan đến gia liễu. Cuối cùng thì không có thay thế các</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=425s" target="_blank">▶ Xem (425s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:33.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">phương pháp điều trị y tế bằng cách là dùng lá tia tô nếu như bạn bị bệnh lý tóc nghiêm trọng. Chia sẻ của người dùng và chuyên gia. Có nhiều đã áp dụng về việc lá tê tô để trị tóc những phản hồi tích cực. Chị Lan 35 tuổi ở Hà Nội chia sẻ rằng mình bị dụng tóc sau sinh rất nhiều nhưng mà hai tháng uống nước lá tia</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=453s" target="_blank">▶ Xem (453s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:00.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">tô rồi thấy đắp nước cốt đều đặn tóc mọc lại nhiều da đầu thì bớt ngứa. Còn đối với bác sĩ Trần Minh là chuyên khoa gia liễu cũng nhận định rằng trong lá tê chứa nhiều thành phần có lợi cho da đầu và cho tóc thể dùng để hỗ trợ điều trị dụng nhẹ. Tuy nhiên cần phải kết hợp chế độ dinh dưỡng chăm sóc da đầu đúng cách thì mới có thể đạt được</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=480s" target="_blank">▶ Xem (480s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:26.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">kết quả tốt nhất. [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=INUD306qFRQ&t=506s" target="_blank">▶ Xem (506s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=5MDBh_r2KkQ" target="_blank" class="movie-title">🎬 Giám Đốc BV Lên Tiếng Vụ Tính Khống Tiền Điều Trị Tán Sỏi, PHẢI QUYẾT LIỆT XỬ LÝ</a>
+                <span class="badge">26 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: g,đ,b,l,t,v,t,k,t,đ,t,t,s,p,q,l,x,l | Cột 5: i,ố,v,ê,i,ụ,í,h,i,i,r,á,ỏ,h,u,i,ử,ý</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giápi Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. Giám đốc bệnh viện lên tiếng vụ tính khống tiền để điều trị tán sỏi phải quyết liệt xử lý. Đứng trước một vụ việc đầy đau đớn về vụ tán sỏi trong những ngày vừa qua, giám đốc của bệnh viện khoa vùng Tây Nguyên nói ông bật khóc bởi vì nỗi đau</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:50.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">của tập thể, không phải vì sợ trách nhiệm. Ngày 20 tháng Nguyễn Đăng Giáp, Giám đốc bệnh viện đa khoa vùng Tây Nguyên, tỉnh Đắc Lắc đã chia sẻ với các phóng viên báo chí việc ông bật khóc khi mà trao đổi viên, về cái vụ máy tán sỏi của bệnh viện bị hừ hỏng hai năm nay, nhưng mà vẫn kê khống là thu tiền điều trị tán giỏi đối với</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=50s" target="_blank">▶ Xem (50s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:13.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">hàng trăm bệnh nhân. Ông Giáp nói ông không khóc vì sợ trách nhiệm. cho rằng thể nào giấu được cảm xúc của một người đang chứng kiến tâm huyết tập bệnh viện bị ảnh hưởng nghiêm trọng. Theo ông Giáp, ông là lãnh đạo viện. Việc mà phải chịu trách nhiệm liên đới là một điều không thể tránh. Ông mong rằng cơ quan chức năng sớm phải làm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=73s" target="_blank">▶ Xem (73s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:36.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">rõ, xử lý đúng người, đúng việc. Ai sai ấy phải chịu trách nhiệm. Tôi không phủ nhận liền đới. khóc. Khóc là vì nỗi đau của cả tập thể đã lực bao nhiêu năm qua xây dựng uy tín của bệnh viện. Nhưng mà vì si phạm một vài người bây giờ đổ sụp, ông Giáp nói. Giáp thừa nhận cái vụ tính khống tiền điều trị tán sỏi đối với bệnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=96s" target="_blank">▶ Xem (96s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:01.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhân đã khiến cho uy tín của viện ảnh hưởng nghiêm trọng. Tôi đau xót. Đau vì sai phạm một số cá nhân đã làm lu mờ những cố gắng thầm lặng trong suốt nhiều năm trời của cả một tập thể bệnh viện. Ông hiện vẫn là lời ông Giáp, vụ việc này bài học sâu sắc và đau đớn không chỉ cho riêng cá nhân mà bệnh viện mà cả toàn ngành y tế</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=121s" target="_blank">▶ Xem (121s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:26.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">của địa phương. Trước đó thì nhờ cơ quan báo chí đăng tải video ông Giáp bật khóc khi mà trao đổi liên đến vụ 255 bệnh nhân bị tính khống tiền điều trị máy tán sỏi. Sau đó có nhiều trang mạng xã hội lại đăng lại video giám đốc bệnh viện bật khóc. phải xử lý quyết liệt, không có vùng cấm, ngoại lệ. Trên cơ sở kết</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=146s" target="_blank">▶ Xem (146s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:50.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">quả kiểm tra, Sở Y tế đã chỉ đạo bệnh viện đa khoa vùng Tây Nguyên tổ chức kiểm điểm làm giõ trách nhiệm tập thể cá nhân. Đến nay thì có ba bác sĩ, một điều dưỡng đã bị kỷ luật. Hồ sơ vụ việc đã được chuyển sang công an tỉnh để tra. Nay Lê Phila, Giám số Thở tế Đắk Lắc nhận định đây là một vụ việc rất</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=170s" target="_blank">▶ Xem (170s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:12.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">nghiêm trọng, không phải là sai sót chuyên môn mà đó việc làm khống hồ sơ có dấu hiệu trục lợi bảo hiểm. Hiện thì thường trực tỉnh ủy Đắc Lác đã giao cho ban kiểm tra vào cuộc đối với cả Thường vụ Đảng ủy, bệnh viện đa khoa vùng Tây Nguyên. Đồng thời chỉ đạo Đảng ủy Công an tiếp tục điều tra, xử lý theo hướng không có vùng cấm, không có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=192s" target="_blank">▶ Xem (192s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:35.319</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngoại lệ. Theo tìm hiểu thì chiếc máy laser tán sỏi duy nhất của bệnh viện đã hỏng từ tháng 11 năm 2023. Tuy nhiên, trong gần vừa qua, hệ thống vẫn ghi nhận 500k phẫu thuật. Trước đó thì hai cán bộ của bệnh viện cũng đã bị đình chỉ công tác liên quan đến sự việc này. Gần 500 ca tán sỏi thận dù máy la hỏng tại Tây Nguyên. Bác sĩ khuyến cáo người</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=215s" target="_blank">▶ Xem (215s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:02.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">bệnh cần lưu ý khi thực hiện kỹ thuật này. Theo bác sĩ Nguyễn Tuấn Đạt là chủ nghiệm khoa nam học bệnh viện Trung ương quân đội 108 cho biết, sỏi tiết liệu một bệnh lý hay gặp, dễ biến chứng và tỉ lệ tái phát lại cao. Hầu hết sỏi liệu có hình thành tại thận, sau đó theo dòng nước tiểu di tuyển từ các vị trí</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=242s" target="_blank">▶ Xem (242s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:23.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">khác nhau, tạo thành sỏi niệu quản, sỏi bàng quang. Trong nhó bị thế này thì thận kiếm tỉ lệ cao từ 30 đến 40%. Sỏi hình thành âm thầm, không có dấu hiệu nhưng mà khi biểu hiện sẽ gây ra tổn thương cho đường tiết liệu như là tiểu da máu, nhiễm khuẩn. Thông thường thì người bệnh sẽ cảm thấy đau mỏi hay là bước tức cái vùng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=263s" target="_blank">▶ Xem (263s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:45.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">thắt lưng hoặc là kèm theo sốt. Nếu mà người bệnh không điều trị sẽ gây ra những biến chứng như là viêm thận, ứng nước ở đặc biệt bị suy thận. Trong các biện pháp biêu trị sỏi trước đây phải chịu mổ một cuộc đau đớn. Thời gian nằm điện dài, chi phí tốn kém. Xèo có ảnh hưởng đến thẩm mỹ, sức lao động, đặc biệt là tổn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=285s" target="_blank">▶ Xem (285s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:07.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">thương chức năng của thận. Tuy nhiên, ngày nay với sự phát triển khoa học, các can thiệp ít xâm lấn càng càng chiếm ưu thế. Đặc biệt là một, với một phẫu thuật nội soi thì tán soi thận qua da đường hầm nhỏ bằng la bước đột phá trong phẫu thuật ngoại khoa điều trị thay thế mổ mở. Kỹ tán xoài thận qua da đường hầm nhỏ bằng laser có ưu</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=307s" target="_blank">▶ Xem (307s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:30.639</code></td>
+                <td style="line-height:1.6; font-size:14px;">điểm nổi trội hơn so với các kỹ thuật trước đây. Sau khi phẫu người bệnh sẽ cảm thấy ít đau, ít chảy máu, hầu như là không sẹo, không ảnh hưởng đến thẩm mỹ và sức lao động. Thời gian làm miện nghỉ ngắn chỉ 1 ngày rưỡi 2 so với mổ thương mở từ 7 đến 10 ngày. Hơn nữa, kỹ thuật này giúp ảnh hưởng ít tới chức năng của thận, bệnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=330s" target="_blank">▶ Xem (330s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:53.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhân hồi phục được nhanh. Đặc biệt là trong quá trình phẫu thuật sẽ cho phép kiểm tra toàn bộ các đài thận nên hạn chế tối đa khả năng sót sỏi. Với kỹ thuật này thì phẫu thuật viên sẽ chỉ ra rạch khoảng 0,5 đến 1 cm ở vùng lưng hoặc là thắt thôi. Dưới sự hướng dẫn của siêu âm. Thiết lập một đường hầm vào thận, đưa máy nội soi qua</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=353s" target="_blank">▶ Xem (353s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:16.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">tìm sỏi. Dùng nguồn năng lượng laser tán vỡ thành những mảnh nhỏ rồi hút ra ngoài qua đường hầm. Sau cùng thì bác sĩ sẽ đặt một ống thông từ thận xuống bàng quang giúp lưu tốt hơn. Bệnh nhân sẽ được hẹn một tháng tái khám, chụp ex quang để đánh giá hiệu quả tán giỏi và rút son easy. Bác sĩ khuyến cáo rằng bệnh nhân nên uống nhiều nước để đào</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=376s" target="_blank">▶ Xem (376s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:39.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">thải mảnh sỏi vỗn và giúp lưu thông tốt hơn. Ngoài ra thì người bệnh có thể đi tiểu nước đỏ do son gì nhưng mà không nên quá lo bởi vì cái này sẽ hết khi bệnh nhân tái khám và được rút son gì gì. Sở Y tế Đắk Lắc đã báo cáo Bộ Y tế giao ba bệnh viện cư bác sĩ tham gia khám tâm soát cho 255 nhân bị kê</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=399s" target="_blank">▶ Xem (399s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:04.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">khống tán giỏi. Ngày 20 tháng ông Nai Phiila, Giám đốc Sở tế tỉnh Đắk Lắc cho biết đã có báo cáo gửi cho Bộ Y về việc máy tá sỏ của bệnh viện đa khoa vùng Tây Nguyên đã hỏng nhưng mà vẫn kê khai tán sỏi cho nhân. Theo báo cáo, vào tháng 7 2025 Sở tế đã lập đoàn kiểm tra để kiểm tra đánh giá hoạt động chuyên môn của bệnh viện</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=424s" target="_blank">▶ Xem (424s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:27.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">đa khoa vùng Tây Nguyên, trong đó có ngoại thận tiết liệu. Kết quả ghi nhận rằng tại khoa này 480 ca tán sỏi laser được lập hồ sơ trong giai đoạn máy đã hỏng. Tại thời điểm kiểm tra, bệnh viện chưa giải trình được nên yêu cầu phải soát họp với các khoa phòng liên quan và gửi báo cáo về Sở tế. Đến ngày mùng 6 tháng , tại cuộc họp với</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=447s" target="_blank">▶ Xem (447s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:51.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">Y tế, bệnh viện xác nhận thiết bị laer được đưa vào sử dụng từ năm 2015 đến cuối 2023 hư hỏng nhưng mà khoa ngoại thận, tiết liệu vẫn tiếp nhận bệnh nhân chỉ định và phát sinh hồ sơ dịch vụ tán giỏi bằng la. Hội đồng chuyên môn sau đó kết luận khoa ngoại thận tiết liệu và phẫu thuật gây mê hồi sức đã quản lý sử dụng thiết bị tế kém</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=471s" target="_blank">▶ Xem (471s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:12.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">hiệu quả, thiếu phối hợp buông lòng kiểm tra dẫn đến không phát hiện sai phạm. Đặc biệt là kỹ phẫu thuật và kỹ gây mê không trung thực trong thực hiện chức trách vi phạm độ đức nghề nghiệp, tuân thủ quy chế hội trẩn và quy trình kỹ thuật. Ngày 20 tháng thì đồng kỷ luật bệnh viện đã họp quyết định cảnh cáo đối với ông Nguyễn Ngọc Hoàng là</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=492s" target="_blank">▶ Xem (492s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:34.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">nguyên trưởng khoảng ngoại thận tiết điệu, đồng thời khiển trách ba trường hợp là bà Trần Thị Kim Oanh, nguyên là điều dưỡng trưởng khoa, ông Lê Xuân Vinh, phó Bùi Ngọc Đức trường phạc khẫu thuật gây mề hồi sức. Sở tế tiếp tục điều tra, yêu cầu bệnh viện gia soát sơ án, ghi nhận tình trạng lý và phương pháp điều trị đối với bệnh nhân không được tán sỏi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=514s" target="_blank">▶ Xem (514s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:57.200</code></td>
+                <td style="line-height:1.6; font-size:14px;">bằng laser trong giai đoạn máy nó bị hỏng. Đồng thời, Sở tế giao cho ba bệnh viện khác bao gồm bệnh viện đa khoa tỉnh Phú Yên, Thiện Hạnh và đại học dược Bộn mà thuận cử các bác sĩ chuyên khoa tham gia giám sát tầm soát nhằm đảm bảo tính khách quan. Hiện thì Sở Y tế Vân Biện đa khoa vùng Tây Nguyên đang phối hợp cung cấp hồ sơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=537s" target="_blank">▶ Xem (537s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:20.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">tài liệu cho phòng cảnh sát kinh tế Công an tỉnh Đắk Lắc điều tra làm rõ trách nhiệm của cá nhân tập thể có liên quan. Như theo báo Người Lao động đã phản ánh máy tán sỏi tại bệnh viện đa khoa vùng Tây Nguyên bị hỏng trong thời gian dài nhưng mà phát sinh ra 480 ca tán sỏi. Sau khi già soát bệnh viện thông báo có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=560s" target="_blank">▶ Xem (560s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:39.480</code></td>
+                <td style="line-height:1.6; font-size:14px;">255 bệnh nhân không được tán sỏi nhưng mà vẫn kê khai trong hồ sơ. Baảo hiểm y tế là tán giỏi. [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=5MDBh_r2KkQ&t=579s" target="_blank">▶ Xem (579s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=p_Zce9zTi7c" target="_blank" class="movie-title">🎬 Phơi Nắng VÀO SÁNG HAY TRƯA Tốt Cho Sức Khỏe, Được Nhiều Vitamin D Nhất？</a>
+                <span class="badge">22 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: p,n,v,s,h,t,t,c,s,k,đ,n,v,d,n | Cột 5: h,ắ,à,á,a,r,ố,h,ứ,h,ư,h,i,-,h</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giápi Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. Phơi nắng vào sáng hay trưa, phơi thế nào tốt cho sức khỏe? Hấp thụ được nhiều vitamin D. Tám nắng hay phơi nắng là một hoạt động tốt nhất để tăng được mức D, khi có rất ít thực phẩm trong đồ ăn, uống chứa đủ lượng vitamin này. Tuy nhiên thì phải biết rằng chọn lựa</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:54.079</code></td>
+                <td style="line-height:1.6; font-size:14px;">thời gian tắm nắng phù hợp để da có thể hấp thụ được vitamin D. với một lượng vừa đủ thôi tránh hại cho da và sức khỏe là điều mà nhiều người vẫn đang chưa biết. Ánh nắng mặt trời, một nguồn cung cấp vitamin D tự nhiên dồi rào nhất. Có đến 80% được tổng hợp khi mật tươi cực tím của mặt trời chiếu vào làn da,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=54s" target="_blank">▶ Xem (54s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:18.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">giúp cho cơ thể chúng ta hấp thụ được canxi và phốp từ những nguồn thực phẩm tiêu hàng ngày. Nó sẽ có tác dụng tăng cường sức khỏe cho xương. Đối với trẻ em, tắm nắng thì giúp phát triển xương, tăng cường chiều trưởng cao, ngăn ngừa bệnh về vàng da. Còn đối với người lớn, tắm nắng sẽ có tác dụng phòng ngừa, chữa bệnh loãng xương. Tắm còn thể giúp cho cơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=78s" target="_blank">▶ Xem (78s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:43.119</code></td>
+                <td style="line-height:1.6; font-size:14px;">thể tăng cường hệ miễn dịch, nâng cao sức đề kháng, chống chọi với bệnh tật tốt hơn. Việc mà tiếp xúc ánh nắng mặt trời sẽ giúp cơ thể tăng số lượng bạch cầu cùng với các kháng miễn dịch, cơ thể tiêu diệt loại vi khuẩn, virus gây bệnh trong người. Tám nắng được coi là một bài tập thể dục hữu hiệu cho người mệnh như mắc về bệnh tim</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=103s" target="_blank">▶ Xem (103s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:06.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">hay là bài tập tốt cho của bạn. Ánh nắng mặt trời làm tăng lưu thông máu, đặc biệt tĩnh mạch, giảm cholesterol và nhu cầu tiêu thụ oxy ở cơ tim. Nó giúp điều hòa huyết áp, từ đó là hạn chế nguy mắc bệnh mạch. Việc mà thường xuyên tám nắng còn giúp giảm đau và chữa lành các vết thương tự nhiên, đồng thời để nhanh quá trình hồi phục</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=126s" target="_blank">▶ Xem (126s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:32.519</code></td>
+                <td style="line-height:1.6; font-size:14px;">sức khỏe của cơ thể sau phẫu thuật. Ánh nắng mặt trời có những loại tiền nào? Để biết được thời gian tắm phù hợp cho da có thể hấp thụ vitamin D, trước hết bạn phải tìm hiểu xem các loại tiền nắng có vai trò gì trong việc tác động và kích thích quá trình tổng hợp vitamin D. Từ đó ta sẽ nhận biết được tia nào là có hại và tia nào là có lợi</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=152s" target="_blank">▶ Xem (152s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:00.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">cho da của mình. Ánh nắng mặt trời bao gồm các tia nhìn thấy được và không nhìn được. người ta vẫn gọi là UV cực tím. Trong đó tia nó chia thành tia UVC. các loại có bước sóng ngắn nhất khoảng từ 200 đến 190 Nm và các loại tia độc hại đối với sức khỏe con người. Tuy nhiên thì tầng ozone đã hấp thụ hầu hết những cái loại tiệm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=180s" target="_blank">▶ Xem (180s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:32.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">UVC này rồi trước khi nó đến mực mặt đất. Do đó, tia không ảnh hưởng da và góp phần vào quá trình tổng hợp vitamin D. Tia UVA. thì chiếm 95% số bức xạ có trong ánh nắng mặt trời chiếu đến mặt đất. Nó bước sóng dài nhất khoảng 320 400 nanm. Tia UVA thì có khả năng xuyên thấu qua cả cần ozone, mây, nước, quần áo mỏng. và kính nữa. Tva thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=212s" target="_blank">▶ Xem (212s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:08.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">không có khả năng tổng hợp vitamin D nhưng mà nó là nguyên nhân chính gây ra xạm da, lão hóa da, tàn nhan, tăng cơ ung thư da. Tia UVB. Đây là loại duy nhất có trong ánh nắng mặt trời khả năng kích thích quá trình tổng hợp vitamin D cơ thể người. Tia UVB có bước sóng ngắn hơn tia UVA khoảng chừng từ 290 đến 320 nm. Mặc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=248s" target="_blank">▶ Xem (248s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:37.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">dù là có vai trò quan trọng trong quá trình hấp thụ canxi tổng hợp vitamin D. Tuy nhiên ti UVB sẽ bị đến 95% bởi tầng ozone. Chỉ có một phần rất nhỏ. chúng mới thể xuyên qua và đi xuống đến mặt đất. Tia UVB gây ra cháy nắng, xạm da tăng nguy cơ ung thư nếu như tiếp xúc với cường độ mạnh và trong thời gian dài. Khác tia UVA</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=277s" target="_blank">▶ Xem (277s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:03.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">và UVB không thể xuyên qua mây, nước, quần áo, kính kem chống nắng. Thời gian tắm phù hợp nhất để da có thể hấp thụ vitamin là lúc nào? Thời điểm tốt tắm nắng khi Như đã nói rằng tia UVB chính tuy duy nhất trong ánh mặt trời có thể khả năng tổng hợp được vitamin thì thứ này tốt cho sức khỏe. Do đó chúng cần phải chọn thời điểm có nhiều tia UVB</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=303s" target="_blank">▶ Xem (303s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:34.639</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhất để mà tắm nắng. Trước 9:00 sáng và sau 4:00 chiều, tia UVB gần như là bị hấp thụ hoàn toàn bởi tầng ôộn. Ánh nắng lúc này chủ yếu UVA cho nên vitamin D sẽ không được tổng hợp khi chúng phơi nắng. Tia UVB có thể xuyên qua tầng ozone nhiều nhất là từ lúc 9:00 sáng đến 4:00 chiều. Tuy nhiên ở thời gian này ánh năng mặt trời cũng rất là</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=334s" target="_blank">▶ Xem (334s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:01.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhiều tia UVA và có hại cho da. Đặc biệt là với những người mỏng, trẻ sơ sinh và trẻ nhỏ. Các chuyên gia khiến cáo thời gian tắm nắng phù hợp nhất để da có thể hấp thụ vitamin là vào khoảng từ 9 đến 10:00 sáng hoặc 3 4:00 chiều. thời gian này thì tia UVB sẽ có khả năng xuyên qua tầng ozone và chiếu góc thẳng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=361s" target="_blank">▶ Xem (361s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:28.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">xuống mặt đất, tạo điều kiện tốt nhất cho quá trình tổng hợp vitamin D. Đây là thời gian mà tia UVB không bị hấp thụ nhiều bởi tầng ozone. Cho phép vitamin được tổng hợp hiệu quả. Trong khoảng thời gian này, cơ thể có thể đủ lượng vitamin D chỉ sau vài phút tiếp xúc trực với ánh nắng mặt trời. Không cần che chắn quá nhiều không sử</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=388s" target="_blank">▶ Xem (388s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:51.639</code></td>
+                <td style="line-height:1.6; font-size:14px;">dụng kem chống nắng để đảm bảo tổng hợp hiệu quả của vitamin D. Tắm bao lâu là đủ? Thời gian nắng phù nhất để da có thể hấp thụ vitamin lúc nào? Vấn đề tắm nắng bao lâu là đủ đang được rất nhiều người quan tâm. Hiện nay thì vẫn còn chưa có thông tin chính xác về thời gian cần thiết để dưới ánh nắng mặt trời</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=411s" target="_blank">▶ Xem (411s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:16.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">để cơ thể tổng hợp đủ lượng vitamin D cần thiết. Điều này nó phụ thuộc vào nhiều yếu tố. Màu da của bạn, diện tích tiếp xúc với ánh nắng mặt trời. Tuy là có lợi thật nhưng mà không nên tắm lắng quá lâu. Bởi vì tiếp xúc với tia UVB trong thời gian dài hoặc là cường độ mạnh sẽ gây hại cho da. Mỗi lần chỉ nên tắm khoảng 20 đến 30</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=436s" target="_blank">▶ Xem (436s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:40.840</code></td>
+                <td style="line-height:1.6; font-size:14px;">phút tùy thuộc vào mức độ ánh nắng và các loại da của bạn. Đối với trẻ nhỏ, thời gian táng ban đầu chỉ đến khoảng 10 phút. Sau đó thì có thể tăng dần khi trẻ đã quen. Tia UVB không xuyên qua quần áo và kính. Do vậy, bạn cần phải để lộ ra trực tiếp ánh nắng. Khi mà tắm nắng cho trẻ con, bạn có thể từ từ cởi bỏ quần áo để</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=460s" target="_blank">▶ Xem (460s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:05.319</code></td>
+                <td style="line-height:1.6; font-size:14px;">lộ các vùng da như là bàn chân, đùi, tay và lưng của trẻ. Những nguy cơ cần lưu ý khi tắm nắng sai cách. Dù là tiếp nhận ánh sáng mặt trời là tốt nhất để sản xuất vitamin nhưng mà việc tắm nắng sai cách sẽ hay hại cần phải những nguy cơ. Phải lưu ý như sau. Đầu tiên là cháy nắng. Nếu mà tiếp xúc quá nhiều với ánh mặt trời sẽ dễ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=485s" target="_blank">▶ Xem (485s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:32.640</code></td>
+                <td style="line-height:1.6; font-size:14px;">đến cháy nắng, gây mẩn đỏ, sưng tấy, đau, phồng dộp trền da. Tiếp đến là tổn thương về mắt. Ánh nắng mặt trời chứa tuv nó sẽ gây cho võng mạc, tăng nguy cơ mắc các bệnh về mắt như là đục thủy tinh thể nếu như tiếp thúc lâu dài. đến lão hóa cho da. Phơi nắng quá sẽ có thể làm giảm của bạn lão hóa nhanh hơn.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=512s" target="_blank">▶ Xem (512s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:57.480</code></td>
+                <td style="line-height:1.6; font-size:14px;">Tiếp đến thay đổi làn da. Sự tiếp xúc quá nhiều với ánh nắng sẽ có thể dẫn xuất hiện của tàn nhan, nốt ruồi và những thay đổi khác trên da bạn. Sayáy nắng tiếp xúc quá lâu dưới ánh mặt trời sẽ gây tăng nhiệt độ cơ thể dẫn đến tình trạng say nắng. Ung thư da nếu như tiếp xúc quá nhiều với những loại tia UV sẽ làm tăng nguy</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=537s" target="_blank">▶ Xem (537s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:22.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">cơ mắc ung thư ra. [âm nhạc] Yeah.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=p_Zce9zTi7c&t=562s" target="_blank">▶ Xem (562s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=otPohnPwjlg" target="_blank" class="movie-title">🎬 Bác Sĩ CẢNH BÁO Sau Vụ Diễn Viên Ngọc Trinh Đột Ngột Qua Đời, Tập Thể Dục Không Phải Đơn Giản</a>
+                <span class="badge">28 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: b,s,c,b,s,v,d,v,n,t,đ,n,q,đ,t,t,d,k,p,đ,g | Cột 5: á,ĩ,ả,á,a,ụ,i,i,g,r,ộ,g,u,ờ,ậ,h,ụ,h,h,ơ,i</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giác Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. Bác sĩ cảnh báo sao vụ diễn viên Ngọc Trinh đột ngột qua đời. Tập thể dục không phải đơn giản. Những ngày gần đây, vụ việc nghệ sĩ ưu tú diễn viên Ngọc Trinh phim Mui Ngai đột ngột qua đời khi đang đi bộ thể dục khiến cho dư luận cả nước bang hoảng.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:50.760</code></td>
+                <td style="line-height:1.6; font-size:14px;">Theo đó, ngày mùng 01 tháng , nghệ sĩ ưu tú Ngọc Trịnh phim Mùi Ngọ Gai đột ngột qua tời ở tuổi 51. Nguyên nhân tử vong là do quỵ sau khi tập thể dục, được đưa đi cấp cứu nhưng mà không kịp. biết, trong thời gian vừa qua xảy ra rất nhiều trường hợp bị đột tử, tử vong, đột quỵ. Sự việc này nó xảy cả trong và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=50s" target="_blank">▶ Xem (50s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:13.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">sau khi chơi thể thao khiến cho nhiều người bất an lo sợ. Vào tháng 0 năm 2025, một đàn ông sinh 1984 tại Hà Nội sau khi chơi trận ten vừa rời khỏi sân ít phút đột ngột ngã quỵ xuống, mất ý thức ngay lập tức. Mọi người xung quanh lúc này nhanh chóng cấp cứu, ngừng tuần hoàn gọi xe 115 để đưa vào viện trong tình trạng đã tim thở. Người</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=73s" target="_blank">▶ Xem (73s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:41.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">đàn ông này được chở đến bệnh viện E. Các bác sĩ nỗ lực thực hiện các biện pháp hồi sức tích cực, nhưng mà nhân này cuối cùng cũng không qua khỏi. Theo người nhà cởi lại rằng người đàn ông này có tiền xử bệnh tăng huyết áp nhưng mà không tuân thủ liệu pháp điều trị thường xuyên lại chủ quan buông lỏng. Trước khi gảy ra chữ cố, anh vẫn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=101s" target="_blank">▶ Xem (101s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:02.560</code></td>
+                <td style="line-height:1.6; font-size:14px;">sinh hoạt bình thường, không có dấu hiệu bất về sức khỏe. Tuy nhiên thì sự việc nhanh quá và ngờ dẫn đến cái chết thương tâm mà không báo trước. Cùng thời điểm đó, ở bệnh viện E cũng tiếp nhận một bác sĩ 68 tuổi đang bộ thì bị đột ngột ngã quỵ xuống. Dù là được cấp cứu nhưng mà bệnh nhân vẫn không qua khỏi. Thời gian trước đó, một</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=122s" target="_blank">▶ Xem (122s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:26.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">người đàn ông đang chạy bộ tại công viên ở Hà Nội thì bất ngờ ngã gục xuống. Ngay sau đó, người nhà và những người có mặt tại công viên gọi xe cấp cứu. Tuy nhiên, không điều kỳ diệu nào đang xảy ra. Theo như thông tin từ bệnh viện Đại học Hà Nội, thời điểm tiếp nhận nạn nhân đã tử vongng rồi. Trao đổi về từng trại báo động này, thác</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=146s" target="_blank">▶ Xem (146s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:49.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">sĩ bác sĩ Đoàn Dư Mạnh thuộc thành viên Hội Bệnh mạch máu Việt Nam cho biết, trong thực tế hiện nay thường xuất hiện các trường hợp đột quỵ khi đang đi bộ, chạy mộ, chơi Pckerbon, chơi tennis vân vân. Việc tập luyện thể dục thì giúp tăng cường sức khỏe là tốt. Tuy nhiên, tập mà tập không đúng cách tiềm ẩn nguy cơ rủi ro nếu đảm bảo an</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=169s" target="_blank">▶ Xem (169s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:12.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">toàn. Việc một người không kiểm tra sức khỏe, điều trị triệt để các bệnh lý liên quan đến tim mạch, huyết áp hay là chấn thương có sẵn trong người trước khi tập luyện dẫn đến hậu quả nghiêm trọng như là nhồi máu cơ tim, tăng huyết áp, xuất não, thậm chí đô tử. Theo ước tính có khoảng 80% trường hợp đột khi chơi thể thao liên quan</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=192s" target="_blank">▶ Xem (192s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:35.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">đến bệnh lý tim mạch tiêm ẩn bên trong người. Có nhiều người chủ quan hay là không biết mình mắc bệnh rồi chưa khám đúng chuyên khoa cho nên mà ra đi bất ngờ. Đột quỵ não là một nguyên nhân chính gây các ca nhanh ở trong thể thao. Triệu chứng này nguy cơ lớn khi người nào đó tập luyện quá sức mình. Tình trạng sẽ gồm hai thể chính bao gồm nhôi máu não</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=215s" target="_blank">▶ Xem (215s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:02.920</code></td>
+                <td style="line-height:1.6; font-size:14px;">và xuất huyết não. Nhôi máu là hiện tượng xảy ra khi mà mạch của bị tắt làm thiếu gây hoại tử vùng não dẫn đến đột quỵ hoặc vong. Xuất huyết là một tình trạng một người có các mạch máu bị vỡ, máu tràn vào mô não, gây tổn thương nghiêm trọng. Khi mà người ta chơi các môn ở cường độ cao như là bóng đá, nhịp tim và huyết áp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=242s" target="_blank">▶ Xem (242s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:29.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">sẽ tăng đột ngột. Điều này dễ kích hoạt cơn thiếu máu não, đặc biệt là ở những người có bệnh lý nền. Để phòng tránh thì bác sĩ Mạnh cho biết mỗi một cần phải kiểm tra sức khỏe định kỳ, đặc biệt là những người trên 40 tuổi hoặc có tiền xử gia đình mắc bệnh tim mạch, huyết áp thì phải kiểm tra thường xuyên hơn. Các triệu chứng cảnh báo đột quỵ có thể</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=269s" target="_blank">▶ Xem (269s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:54.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">được nhận biết trước bao gồm mất thân bằng, chóng mặt, đau đầu dữ dội, giảm thi lực, bỗng dưng thấy yếu hoặc là tê một bên cơ thể, khó nói mất khả năng phối hợp vận động. Khi phát hiện một người đang chơi thể thao bị đột quỵ, cần phải nhanh chóng gọi xe cấp cứu để đưa đến bệnh viện sớm nhất. Trong thời gian chờ xe nên cho nhân</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=294s" target="_blank">▶ Xem (294s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:19.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">nằm nghiêng trên nền phẳn. lới lòng quần áo thoáng mát ra, tuyệt đối là không có cho bệnh nhân ăn uống hay dùng thuốc trong thời điểm này. áp dụng các biện pháp dân gian như là cạo gió, trích 10 đầu ngón tay hay vắt chanh vào miệng, kèo tình trạng trở nên trầm trọng hơn. Bác sĩ khuyến cáo việc lắng nghe cơ thể và tuân thủ hướng dẫn tế chính là</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=319s" target="_blank">▶ Xem (319s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:43.520</code></td>
+                <td style="line-height:1.6; font-size:14px;">yếu cố then chốt. Một người dù tập luyện thể dục thể thao thì cũng nên khám sức khỏe định kỳ. gặp bác sĩ hay là huấn luyện viên thể lực để được tư vấn kỹ càng nhất. Khám sàng lọc xem có bệnh lý gì tiềm tàng không có phương pháp tập cho phù hợp với hoàn cảnh. Việc lựa chọn môn thể thao và duy trì lối sống lành mạnh chính là</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=343s" target="_blank">▶ Xem (343s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:07.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">biện pháp giảm thiểu nguy cơ, thu về lợi ích thể thao một cách an toàn. Trước khi tham gia nên khởi động kỹ, lựa chọn một bộ phù hợp với thể trạng, tránh tập luyện quá sức. Một huấn viên Zumba Ấn Độ đang nháy bỗng đột ngột ngã quỵ xuống. được đưa vào bệnh viện cấp cứu. Bác sĩ nỗ lực ép tim nhưng nhân không qua khỏi.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=367s" target="_blank">▶ Xem (367s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:35.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">Ngày 11 tháng vừa qua, bệnh nhạc viện đa khoa, tỉnh Cao Bằng tiếp nhận một nam bệnh nhân và cấp cứu trong tình trạng ngưng tim vào tối mùng 9 tháng. Bệnh nhân 39 tuổi là một thầy giáo dạy Zumba đến từ Ấn Độ trên địa bàn thành phố Cao Bằng khi mà đang biểu diễn bất ngờ ngã quỵ xuống. Ngay sau đó, những người xung quanh sơ cứu nhưng mà khi vào</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=395s" target="_blank">▶ Xem (395s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:58.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">bệnh viện, bệnh nhân đã ngưng tim, ngừng thở dỏi. Ekíp y bác sĩ tiến hành cấp cứu tuần hoàn theo phác đồ của Bộ Y tế. Tuy nhiên, sau nửa giờ nỗ lực, bệnh nhân đã không qua khỏi. Hơn một tuần trước thì người đàn trên đã đến bệnh viện đa khoa tỉnh Cao Bằng để khám và được chuẩn đoán là có bệnh tim mạch cần phải theo dõi. Ngừng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=418s" target="_blank">▶ Xem (418s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:21.520</code></td>
+                <td style="line-height:1.6; font-size:14px;">tuần hoàn hô hấp là trạng thái gián đoạn, đột ngột hoạt động bơm máu của tim, khiến cho không thể lưu thông từ những bộ phận khác cơ thể. Nếu mà không cấp cứu kịp thời, ngừng tuần hoan hấp sẽ gây ra biến chứng tử vong nhanh chóng. với tỉ lệ lên đến 90% hay để lại di chứng nặng nề như là tổn thương não vĩnh viễn. Ở một số trường</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=441s" target="_blank">▶ Xem (441s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:43.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">hợp, bệnh nhân sẽ không có dấu hiệu cảnh báo mà xảy ra rất đột ngột. Ngược lại, một số loại khác là xuất hiện những triệu chứng như đau tức ngực, hồi hộp, da mặt tỳ tái xanh. Khi mà ngừng hoàn hoàn tô hấp, tuần hoàn hô hấp thì bệnh nhân sẽ có chững biểu hiện như sau. Đầu tiên là mất ý thức một cách đột ngột. Tiếp đến khi lay gọi người bệnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=463s" target="_blank">▶ Xem (463s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:07.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">cũng không có phản ứng. Tiếp đến là ngưng thở và mạch lớn đập. Bệnh động vành chính nguyên nhân hàng đầu dướ đến ngừng tuần hoàn đột ngột. Ngoài ra thì còn các bệnh lý khác tim cấu trúc như là suy tim, cơ giãn, văn bẩm sinh. Người tuần hoàn có thể xảy ra ở các bệnh lý khác như là bệnh tác động mạch phối cấp, viêm sổi, huy hô hấp, cơn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=487s" target="_blank">▶ Xem (487s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:32.479</code></td>
+                <td style="line-height:1.6; font-size:14px;">hen phế quản cấp. Đợt cấp của bệnh phổi tắc nghẽn mãn tính. Đột quỵ nhồi máu não lớn, xuất huyết do vỡ phình mạch, dị dạng mạch. Phân biệt sốc nhiệt, đột quỵ, đột tử. Mới đây thì trung tâm cấp cứu A9 của bệnh viện Bạch Mai tiếp nhận một nam công nhân 38 tuổi tiền xử, sức khỏe khỏe mạnh, nhập viện trong tình trạng nguy kịch, hôn mê, thân nhiệt trên 41° C. Suy</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=512s" target="_blank">▶ Xem (512s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:00.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">đa tạ. Sau khi làm việc ngoài trời nắng gặn, bệnh nhân được chuẩn đoán sốc nhiệt hay người ta còn gọi là trck. Tiên lượng nặng phải lọc máu liên tục, thở máy, kiểm soát thân nhiệt và bù dịch điện giải. Sốc thường xảy ra khi ma lao động thể lực bên ngoài trời nắng gát, đặc biệt là từ 11 đến 15 giờ. làm việc trong không gian kín nóng, thông</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=540s" target="_blank">▶ Xem (540s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:22.200</code></td>
+                <td style="line-height:1.6; font-size:14px;">khí kém như là hầm, lò, container, lò luyện kim, mặc quần áo bảo hộ bí bách trong thời gian dài hoặc là lao động cường cao mà không được bù nước, điện giải đầy đủ. Những người tuổi và có bệnh nền là nhóm cần đặc biệt phải chú ý. Chuyển tiên triển thường gặp là say nắng, say nóng sau đó sang sốc nhiệt và có thể dẫn đến tử vong.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=562s" target="_blank">▶ Xem (562s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:45.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">Say nóng thường gặp khi mà làm việc gắng sức cho một môi trường ẩm. Còn nắng xuất hiện khi dưới trời gắt. Sốc nhiệt thì được xác định mà cơ thể mất khả năng điều hòa thất nhiệt, nhiệt độ lớn hơn hoặc bằng 40° kèm theo rối loạn về ý thức. Cách phân biệt sốc nhiệt, đột quỵ và đột tử rất quan trọng. não đều có thể biểu hiện là mất ý thức ngột,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=585s" target="_blank">▶ Xem (585s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:10.560</code></td>
+                <td style="line-height:1.6; font-size:14px;">mạch cảnh còn đập. Tuy nhiên, ở đột quỵ não thì sẽ không có tăng thân nhiệt ác tính. Trong khi sóc luôn luôn ghi nhật độ cơ thể từ 40° trở lên, sốc nhiệt và đồ tử đều gây ra mất ý thức đột ngột, nhưng mà vẫn còn mạch cảnh, thân nhiệt tăng cao. Trong khi đột tử do tim khiến cho cảnh mất hoàn toàn, thân bình</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=610s" target="_blank">▶ Xem (610s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:33.200</code></td>
+                <td style="line-height:1.6; font-size:14px;">thường hoặc giảm sau khi nhường tim. Các bác sĩ cảnh báo rằng sốc nhiệt chính là kẻ giết người thầm lạm, có thể tiến triền nhanh và gây ra tử vong nếu không được phát hiện. xử lý kịp thời. Trong bữa cảnh tiết nắng nóng gay gắt, người dân tuyệt đối không được chủ quan. Chú ý điều kiện làm việc, sinh hoạt, đảm bảo nghỉ ngơi, bù nước, điện giải để bảo</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=633s" target="_blank">▶ Xem (633s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:55.839</code></td>
+                <td style="line-height:1.6; font-size:14px;">vệ sức khỏe cho bản thân và người thân. [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=otPohnPwjlg&t=655s" target="_blank">▶ Xem (655s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=tJQgPTxQ-cc" target="_blank" class="movie-title">🎬 Đi Tắm Nhớ CỌ KỸ 5 BỘ PHẬN NÀY, Người Khỏe, Trẻ Ra Chục Tuổi So Với Tuổi Thật</a>
+                <span class="badge">23 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: đ,t,n,c,k,5,b,p,n,n,k,t,r,c,t,s,v,t,t | Cột 5: i,ắ,h,ọ,ỹ,-,ộ,h,à,g,h,r,a,h,u,o,ớ,u,h</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giápi Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. Đi tắm. Nhớ cọ kỹ năm bộ phận này. Người khỏe, trẻ già cả chục tuổi so với tuổi thật. Có nhiều mỗi khi tắm rửa mỗi ngày hay là lần trong lại bỏ quên đi bốn vị trí này. Quả thực đáng tiếc. Đây là những dễ tích tụ bụi bẩn nhưng mà lại tác động nhiều đến sức khỏe</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:53.600</code></td>
+                <td style="line-height:1.6; font-size:14px;">và tốc độ lão hóa của một con người. Tắm là việc đơn giản, ai cũng làm mỗi ngày nhưng mà không phải biết cách tắm sao cho vừa sạch vừa tốt sức khỏe. Trong thực tế có những điểm mồ trên cơ thể, vùng mà ít được sự chú ý hay là vệ sinh qua loa dù tắm thường xuyên. Điều này không chỉ làm tăng nguy cơ bệnh tận mà còn khiến</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=53s" target="_blank">▶ Xem (53s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:18.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">cho cơ thể nhanh lão hóa. Các chuyên gia học hiện đại nhấn mạnh làm sạch toàn diện thì sẽ hạn chế vi khuẩn, nấm mốc, bảo vệ hệ miễn dịch và cải thiện tuần hoàn máu. Y học cổ truyền cũng cho rằng việc mà kích thích các huyệt đạo ở những vùng này sẽ giúp khí huyết lưu thông, tinh thần thư thái, hỗ trợ phòng bệnh. Đặc biệt ở phụ nữ, việc vệ sinh kỹ các</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=78s" target="_blank">▶ Xem (78s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:43.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">vị trí này còn giúp làn da tươi trẻ và vóc dáng săn chắc hơn, cải thiện tâm trạng tốt. Bởi vì vậy, hãy lưu ý cọ kỹ hơn năm vị trí này mỗi khi tắm rửa nhé. Một, phía sau tai. Đây là vùng thường bị bỏ quên bởi vì bộ phận này khó quan sát nhưng mà lại tiếp xúc nhiều đối với bụi, mồ hôi, sản phẩm chăm sóc tóc và cả trang sức nữa.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=103s" target="_blank">▶ Xem (103s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:13.760</code></td>
+                <td style="line-height:1.6; font-size:14px;">Theo y học hiện đại, nếu như không làm sạch kỹ, dầu thừa và vi khuẩn sẽ tích tụ, gây ra viêm da, mùi khó chịu thậm chí là ảnh hưởng đến thính giác. Còn trong y học cổ truyền thì vùng sau tai nó có nhiều huyệt đạo liên quan đến thần kinh và tuần hoàn máu trong vùng đầu. Massage ở sau tai nhẹ nhàng khi tắm sẽ giảm cảm giác căng thẳng, cải thiện</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=133s" target="_blank">▶ Xem (133s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:38.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">giấc ngủ và tăng lưu thông máu lên mặt. Khi mà dưỡng chất oxy được cung cấp đủ, làn da của người đó sẽ hồng hào giảm nếp nhăn, chậm chảy sẹ. Lưu ý là không nhấn quá mạnh hay là massage lâu 3 phút để tránh phạt tác dụng. Hai nách. thì tập trung nhiều tuyến mồ hôi và bã nhờn hoạt động mạnh. Một môi trường ẩm ớt tại đây chính là điều kiện</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=158s" target="_blank">▶ Xem (158s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:07.480</code></td>
+                <td style="line-height:1.6; font-size:14px;">lý tưởng cho vi khuẩn gây mùi và viêm nhiễm ra phát triển. học hiện đại chỉ rằng việc mà vệ sinh nách kỹ giúp cho ngăn viêm năng nông làm sáng vùng da dưới cánh tay và hạn chế tình trạng thâm xạm. Theo học cổ truyền thì nách của một người sẽ chứa các huyệt đạo kết nối hệ bạch huyết. Vốn đây được xem là trạm kiểm soát miễn dịch</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=187s" target="_blank">▶ Xem (187s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:31.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">của cơ thể. Trà dừa nách nhẹ với nước ấm thì sẽ giúp lưu thông về khí huyết, hỗ trợ về tim mạch, giảm căng cơ, ngực, tăng khả năng đào thải độc tố. Khi mà độc tố thì cơ thể ít bị viêm mãn tính, làn da toàn thân cũng giữ được sự chăn sắc, săn chắc và đàn hồi lâu hơn so với tuổi thật. Chưa kể rằng hành động này còn giúp phát</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=211s" target="_blank">▶ Xem (211s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:55.799</code></td>
+                <td style="line-height:1.6; font-size:14px;">hiện sớm những bệnh lý liên quan đến vú và hạch bạch huyết, trong đó có bao gồm cả ung thư. Ba, rốn do cấu tạo lõm nhưng mà là nơi dễ tích bụi, mồ hôi và bã nhờn. Y học hiện đại cảnh báo nếu như vệ sinh qua loa, vi khuẩn và nấm tồn tại tại rốn sẽ gây viêm, nhiễm trùng, lan rộng ra toàn bộ vùng bụng.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=235s" target="_blank">▶ Xem (235s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:23.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">Do vậy, làm sạch bằng tăm bông mềm hay khăn thấm vào nước ấm sẽ giúp loại bỏ ổ vi khuẩn tiềm ẩn này. Trong hoạt của truyền thì rốn là huyệt thần khuyết, chính trung tâm năng lượng và là tuần hoàn. Chỉ cần xoa bóp nhẹ quanh rốn khi tắm sẽ giúp kích thích về hệ tựu hóa, điều hòa khí huyết, giảm đau bộ kinh và hỗ trợ mỡ bụng ở nữ giới.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=263s" target="_blank">▶ Xem (263s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:50.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">Khi mà hệ tiêu hóa của một người và tuần hoàn được ổn định, cơ thể sẽ hấp thụ dinh dưỡng tốt hơn, cung cấp đủ collagen và vitamin cho da, từ đó làm chậm quá trình lão hóa. Nên hạn chế dùng các hóa chất tẩy rửa mạnh và phải nhớ lau khô rốn sau khi tắm. Bốn, bắp chân. Có nhiều người có cảm giác là đau sau khi ngồi một ngày. Trong</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=290s" target="_blank">▶ Xem (290s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:18.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">thực tế thì quá trình lưu thông máu ở bắp chân không được suốt bởi vì người ta thường xuyên ngồi. Lúc này thì bạn cảm thấy đau nhức bắp chân. Có một số người thậm chí còn dấu hiệu phù nể. Vì vậy khi tắm hàng ngày nên chú ý cọ rửa sạch phần này bằng nước. Nếu như có thể hãy trà sát nó nhiều hơn và sau</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=318s" target="_blank">▶ Xem (318s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:40.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">đó là mát xa cho nó một lần nữa. Điều này sẽ giúp kích thích các huyệt đạo ở bắp chân, đẩy nhanh quá trình lưu thông máu. Có thể cải thiện tốt các triệu chứng đau hoặc mỏi chân. Năm, lòng bàn thì tiếp xúc trực tiếp với giày dép, mồ hôi, bụi bẩn cả một ngày cho nên dễ tích tụng vi khuẩn, nấm và tế bào chết. học hiện đại rằng làm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=340s" target="_blank">▶ Xem (340s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:09.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">sạch và tẩy tào chết định kỷ sẽ giúp ngăn nghiễm nấm, loại bỏ vi khuẩn, giảm nứt ngón, hôi chân còn trong y học cổ truyền nhấn mạnh bàn của một người là nơi tập trung nhiều huyệt đạo liên quan đến gan, đến thận, đến dạ dày và cả tim. Do đó kỳ cọ mage lòng bàn chân nhất là bằng nước ấm không chỉ làm sạch mà</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=369s" target="_blank">▶ Xem (369s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:33.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">còn giúp thải độc, cải thiện tuần hoàn, giảm mói và hỗ trợ giấc ngủ sậu. Khi mà gan thận hoạt động tốt, quá trình oxy hóa sẽ chậm lại, hạn chế mất collagen và estlatin, từ đó giữ ra căng mịn khỏe mạnh. Chỉ vài phút chú ý hơn khi tắm, bạn có thể biến những thói quen hàng ngày trở thành liệu pháp chăm sóc sức khỏe và sắc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=393s" target="_blank">▶ Xem (393s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:56.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">đẹp tự nhiên. Không tốn thêm chi phí nhưng mà đổi lại là một cơ thể sạch sẽ, tràn đầy năng lượng, trẻ lâu hơn cả chục năm tuổi. Vì sao ngày nào cũng tắm sạch rồi mà kỳ nhẹ thôi già ghét? Hỏi nhỏ một chút này, đã bao giờ bạn thắc mắc vì sao ngày nào chúng ta cũng tắm mà rõ ràng là không đi ra ngoài</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=416s" target="_blank">▶ Xem (416s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:22.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">không có vận động nhiều. Vậy tại sao kỳ cọ chỗ nào cũng ra ghét vậy? Phải chăng là do cơ thể ta có cơ chế là tự sinh ra mà ngồi ở nhà thôi động đâu cũng thấy nó ngộ trên vậy? Thực ra theo các nghiên cứu việc bạn kỳ cọ ở đâu cũng ghét là một hiện tượng hoàn toàn bình thường của cơ thể. Bởi ví dụ bạn không có làm việc gì thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=442s" target="_blank">▶ Xem (442s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:48.319</code></td>
+                <td style="line-height:1.6; font-size:14px;">trao đổi chất và bài tiết trong cơ thể nó vẫn diễn hoàn toàn bình thường. Bạn biết không? Ghét chính là tổng hòa của tế bao chết và chất nhân. mồ hôi bụi đó. Các nhà khoa học ước tính rằng cứ mỗi một người có khoảng 1,6.000 tỷ tế bào da và sau mỗi giờ 30.000 đến 40.000 sẽ bị chết. Như vậy là trong khoảng 24 giờ bạn mất 1 triệu tế bao</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=468s" target="_blank">▶ Xem (468s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:16.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">giả. Cùng với đó là dù bạn không có hoạt động nhiều nhưng mà mồ hôi và chất nhờn vẫn tiết trên da của bạn. hôi, này cùng là sừng. Tế bào này sẽ chết hòa quyện lại với nhau. Thử tưởng tượng xem khi mà cơ thể trao đổi chất và bài tiết diễn liên tục suốt cả ngày như vậy, kèm theo đó là cả triệu tế bào ra được chút xuống thì ghét xuất</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=496s" target="_blank">▶ Xem (496s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:41.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">hiện là điều hoàn toàn dễ hiểu. Chính vì thế dù bạn có tắm rửa kỳ cọ thật sạch mỗi ngày hay là ngày hôm nay thì chỉ vài tiếng sau thôi qua một giấc ngủ là người đã có thể đầy ghét rồi. Nhưng mà điều này không ý nghĩa bạn nên tắm mỗi ngày hay là thậm chí vài lần một ngày. Bởi vì theo hai nhà khoa học</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=521s" target="_blank">▶ Xem (521s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:03.079</code></td>
+                <td style="line-height:1.6; font-size:14px;">Đức là tiến sĩ Josua Xenmer và tiến sĩ Ranah Hes thì việc tắm nhiều cực kỳ lại là lợi bất cập hại. Đặc biệt là khi bạn tắm nước nóng. Vì sao ư? tắm sẽ rửa sạch bụi bẩn, ghét tía bao chết nhưng mà cũng vô tình loại bỏ lớp dầu ở trên da. Điều này khiến cho da khô hơn. làm trở nên dễ nướt nẻ, dễ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=543s" target="_blank">▶ Xem (543s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:28.760</code></td>
+                <td style="line-height:1.6; font-size:14px;">bị viêm nhiễm qua da. Do đó, lời khuyên của giới khoa học là tắm hai đến ba ngày một lần. Với những không thì nên vệ sinh cá nhân như là rửa mặt, làm sạch nách, ngực, cơ quan dục để cơ thể được sảng khoái, không bị bốc mùi. [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=tJQgPTxQ-cc&t=568s" target="_blank">▶ Xem (568s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=zQfbMa6bMl0" target="_blank" class="movie-title">🎬 5 Dấu hiệu cảnh báo trước khi đột quỵ, biết sớm để bảo vệ tính mạng mình</a>
+                <span class="badge">25 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: 5,d,h,c,b,t,k,đ,q,b,s,đ,b,v,t,m,m | Cột 5: -,ấ,i,ả,á,r,h,ộ,u,i,ớ,ể,ả,ệ,í,ạ,ì</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:00.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">[âm nhạc] Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giác Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=0s" target="_blank">▶ Xem (0s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:23.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">mời quý vị cùng đến với những nội dung chính sẽ có trong video ngày hôm nay. Năm dấu hiệu: Cảnh báo trước khi đột quỵ, biết sớm để bảo vệ tính mạng mình. thường là một hiện tượng xảy ra đến đột ngột và bất ngờ. Tuy nhiên, nghiên cứu phân tích cho thấy cơ thể của chúng ta sẽ thường âm thầm gửi những tín hiệu cảnh báo từ sớm trước khi tổn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=23s" target="_blank">▶ Xem (23s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:52.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">thương này xuất hiện. Nếu như bỗng thấy cơ thể mình một trong năm triệu chứng dưới đây phải đề phòng ngay để bảo vệ tính mạng cho mình và người thân trong nhà. Theo như Joh Hip size, đột quỵ là một tình trạng bệnh lý xảy ra khi mà nguồn cung cấp máu lên não bị tắc nghẽn hoặc là một mạch trong vỡ. Dù là nguyên nhân gì thì tình trạng này đều</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=52s" target="_blank">▶ Xem (52s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:20.439</code></td>
+                <td style="line-height:1.6; font-size:14px;">sẽ gây tổn thương cho não vĩnh viễn, gây ra tàn tật hay là tử vong nếu như không được xử lý kịp thời. Ngoài ra, cơn đau ngực, thể còn có thể phát đi những tín hiệu cảnh báo quan trọng như sau. Một, đau đầu dữ dội không rõ nguyên nhân. Bỗng dưng bạn xuất hiện cơn bất thường, dữ dội và đột ngột. Đây có thể là dấu hiệu hình thành cục</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=80s" target="_blank">▶ Xem (80s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:49.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">máu đông ở trong não. Đây là một triệu chứng cần đặc biệt cảnh giác, nhất khi không tìm thấy nguyên nhân rõ ràng. Đau đầu nó thường liên quan đến căng thẳng hay là mất ngủ. Tuy nhiên cái kiểu đau đầu bất thường, đặc biệt nếu như cơn trở nên xuyên, dữ dội hay là không thuyên giảm khi mà dùng một vài cách chữa thông thường như là xoa dầu hoặc là dán cao</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=109s" target="_blank">▶ Xem (109s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:15.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">thì đây có thể là biểu hiện bất thường ở não. Những cơn đao đầu kiểu thế này nó có biểu hiện giống như là một áp lực bên đầu hay cơn đau nhói âm ỷ sau mắt. Điều này có thể xảy ra do các cục máu đông nhỏ hay tình trạng hẹp động mạch làm giảm lưu lượng oxy lên não. Hai t hoặc ngứa gian chủ yếu ở một</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=135s" target="_blank">▶ Xem (135s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:42.640</code></td>
+                <td style="line-height:1.6; font-size:14px;">bên khi ngủ. Nếu cho chúng ta đè lên cánh tay hay là ngồi mình ngồi không được thoải mái hoặc dây thần kinh trên cơ thể mình nó bị chèn ép thì thường sẽ gây ra hiện tượng tê tay hoặc là ngứa rang. Nếu như dấu hiệu hay ngữa gian chỉ xuất hiện ở một bên ở một bên mặt, cánh tay là chân thì đây dấu hiệu cảnh báo. Đây</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=162s" target="_blank">▶ Xem (162s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:10.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">trong những triệu chứng thân kinh sớm nhất của tình trạng giảm lưu lượng máu lên não. Nếu như tê tay này xuất hiện rồi biến mất thì không sao. Tuy nhiên, nếu tình trạng mà kéo dài bất thường thì nó chính là biểu hiện của tình trạng thiếu máu thoáng qua. người ta vẫn gọi là tiình trạng này diễn ra âm thầm. Đây dấu hiệu cảnh báo cho một cơn đột quỵ trong</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=190s" target="_blank">▶ Xem (190s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:35.319</code></td>
+                <td style="line-height:1.6; font-size:14px;">tương lai gần. Nếu như xuất hiện một hay là nhiều dấu hiệu ở trên, phải nhanh chóng tìm đến cơ sở tế gần nhất để được chuẩn đoán, điều trị kịp thời. Bởi vì thời gian vàng trong cấp cứu đột quỵ chỉ tính bằng giờ. Ba, bỗng dưng mắt mờ ngột. Có rất nhiều người khi mà xuất hiện dấu hiệu mắt nhìn mở, chủ quan cho rằng đó</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=215s" target="_blank">▶ Xem (215s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:02.360</code></td>
+                <td style="line-height:1.6; font-size:14px;">là vấn đề về mắt như là mình đang bị cận thị, viêm vân vân mà không nhận ra rằng đó có thể dấu hiệu của một cần đột quỵ. Mờ mắt khi mà nhìn thấy hiện tượng nhìn đôi hay là chúng ta bị khó tập trung không chỉ do dấu hiệu liên quan đến một người tục sử dụng màn hình thiết bị điện tử, máy tính, điện thoại</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=242s" target="_blank">▶ Xem (242s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:25.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">hay là tivi, máy đánh bạc thời gian dài mắt người đó có vấn đề. Khi mà nguồn cung cấp máu cho não của chúng ta bị suy yếu thì thị lực là một trong những vùng đầu tiên sẽ ảnh hưởng. Nó gây ra mờ mắt đột ngột. mất thị lực tạm thời. Nếu như mờ, đau chỉ diễn ra chớp nhoáng rồi hết trong vài phút thì không sao. Nhưng mà nếu chúng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=265s" target="_blank">▶ Xem (265s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:51.280</code></td>
+                <td style="line-height:1.6; font-size:14px;">ta tiếp tục tái phát, đặc biệt là nó chỉ xảy ra ở một bên mắt hay kèm theo chóng mặt nữa thì đây dấu hiệu của một cơn thiếu máu thoáng qua trước khi đột quỵ não. Bốn, mệt mỏi không rõ nguyên nhân. Có nhiều người cứ nghĩ là thì là thường do làm việc quá hay do thiếu ngủ cơ thể đang bị kiệt sức. Tuy nhiên, theo kinh nghiệm của một</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=291s" target="_blank">▶ Xem (291s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:20.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">số người từng đã trải qua cơn đột quỵ cho biết, họ sẽ có một cảm giác mệt mỏi sâu sắc kéo dài trong nhiều tuần trước khi đột quỵ xảy ra. Đó không phải là một cảm giác buồn ngủ thông thường sau bữa trưa mà đó sự nặng nề đến kỳ lạ. Nó giống như là cơ thể của mình đang bị sập nguồn. Cùng với đó các bắp có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=320s" target="_blank">▶ Xem (320s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:42.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">thể hoạt động chậm hơn, khó thực hiện với những chức năng bình thường. Cảm giác mệt mỏi cực độ này nó bắt nguồn từ việc não phải làm việc nhiều hơn để bù đắp cho lưu lượng máu đang bị gián loạn hoặc là các cục đông nhỏ có khả năng hình thành ẩm thầm. Năm những cơn chóng mặt khác lạ. Hiện tượng thì thường do chúng ta bỏ bữa, mất nước hay là đứng dậy quá</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=342s" target="_blank">▶ Xem (342s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:12.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhanh. Tuy nhiên, theo hiệp hội đột quỵ của Mỹ cho biết, trong mặt ngột, đặc biệt là cảm giác quay cuồng hay là cơ thể bỗng dưng gặp khó khăn trong việc giữ thang bằng thì đây dấu hiệu cảnh báo về một cơn đột quỵ sắp xảy đến, đặc biệt là ở vùng sau não. trong màn này có thể kéo dài hơn bình thường hoặc là xảy ra không nguyên nhân.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=372s" target="_blank">▶ Xem (372s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:36.560</code></td>
+                <td style="line-height:1.6; font-size:14px;">Cảm giác này sẽ khác với cảm giác choáng vãng thông thường. Nó giống như cái sự mất phương hướng đột ngột bên trong làm đi khả năng phối hợp của cơ thể. Kiểu chó măn này lặng lẽ và dài dẳng. Nó chỉ ra của chúng ta đang cố gắng đánh dấu một vấn đề về mạch máu âm thầm hình thành ở bên trong. Nhiều người trải qua cơn đột quỵ nhỏ mà</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=396s" target="_blank">▶ Xem (396s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:03.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">không biết. Triệu chứng mệt mỏi, tường chừng đơn giản mà kéo dài hàng tháng, tiềm ẩn, rủi ro nghiêm trọng. Cơn thiếu máu cục bộ thoáng qua hay người ta vẫn gọi là TIA người ta gọi đột quỵ nhỏ thường xảy ra khi mà dòng máu lên não bị tắc nghẽn tạm thời. Các triệu chứng như là méo mặt, tay yếu hay nói lắp thường biến mất trong</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=423s" target="_blank">▶ Xem (423s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:28.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">vòng một ngày. Tuy nhiên, theo nghiên cứu công bố tại tạp chí Nerori vào 14 tháng tình trạng mệt mỏi sau khi ta sẽ có thể kéo dài đến năm, đặc biệt là người tiền xử lo âu hoặc trầm cảm. Đây được coi dấu hiệu cho thấy một người đã từng bị đột quỵ mà không hề biết. Bệnh nhân thoáng qua có thể phục hồi nhanh về thể</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=448s" target="_blank">▶ Xem (448s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:52.479</code></td>
+                <td style="line-height:1.6; font-size:14px;">chất. Nhưng mà nhiều người gặp lại vấn đề kéo dài là mệt mỏi, lo âu, trầm cảm hoặc suy giảm nhận thức. Trong số đó, là triệu chứng phổ biến nhất, có thể tồn tại đến 1 năm sau một cơn đột quỵ nhỏ. Theo Tiến sĩ Morel, tác giả nghiên cứu, bác tại bệnh viện Đại học Albert Đan Mạch đã cho biết: "Nghiên cứu theo dõi 354 người với đội</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=472s" target="_blank">▶ Xem (472s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:17.199</code></td>
+                <td style="line-height:1.6; font-size:14px;">tuổi trung bình 70 người đã chừng từng trải qua TIA thì họ được yêu cầu hoàn thành một bảng câu hỏi về đo mức độ mệt mỏi ở bốn thời điểm, bao gồm hai tuần, 3 tháng, 6 tháng và 12 tháng sau cơn đột quỵ nhỏ. Bảng khảo sát này đánh giá về năm dạng mệt mỏi. Đầu tiên là tổng thể, thứ hai chất, ba giảm hoạt động,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=497s" target="_blank">▶ Xem (497s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:42.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">thứ tư giảm động lực và cuối cùng mệt mỏi tinh thần. Điểm mỏi dao từ 4 đến 20. càng cao có nghĩa là nhiều. Kết quả cho thấy rằng mức độ mệt mỏi trung bình 12,3 điểm ngay sau khi xuất viện. Con số này giảm nhẹ theo thời gian 11,9 tháng, 11,4 sau 6 và 11,1 sau năm. Tỉ lệ người tham đạt hết mức mệt mỏi 12 điểm trở lên, chỉ đếm 61% hai</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=522s" target="_blank">▶ Xem (522s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:14.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">tuần và vẫn duy trì ở mức 54% ở ba mốc thời gian còn lại. Có một điều đáng chú ý là các cái kết quả chụp não thì không cho thấy sự khác biệt về cục máu đông giữa nhóm bị mệt mỏi kéo dài và nhóm không gặp tình trạng này. Cho thấy rằng hình ảnh của não lý giải được nguyên nhân mệt mỏi. Tuy nhiên thì</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=554s" target="_blank">▶ Xem (554s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:35.760</code></td>
+                <td style="line-height:1.6; font-size:14px;">tỷ lệ người có tiền xử lo âu hay là trầm cảm trong nhóm mệt mỏi thì cao gấp đôi so với còn lại. Nếu như một người cảm thấy vòng hai tuần sau khi xuất viện bởi vì gặp phải ti thì họ có nguy cơ cao tiếp tục chịu đựng vào tình trạng này trong suốt một năm theo. Morado đã nói rằng ông khuyến nghị cần phải giám sát</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=575s" target="_blank">▶ Xem (575s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:58.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">chặt tình trạng mệt mỏi ở bệnh nhân sau TIA, đặc biệt là trong những tuần đầu để có thể can thiệp kịp thời nếu như cần thiết. một điểm hạn chế của nghiên cứu này bảng là bảng khảo sát này chủ yếu do chính người bệnh điển nhưng mà đôi khi họ có thể nhờ thân hay là chăm sóc hỗ trợ. Điều này ảnh hưởng đến độ chính xác và khách</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=598s" target="_blank">▶ Xem (598s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:21.600</code></td>
+                <td style="line-height:1.6; font-size:14px;">quan của các đánh giá, đặc biệt là về những câu hỏi liên đến cảm nhận nhân cũng như mức độ mệt mỏi. [âm nhạc]</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=zQfbMa6bMl0&t=621s" target="_blank">▶ Xem (621s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=cH9w7QmZ-LA" target="_blank" class="movie-title">🎬 Giáo Sư Tim mạch Việt Nam Hé Lộ CÁCH TRÁNH ĐỘT QUỴ, ĐỘT TỬ MỚI, Ai Cũng Nên Biết Sớm</a>
+                <span class="badge">28 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: g,s,t,m,v,n,h,l,c,t,đ,q,đ,t,m,a,c,n,b,s | Cột 5: i,ư,i,ạ,i,a,é,ộ,á,r,ộ,u,ộ,ử,ớ,i,ũ,ê,i,ớ</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:05.920</code></td>
+                <td style="line-height:1.6; font-size:14px;">Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giápi Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận được sự yêu mến đồng hành của quý vị và các bạn. Còn bây giờ mời cùng đến với những nội dung</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=5s" target="_blank">▶ Xem (5s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:25.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">chính sẽ có trong video ngày hôm nay. Giáo sư tim mạch Việt Nam hé lộ cách tránh đột quỵ và đột tử mới. Ai cũng nên biết sớm. Đồ do tim thì có thể cấp cứu tại chỗ ngay. Trong khi một người nếu như mắc đột quỹ não thì phải chuyển vào bệnh viện. Cả quỵ tử đều cần thay thời gian vàng để cấp cứu là trong 3 phút.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=25s" target="_blank">▶ Xem (25s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:57.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">Một điều cốt yếu là người dân cần phải lưu ý về việc dự phòng cho mình bằng để kiểm tra sức khỏe định kỳ. Đó là chia sẻ của giáo sư tiến sĩ Huỳnh Văn Minh Chủ tịch Hội mạch Việt Nam với phóng viên của báo Thanh niên về đột quỵ và tử bên lề một hội nghị tim mạch vừa được tổ chức tại Lâm Đồng. Theo như giáo sư tiến sĩ Hồ Huỳnh Văn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=57s" target="_blank">▶ Xem (57s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:22.320</code></td>
+                <td style="line-height:1.6; font-size:14px;">Minh, đột tử do tim và Đột Quỵ là hai thuật ngữ thường được truyền thông sử dụng cho các trường hợp tử vong đột ngột trong cộng đồng. Tuy vậy, về góc chuyên môn dù là có thể xảy ra cùng một lúc trên đối tượng nhưng mà giữa hai nguy cơ này có cái sự khác nhau nhất định về chế sinh bệnh cũng như là cấp cứu y tế riêng biệt.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=82s" target="_blank">▶ Xem (82s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:45.840</code></td>
+                <td style="line-height:1.6; font-size:14px;">Việc mà hiểu rõ sự khác biệt giữa các tình trạng này và nhận biết những dấu hiệu sớm về họ nhóm bệnh lý là rất quan trọng bởi vì mỗi tình trạng cần phải được điều trị đặc hiệu kịp thời, có thể quyết định sự sống và cái chết nếu xử lý kịp thời. Một nét chính về đột tử do tim đột quỵ. là trường hợp cực cực</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=105s" target="_blank">▶ Xem (105s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:11.640</code></td>
+                <td style="line-height:1.6; font-size:14px;">kỳ cấp cứu xảy ra khi mà tim đột ngột ngừng đập do nguyên nhân bệnh lý về mạch. Khởi đầu bằng mất chi giác xảy ra trong vòng 1 giờ từ lúc biến đổi đột ngột tình trạng tim mạch như là tụt huyết áp mất mạch. Ngược lại thì đột quỵ cũng một trường hợp cấp cứu liên quan đến việc gián đoạn lưu lượng máu lưu thông lên não và ngừng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=131s" target="_blank">▶ Xem (131s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:35.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">tim tuần hoàn có thể diễn ra nhưng chậm. Đột quỵ do nhùi máu não, tạc mạch cục đông. Trường hợp này có thể diễn ra đột ngột, có thể từ từ. Trong trường tránh những tác về nhánh lớn hay là xuất huyết não, tràn ngập thất có thể có nguy cơ tử vong cao ngay. Còn thường gặp thì sẽ liệt tay, liệt chân hoặc là méo miệng.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=155s" target="_blank">▶ Xem (155s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:01.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">Đồ tử thì do nhiều nguyên nhân có thể xảy ra ở người sẵn bệnh tim trước đó như là tăng huyết áp, không kiểm soát, bệnh van tim nặng hay bệnh cơ tim vân vân. Nhưng mà cũng có thể gặp ở những người bên ngoài vẻ là bình thường hoặc tiềm tảng nguy cực tim mạch như là yếu tố di truyền gia đình. Trong đó nguyên nhân hàng đầu hội chứng</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=181s" target="_blank">▶ Xem (181s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:23.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">vành cấp như là nhồi máu cô tim. có thể gây đột tử ngay lập tức. Vì sao xu hướng ngày càng trẻ hóa? Theo như hội tim mạch của Mỹ, hàng năm thì sẽ có hơn 350.000 ca đột tử do ngoại viện và 140.000 quỷ quỵ vong tại Mỹ. Có một điều đáng lưu ý là ở và Châu Âu thì tỉ lệ đột tử do tim nhóm người từ 18 đến 35 tuổi đang</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=203s" target="_blank">▶ Xem (203s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:53.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">gia tăng từ 2 đến 3% mỗi năm. Ở Việt Nam thì chưa có số liệu cụ thể trong quần nhưng mà qua báo cáo nước cũng là hội nghị tim mạch miền Trung lần này cho thấy tỉ lệ bệnh vành nhồi máu cơ ở nhóm tuổi dưới 40 đang chiếm đáng quan tâm. Có nhiều y cớ nguy yếu tố nguy đột tử là do tim như là THA suy tim nặng rối</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=233s" target="_blank">▶ Xem (233s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:20.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">loạn dẫn truyền trên điện tâm đồ hay người ta còn gọi gọi là hội chứng brugada tăng trọng béo phì rối loạn lipit máu vân vân nhưng mà lối sống chế độ uống không phù hợp là bia rượu lạm dụng chất kích thích căng thẳng cho công việc ít tập luyện thể dục thể thao phụ thuộc vào máy tính là những nguy cơ cao cho đối tượng trẻ. Bên cạnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=260s" target="_blank">▶ Xem (260s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:44.600</code></td>
+                <td style="line-height:1.6; font-size:14px;">đó, chúng ta cũng có vai trò của truyền thông để cảnh báo như là các tiến bộ biện pháp chuẩn đoán sớm ở nước ta. Có thể phòng ngừa, đột tử và đột quỵ hay không? Trên thế giới, nhiều hội tim mạch, hộ đột quỵ của các quốc gia cũng như là Việt Nam đều phối hợp cơ quan y tế để thực hiện về những chương trình phòng chống đột tử, giọt tim và</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=284s" target="_blank">▶ Xem (284s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:11.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">đột quỵ. Đặc biệt là hội tim mạch của Mỹ đã tập trung ra đời một quy trình nhận biết và cấp cứu đột tử đột quỵ cho cộng đồng nổi tiếng có tên là ACLS. thì nhận nhận biết dựa vào bốn từ viết tắt f của face arm speed time. Đơn giản là bệnh nhân tự nhiên có thể miệng bị méo, tay yếu, nói ngọng cần phải rút</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=311s" target="_blank">▶ Xem (311s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:39.080</code></td>
+                <td style="line-height:1.6; font-size:14px;">ngắn thời gian cứu não bằng cách đưa ngay vào viện. Đồ tử do tim thì nhận biết khi bệnh nhân mất đi chi giác, mất mạch, huyết áp cần phải thực hiện quy trình cấp cứu ngừng tim tại chỗ của ACLS. Theo như các bước CABD là securization so bắp ngoài ngực, A. Viết tắt của Airway thông đường hô hấp. B. Vet bread thổi ngạt. D. Defibulation sốc điện để cấp cứu kịp</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=339s" target="_blank">▶ Xem (339s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:10.479</code></td>
+                <td style="line-height:1.6; font-size:14px;">thời sau đó chuyển ngay đến bệnh viện gần nhất. Như vậy là với đột tử do tim có thể cấp cứu ngay tại chỗ. Trong khi quỵ não thì phải chuyển vào bệnh viện. Cả đột đột tử đều cần thời gian vàng để cấp cứu trong khoảng 3 phút. Hiện nay trên thế giới sẽ trang bị những máy xốc điện xách tay ở thời điểm công cộng trở nên phổ biến. Với Việt Nam</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=370s" target="_blank">▶ Xem (370s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:35.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">thì đây là một việc cấp thiết để cấp cứu đột tử do tim. Mặt khác cần tăng cường đào tạo, hướng dẫn người dân, nhân viên y tế nắm các nhận thức và xử lý cấp cứu đột tử đột quỵ. Bên cạnh đó thì người dân lưu việc dự phòng cho chính mình bằng đi kiểm tra sức khỏe định kỳ như là huyết áp, xét nghiệm đường máu, mỡ máu, điện tâm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=395s" target="_blank">▶ Xem (395s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:58.759</code></td>
+                <td style="line-height:1.6; font-size:14px;">đồ, siêu âm tim. Nếu có nguy cơ cao có thể làm thêm chụp cắt lớp mạch vạch. Hội tim Việt Nam đã nhiều bảng dự báo nguy cơ người dân có thể tham khảo thêm như là Score 2 Việt Nam, Karem. Ngoài ra thì đừng quên tuân thủ chế độ điều trị tim mạch nếu như đang được kết hợp ăn uống lành mạnh. Giả muối, nhiều trái cây,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=418s" target="_blank">▶ Xem (418s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:22.639</code></td>
+                <td style="line-height:1.6; font-size:14px;">rau ngũ gốc, các sản phẩm ít chất béo bão hòa. Trong loại thì hai và truyền hóa là không tốt cho sức khỏe tim mạch. Nếu như ăn quá nhiều có thể làm tăng nồng độ cholesterol trong máu, đặc biệt cholesterol. Năm cách đơn giản, phát hiện sớm nguy cơ tim mạch tại nhà. Theo bác sĩ chuyên khoa 2 Nguyễn Mỹ Bảo Anh, nội tim mạch bệnh viện đa</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=442s" target="_blank">▶ Xem (442s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:52.120</code></td>
+                <td style="line-height:1.6; font-size:14px;">quốc tế Nam Sài Gòn tiết lộ cứ mỗi một năm còn đến hàng trăm nghìn người tử vong bởi vì bệnh lý tim mạch, trong đó có nhiều trường hợp không hề có triệu chứng cảnh báo trước. Đường bệnh Anh là kẻ giết người thầm lặng, tim thể âm tiến triển suốt nhiều năm. Tuy nhiên, chỉ với vài cách đơn giản tại nhà, bạn hoàn toàn có thể nhận diện sớm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=472s" target="_blank">▶ Xem (472s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:14.599</code></td>
+                <td style="line-height:1.6; font-size:14px;">nguy cơ để kịp thời thăm khám và điều trị. Có nhiều bệnh tim mạch hiểm như là tăng huyết áp, rối loạn mỡ máu, sơ vữa động thường không có triệu chứng rõ ràng và thể tiến triển âm thầm trong nhiều năm. ít người chỉ phát hiện bệnh khi mà rơi vào tình trạng khẩn cấp như là đột quỵ, nhồi máu cơ tim. Theo thống kê cho thấy cứ mỗi một năm</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=494s" target="_blank">▶ Xem (494s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:37.640</code></td>
+                <td style="line-height:1.6; font-size:14px;">bệnh tim mạch cướp đi sinh mạng của khoảng 200.000 người tại Việt Nam. Một con số đáng báo động. Bệnh tim mạch được coi là kẻ giết người thầm lặng. Nhưng mà nếu biết lắng nghe cơ thể và chú ý dấu hiệu bất thường, người bệnh hoàn toàn có thể chủ động phát hiện sớm kịp thời. Bác sĩ Bảo Anh chia sẻ năm việc làm giúp nguy cơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=517s" target="_blank">▶ Xem (517s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:00.959</code></td>
+                <td style="line-height:1.6; font-size:14px;">tim mạch tại nhà. Bác sĩ Bảo Anh chia sẻ năm việc làm có thể giúp theo dõi và phát hiện sớm nguy cơ tim mạch tại nhà bao gồm đầu tiên đo huyết áp định kỳ. Thứ hai theo dõi nhịp tim khi nghỉ ngơi. ba quan sát dấu hiệu phù chân khó thở, mệt mỏi. Thứ tư kiểm tra vòng eo và cân nặng. năm theo dõi mỡ máu, đường huyết định kỳ.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=540s" target="_blank">▶ Xem (540s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:28.839</code></td>
+                <td style="line-height:1.6; font-size:14px;">Tang huyết áp là cửa ngõ của nhiều biến chứng tim mạch nguy hiểm như đột quỵ, suy và thận. Nếu huyết áp của một người lớn hơn 140/90 mm thủy ngận trong nhiều lần đo khác nhau thì phải đến sớm cơ sở tế để thăm khám kỹ lưỡng. Nhịp tim bình thường khi nghỉ là 60 100 lần một phút. Nếu mà tim quá nhanh hoặc chậm bất thường,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=568s" target="_blank">▶ Xem (568s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:53.519</code></td>
+                <td style="line-height:1.6; font-size:14px;">hồi hộp, loạn nhịp hay là đánh chấu ngực, đó dấu hiệu cảnh báo rối nhịp hoặc bệnh tim tiềm ẩn ở bên trong. Đừng quá chủ quan nếu hiện tượng này xảy ra lặp lại. Đây là những biểu thường gặp của suy tim giai đoạn đầu mà nhiều người dễ nhầm lẫn với mệt mỏi thông thường. Cảm giác khi gắng sức phù hai chân. nặng ngực hoặc là</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=593s" target="_blank">▶ Xem (593s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:16.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">khó thở khi nằm lý do bạn nên đi kiểm tra tim. Béo phi là dấu hiệu cảnh báo sớm của rối loạn chuyển hóa, yếu tố nguy cơ hàng đầu bậy tim. Vòng eo nữ lớn hơn 80 cm, của nam lớn hơn 90 cùng với chỉ số BMI hoặc bằng 25 cho thấy rằng nguy cơ thừa cân sơ vỡ động mạch và tăng huyết áp. Các chỉ chuột sinh hóa như là LDL,</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=616s" target="_blank">▶ Xem (616s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:44.240</code></td>
+                <td style="line-height:1.6; font-size:14px;">cholesterol mỡ máu xấu, chizin chất béo trung tính và đường huyết có thể âm thầm làm tổn thương thành mạch trong nhiều năm nếu như không kiểm soát. Bạn có sử dụng thiết bị tự đo đường huyết và máy cholesterol tại nhà để theo dõi các chỉ số này. Việc mà tự rất hữu ích nhưng không thể thay thế cho kiểm tra sức khỏe định kỳ tại bệnh viện. Tham khám bác sĩ chuyên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=644s" target="_blank">▶ Xem (644s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:10.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">khoa sẽ giúp phát hiện sớm những dấu hiệu của bệnh lý tiểu ẩn mà chưa có triệu chứng biểu lộ ra bên ngoài. Bác sĩ lưu ý một số đối tượng nên đặc biệt cảnh giác với bệnh lý tim mạch bao gồm người hút thuốc lá, người có nền như tiểu đường, tăng huyết áp, rối loạn mỡ máu, người ít vận động, nhiều muối, chân béo bão hòa và những ai có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=670s" target="_blank">▶ Xem (670s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:11:32.040</code></td>
+                <td style="line-height:1.6; font-size:14px;">tiền xử gia đình mắc bệnh tim sớm. Với nhóm này thì việc tầm soát mạch định kỳ từ 6 đến 12 tháng trên một lần và điều chỉnh lối sống là cực quan trọng.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=cH9w7QmZ-LA&t=692s" target="_blank">▶ Xem (692s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-header">
+                <a href="https://www.youtube.com/watch?v=ZXew7zd3Srs" target="_blank" class="movie-title">🎬 Mới U30 ĐÃ ĐAU LƯNG NHƯ NGƯỜI GIÀ, Bác Sĩ Chỉ Rõ Nguyên Nhân, Nhiều Người Bất Ngờ</a>
+                <span class="badge">26 đoạn văn</span>
+            </div>
+            <div style="font-size:12px; color:#64748b; margin-bottom:8px;">📌 Cột 4: m,u,đ,đ,l,n,n,g,b,s,c,r,n,n,n,n,b,n | Cột 5: ớ,3,ã,a,ư,h,g,i,á,ĩ,h,õ,g,h,h,g,ấ,g</div>
+            <table>
+                <thead>
+                    <tr><th>Thời gian</th><th>Tập văn bản thoại (Đã gộp hoàn chỉnh)</th><th>YouTube</th></tr>
+                </thead>
+                <tbody>
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:05.920</code></td>
+                <td style="line-height:1.6; font-size:14px;">Kính chào quý khán thính giả đang theo dõi kênh Tuệ Tâm Giác Ngộ. Thưa vị, chúng tôi rất vui khi là nơi truyền tải đến quý và [âm nhạc] các bạn những thông tin bổ ích nhất về sức khỏe được cập nhật liên tục, chính xác và nhanh chóng mỗi ngày. Rất mong nhận sự yêu mến đồng hành của quý vị các bạn. Còn bây giờ mời cùng đến với</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=5s" target="_blank">▶ Xem (5s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:25.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">những nội dung chính sẽ có trong video ngày hôm nay. Mới U30 đã đau lưng như người già. Bác sĩ nói thẳng sự thật. lưng, mệt mỏi. Nhiều trẻ hiện nay chủ quan nghĩ rằng chỉ cần nghỉ ngơi sẽ khỏe lại. Đến khi được bác sĩ chuẩn đoán, mắc bệnh về xương khớp liền khổ chủ bất ngờ. Ở độ tuổi 25 đang là độ tuổi đẹp nhất để</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=25s" target="_blank">▶ Xem (25s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:00:57.520</code></td>
+                <td style="line-height:1.6; font-size:14px;">phát triển sự nghiệp và thực hiện hoài bão của một con người. Chị Lê Thị Thu Trang tại Hoàng Mai, Hà Nội lại phải đối mặt với những cơn đau lưng triền miên. Từ lần âm ỷ ban đầu đến nay nó trở thành nỗi ám ảnh buộc chị phải đi khám và nhận kết quả chuẩn đoán thoát vị đế đệm gai cột sống. Câu chuyện của chị Trang không phải là</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=57s" target="_blank">▶ Xem (57s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:22.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">hiếm gặp hiện nay. Cứ mỗi một ngày Trang dành hơn 8 tiếng ngồi trước màn hình máy tính. Cứ lặp đi lặp lại một tư thế từ sáng cho đến chiều. Công việc của chuyên viên phân tích dữ liệu đòi hỏi sự tập trung cao độ và đứng lên đi lại trở thành một việc khó thực hiện khi mà đang làm tại công ty. Ban đầu tôi nghĩ đó chỉ một đau</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=82s" target="_blank">▶ Xem (82s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:01:46.880</code></td>
+                <td style="line-height:1.6; font-size:14px;">lưng thông thường do mệt mỏi thôi, chỉ cần xoa bóp một tí là khỏi. Nhưng mà càng ngày cường độ nó đau càng tăng lên, thậm chí còn lan xuống cả chân khiến cho tôi đi lại gặp khó khăn hơn nữa. Trang chia sẻ: mà cơn đau đã nên trở không thể chịu đựng được rồi Trang quyết định đến bệnh viện để thăm khám. Kết quả chụp X quang và MRI khiến cho</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=106s" target="_blank">▶ Xem (106s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:13.239</code></td>
+                <td style="line-height:1.6; font-size:14px;">chị ngỡ ngàng. Bác sĩ giải thích tư thế ngồi không đúng trong thời gian dài đã làm tăng áp lực lên cuộc sống khiến cho đĩa đệp của chị này bị chèn ép. Cùng với việc đó, việc vận động sống một lối thiếu khoa học khiến chỗ đế đệm bị thoái hóa sớm, hình thành về các gai xương chen vào dây thần kinh. Đối với nhiều người thì phòng gym là một</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=133s" target="_blank">▶ Xem (133s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:02:38.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">nơi rèn luyện sức khỏe. Nhưng mà với anh Nguyễn Hoàng 28 tuổi tại thành phố Hồ Chí Minh thì nơi đây lại trở nguồn của những cơn đau nhức triển miên. là một người đam mê tập dream với cường độ cao, anh phớt lờ những dấu hiệu cảnh báo để rồi phải đối mặt chuẩn đoán thoát vị đĩa đệm khi mà các cơn đau tới mức không thể chịu đựng được nữa.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=158s" target="_blank">▶ Xem (158s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:02.879</code></td>
+                <td style="line-height:1.6; font-size:14px;">Câu chuyện của anh Hoàng Anh bắt đầu từ 5 năm về trước khi mà quyết định theo đuổi một thân hình vạ vỡ trông mình thật to khỏe. Anh bắt đầu dành nhiều giờ mỗi ngày ở trong phòng GM, nâng những mức tạ nặng, thực hiện bài tập phức tạp mà không có sự hướng dẫn truyền sâu. Tôi cứ nghĩ là càng nặng thì nhanh kết quả. Mình to nhìn</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=182s" target="_blank">▶ Xem (182s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:27.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">càng khỏe, nó càng đô hơn. Mỗi khi nâng được một mức tạm mới nặng hơn, tôi lại thấy rất tự hào. Mặc dù lưng và chân của mình thỉnh thoảng có cảm giác nhức mỏi một tí. Anh Hoàng Anh chia sẻ chỉ khoảng vài tháng về trước những cơn đào lưng bất sầu xuất hiện thường xuyên hơn kèm theo cảm giác tê bì ở chân tuy nhiên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=207s" target="_blank">▶ Xem (207s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:03:50.560</code></td>
+                <td style="line-height:1.6; font-size:14px;">anh chỉ nghĩ đó là do căng cơ thông thường sau khi tập tôi tự xoa bóp nghỉ ngơi vài ngày rồi lại tiếp tục luyện tôi không nghĩ đó là vấn đề nghiêm trọng anh đã nói. Khi mà cơn đau trở nên dữ dội không chỉ lưng lại còn lan xuống cặp bắp chân khiến cho anh đi khó khăn và gần như không thể ngồi yên được. Hoàng mới vội vã đến bệnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=230s" target="_blank">▶ Xem (230s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:14.200</code></td>
+                <td style="line-height:1.6; font-size:14px;">viện. Kết quả chụp MRI cho thấy anh đã chính thức bị thoát vị đĩa đệm cột sống thát lưng. Một phần nhảy của bị trôi ra bên ngoài, chen ép vào rễ thần kinh. Theo như thạc sĩ bác sĩ Vũ Đức Thắng, tại khoa cột sống Trung tâm chấn thương trình hình, bệnh viện đa Anh thành phố Hồ Chí Minh cho biết có khoảng 35% những người Việt hiện nay đang mắc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=254s" target="_blank">▶ Xem (254s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:04:39.600</code></td>
+                <td style="line-height:1.6; font-size:14px;">bệnh thoái hóa cột sống, trong đó thì 30% ở tuổi 25 đến 45. Các có xu hướng gia tăng và trẻ hóa, khi trước đây thường gặp ở tuổi từ 60 đến 69. Thoái cột sống đi thèm theo hóa đĩa đệ. hóa bề mặt thân sống, thoái các mấu khớp bên rồi thì gai đốt gây ra đau trong lúc vận động, sinh hoạt hay là chơi thể thao.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=279s" target="_blank">▶ Xem (279s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:06.800</code></td>
+                <td style="line-height:1.6; font-size:14px;">Đây có thể là nguyên nhân gây ra những bệnh lý như thoát vị đĩa đệm, chưa đốt sống, tổn thương thần kinh, tùy sống khiến cho yếu và lệt chi. Bác sĩ giải thắng, bác sĩ Thắng giải thích rằng nguyên nhân mà dẫn tới xu hướng bệnh tình này nó trè hóa là do lối sống ít vận động hay vận động sai cách ở những người trẻ. Nhóm tuổi này</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=306s" target="_blank">▶ Xem (306s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:28.919</code></td>
+                <td style="line-height:1.6; font-size:14px;">thì thường chủ quan không đi khám sớm cho đến khi bệnh đã phát triển nặng, ảnh hưởng khả năng vận động. Nhiều trường hợp từ chối cả phẫu thuật, chủ yếu là sợ di chứng, sợ yếu, sợ liệt sau này. Các bệnh lý về cột sống thường không có triệu chứng rõ dệt do đạn đầu, dễ dẫ đến chủ quan điều trị trễ thể gây ra nhiều biến chứng nguy hiểm.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=328s" target="_blank">▶ Xem (328s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:05:53.000</code></td>
+                <td style="line-height:1.6; font-size:14px;">Bác sĩ Thắng khuyến cáo người bệnh không có nên chủ quan phải đi khám sớm nếu như đau lưng, đau lan xuống chân, tê chân, khi thay đổi tư thế. Người bệnh được phẫu thuật cột sống cần phải thực hiện kịp thời để tế bào thần kinh phục hồi tốt. Khi mà đã xuất các biến chứng như là yếu liệt chân, rối loạn đại tiểu thiện do tổn thương cơ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=353s" target="_blank">▶ Xem (353s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:14.160</code></td>
+                <td style="line-height:1.6; font-size:14px;">vòng, hiệu quả phục hồi giảm còn 50%. Thoải hóa cột sống là một bệnh lý có thể phòng ngừa bằng cách sinh hoạt lai mạnh. Đúng thứ thế. Người trẻ thì nên thường xuyên vận động ở cường độ vừa, thực hiện thế cầm khiêng nhất đồ vật, đứng lên đi lại sau 30 đến 45 phút ngồi làm việc. Tự bẻ cổ kêu rắc một cái, người phụ nữ</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=374s" target="_blank">▶ Xem (374s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:06:41.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">nhập viện vì tê nửa người choáng váng. Nghe lời bạn bè, Mạch bảo chỉ cần bè cổ rắc một cái là đỡ đau đỡ mỏi. Cho nên chị này đã thử làm theo hướng dẫn ở trên mạng. Người phụ nữ Hà Nội không lường được hậu quả. Chị NTL 32 tuổi chú thạch vương Đông Hà Nội do tính chất công việc phải ngồi nhiều ít vận động cho nên thường xuyên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=401s" target="_blank">▶ Xem (401s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:09.400</code></td>
+                <td style="line-height:1.6; font-size:14px;">đau mỏi cổ vai gáy. Chủ quan không đi khám mà lại nghe theo lời bạn bè Mch cầm cổ mình bẻ cổ rác một cái là đỡ. Chị đã thử làm theo hướng dẫn ở trên mạng cuối cùng phải nhập viện trong tình trạng tê nửa người và choáng váng. Sau khi khai thác về bệnh sử thì các kiểm tra phản xạ vận động và cảm giác. Đánh giá chức năng thần kinh ngoại</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=429s" target="_blank">▶ Xem (429s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:33.960</code></td>
+                <td style="line-height:1.6; font-size:14px;">vi, bác sĩ nhanh chóng chỉ định chị này đi chụp X quang và MR cột sống để xác mức độ tổn thương của A. Kết quả cho thấy chị may mắn chưa bị tùy sống hay là chèn ép dễ thần kinh nghiêm trọng. Nhận thấy đây một ca bệnh rối loạn về chức năng vùng cổ do sai lệch trục khớp và tăng trương lực cơ. Sau khi hội chẩn, thay vì dùng thuốc</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=453s" target="_blank">▶ Xem (453s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:07:57.720</code></td>
+                <td style="line-height:1.6; font-size:14px;">giảm đau thư thông thường, bác sĩ chỉ định phát đồ phục hồi chức năng truyền sẩu kết hợp với các kỹ thuật trị liệu nắn chỉnh khớp bằng tay cho bệnh nhân. Trong thực tế thì không ít người gặp tình trạng đau mỏi, tê cứng khớp, lại tìm đến các cơ sở spa, xòa bóp thiếu chuyên môn hay là tự ý nán chỉnh, bẻ khớp theo hướng dẫn trên mạng. Nhưng mà</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=477s" target="_blank">▶ Xem (477s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:20.039</code></td>
+                <td style="line-height:1.6; font-size:14px;">việc thực hiện sai kỹ thuật hoặc là không đúng chỉ định sẽ dẫn đến tổn thương nghiêm trọng. Đặc biệt ở vùng khớp cổ, khớp lưng và cột sống. Theo bác sĩ chuyên khoa 1 Đinh Văn Hào, trường vật lý trị liệu phục hồ chức năng bệnh viện đa khoa Hồng Ngọc Phúc, Minh. Nắn chỉnh khớp là một kỹ thuật trị liệu nhằm đưa vận động về đúng biên</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=500s" target="_blank">▶ Xem (500s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:08:41.519</code></td>
+                <td style="line-height:1.6; font-size:14px;">độ sinh lý, giúp giảm co cứng mua mềm, hỗ trợ đau và cải thiện chức năng vận động. Nghe cái tiếng rắc khi mà nắn trình khớp thường là do sự thay đổi áp trong túi dịch làm các bóng khí vỡ ra chứ không phải khớp được nắn chỉnh hay giải pháo áp lực như mọi người vẫn tưởng. Đây là một hiện tượng sinh lý bình thường không</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=521s" target="_blank">▶ Xem (521s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:04.519</code></td>
+                <td style="line-height:1.6; font-size:14px;">đồng nghĩa với hiệu quả điều trị. những bệnh nhân đang mắc các bệnh lý như là thoát vị đệm, chưa đốt sống, loãng xương hay viêm khớp, tự nắn chỉnh có thể làm tiềm ẩn nhiều nguy cơ nghiêm trọng. Nhưng gãy xương, tổn thương tùy sống, thậm chí được đột quỵ. Vì vậy, kỹ thuật này cần phải thực hiện bởi bác sĩ hay là viên chuyên khoa. Đồng thời người bệnh được</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=544s" target="_blank">▶ Xem (544s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:28.680</code></td>
+                <td style="line-height:1.6; font-size:14px;">thực hiện các chỉ định chuẩn đoán, hình ảnh squ City hoặc MRI để xác chính nguyên nhân. từ đó lựa chọn ra phương pháp can thiệ phù hợp. Bác sĩ Đinh Văn Hảo chia sẻ: "Bác khuyến cáo rằng dù là áp dụng phương pháp nào để can thiệp thì cũng phải thực hiện tại cơ sở uy tín. Trong nhiều trường hợp, thay vì lạm dụng thuốc giảm đau, bệnh nhân có</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=568s" target="_blank">▶ Xem (568s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:09:53.959</code></td>
+                <td style="line-height:1.6; font-size:14px;">thể được hướng dẫn áp dụng các phương pháp điều trị không xâm lấn như là kéo giãn cơ, kỹ thuật thần kinh cơ MT, di động khớp theo tầm vận động sinh lý MVN. hoặc là tập các bài tập phục hồi chức năng theo phác đồ nhân hóa. Một điều quan trọng nhất nếu như triệu chứng đau nhức kéo dài ảnh hưởng đến quá trình vận động, người bệnh lên đi khám tại bệnh</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=593s" target="_blank">▶ Xem (593s)</a></td>
+            </tr>
+            
+            <tr>
+                <td style="width:110px; font-weight:bold; color:#1e3a8a;"><code>00:10:16.440</code></td>
+                <td style="line-height:1.6; font-size:14px;">viện có chuyên qua cơ sư khớp để được chẩn đoán chính xác, can thiệp kịp thời, tránh tổn thương trở nên nghiêm trọng.</td>
+                <td style="width:100px;"><a class="btn-play" href="https://www.youtube.com/watch?v=ZXew7zd3Srs&t=616s" target="_blank">▶ Xem (616s)</a></td>
+            </tr>
+            </tbody>
+            </table>
+        </div>
+        
+    <div class="pagination"><a href="web_174.html" class="btn">◀ web_174.html</a><span class="current">🌐 WEB 175 / 455</span><a href="web_176.html" class="btn">web_176.html ▶</a></div>
+</div>
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin: 15px 0; background: #fff; padding: 10px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+    <div style="font-weight: bold; color: #1e3a8a;">🔍 TÌM KIẾM NHANH TRONG TRANG</div>
+    
+
+</body>
+</html>

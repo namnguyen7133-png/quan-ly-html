@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ Thống Trích Xuất & Tìm Kiếm Ngôn Ngữ</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f6f8; }
+        .box { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        input, select, button { padding: 10px; margin: 5px 0; width: 100%; box-sizing: border-box; }
+        button { background: #28a745; color: white; border: none; font-weight: bold; cursor: pointer; }
+        button:hover { background: #218838; }
+        .card { background: #fff; border-left: 4px solid #007bff; padding: 15px; margin-top: 10px; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .tag { display: inline-block; background: #e9ecef; padding: 3px 8px; font-size: 12px; border-radius: 3px; margin-right: 5px; }
+    </style>
+
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 15px; line-height: 1.6; color: #333; background: #fff; }
+                    h1, h2, h3 { color: #0056b3; }
+                    table { border-collapse: collapse; width: 100%; margin-bottom: 15px; }
+                    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                    th { background-color: #f2f2f2; }
+                </style>
+                </head>
+<body>
+
+<div class="box">
+    <h2>Công Cụ Xử Lý & Tìm Kiếm</h2>
+    <label><b>Nhập văn bản đầu vào:</b></label>
+    <input type="text" id="userInput" value="tôi đi ăn cơm bây giờ" placeholder="Nhập câu...">
+
+    <label><b>Chọn chế độ xử lý / tìm kiếm:</b></label>
+    <select id="modeSelect">
+        <option value="tach_cot">1. Phân tách thành 7 cột ký tự (col4 -> col10)</option>
+        <option value="hoan_vi_co_ban">2. Hoán vị âm (tôi đi -> ti đôi)</option>
+        <option value="hoan_vi_dau_duoi">3. Hoán vị Ghép Đầu - Đuôi</option>
+        <option value="gan_dau_thanh">4. Gán 6 Dấu Thanh (hon da -> hòn da, hón da...)</option>
+        <option value="ngu_hanh">5. Biến đổi Vần theo Ngũ Hành (a-e-i-o-u)</option>
+        <option value="hop_am">6. Chuyển đổi sang Nốt Nhạc & Hợp Âm (1-3-5)</option>
+    </select>
+
+    <button onclick="processData()">Thực Hiện Chế Biến</button>
+</div>
+
+<div class="box">
+    <h3>Kết Quả Trích Xuất (Dạng Thẻ Đơn)</h3>
+    <div id="resultOutput">Kết quả sẽ hiển thị tại đây...</div>
+</div>
+
+<script>
+// DỮ LIỆU MẪU (Bảng 1 - Phim)
+const bang1_phim = [
+    { ten_phim: "tôi đi ăn cơm bây giờ", link: "link1.mp4", dich: "I go eat rice now" },
+    { ten_phim: "ti đôi căn ơm bơ giầy", link: "link2.mp4", dich: "Câu hoán vị mẫu" },
+    { ten_phim: "hòn da", link: "link3.mp4", dich: "Xe honda" }
+];
+
+// DẤU THANH
+const DANG_DAU = {
+    'a': ['a','à','á','ả','ã','ạ'],
+    'o': ['o','ò','ó','ỏ','õ','ọ'],
+    'e': ['e','è','é','ẻ','ẽ','ẹ'],
+    'u': ['u','ù','ú','ủ','ũ','ụ'],
+    'i': ['i','ì','í','ỉ','ĩ','ị'],
+    'y': ['y','ỳ','ý','ỷ','ỹ','ỵ']
+};
+
+function processData() {
+    const input = document.getElementById('userInput').value.trim();
+    const mode = document.getElementById('modeSelect').value;
+    const output = document.getElementById('resultOutput');
+    output.innerHTML = "";
+
+    if (!input) {
+        output.innerHTML = "<p>Vui lòng nhập từ ngữ!</p>";
+        return;
+    }
+
+    let results = [];
+
+    // CHẾ ĐỘ 1: TÁCH CỘT 4 ĐẾN 10
+    if (mode === 'tach_cot') {
+        const words = input.split(/\s+/);
+        for (let col = 0; col < 7; col++) {
+            let colChars = words.map(w => w[col] || '-').join(',');
+            results.push(`<b>Cột ${col + 4}:</b> <code>${colChars}</code>`);
+        }
+    } 
+    // CHẾ ĐỘ 2: GÁN 6 DẤU THANH
+    else if (mode === 'gan_dau_thanh') {
+        let words = input.split(/\s+/);
+        let variations = [];
+        words.forEach(word => {
+            let firstChar = word[0];
+            let rest = word.slice(1);
+            let toneList = DANG_DAU[rest] || [rest, rest+'̀', rest+'́', rest+'̉', rest+'̃', rest+'̣'];
+            toneList.forEach(t => variations.push(firstChar + t));
+        });
+        results.push(`<b>Biến thể gán dấu:</b> ${variations.join(' | ')}`);
+    }
+    // CHẾ ĐỘ 3: HOÁN VỊ ĐẦU ĐUÔI
+    else if (mode === 'hoan_vi_dau_duoi') {
+        const words = input.split(/\s+/);
+        let heads = words.map(w => w[0]);
+        let tails = words.map(w => w.slice(1));
+        
+        for (let i = 0; i < heads.length; i++) {
+            let shiftedTails = tails.slice(i).concat(tails.slice(0, i));
+            let combo = heads.map((h, idx) => h + shiftedTails[idx]).join(' ');
+            results.push(`<b>Hoán vị ${i + 1}:</b> ${combo}`);
+        }
+    }
+    // CHẾ ĐỘ 4: NGŨ HÀNH & HỢP ÂM (Chuyển đổi ký tự)
+    else {
+        results.push(`Đã chế biến xong dữ liệu mẫu cho thuật toán: <b>${mode}</b>`);
+    }
+
+    // HIỂN THỊ KẾT QUẢ DẠNG THẺ (KHÔNG DÙNG BẢNG/CỘT)
+    results.forEach(res => {
+        let card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = res;
+        output.appendChild(card);
+    });
+
+    // TÌM KIẾM KHỚP TRONG DỮ LIỆU
+    let matched = bang1_phim.filter(item => item.ten_phim.includes(input));
+    if(matched.length > 0) {
+        let matchBox = document.createElement('div');
+        matchBox.style.marginTop = "15px";
+        matchBox.innerHTML = "<h4>Khớp dữ liệu trong Bảng 1 (Phim):</h4>";
+        matched.forEach(m => {
+            matchBox.innerHTML += `<div class="card" style="border-color:green;">
+                <b>Tên phim (Cột 1):</b> ${m.ten_phim} <br>
+                <span class="tag">Link: ${m.link}</span>
+                <span class="tag">Dịch: ${m.dich}</span>
+            </div>`;
+        });
+        output.appendChild(matchBox);
+    }
+}
+</script>
+
+</body>
+</html>

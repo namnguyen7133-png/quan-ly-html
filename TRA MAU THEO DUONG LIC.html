@@ -1,0 +1,21 @@
+
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 15px; line-height: 1.6; color: #333; background: #fff; }
+                    h1, h2, h3 { color: #0056b3; }
+                    table { border-collapse: collapse; width: 100%; margin-bottom: 15px; }
+                    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                    th { background-color: #f2f2f2; }
+                </style>
+                // Lấy 1 màu từ mỗi bảng (6 bảng)
+for (let tableIndex = 0; tableIndex < 6; tableIndex++) {
+    // Tính vị trí trong bảng dựa trên monthCode
+    // Mỗi bảng có 14 màu, lấy màu ở vị trí khác nhau cho mỗi bảng
+    const positionInTable = ((monthCode + tableIndex) % 14);
+    const actualPosition = positionInTable === 0 ? 14 : positionInTable;
+    
+    // Lấy màu từ bảng hiện tại
+    const color = colorTables[tableIndex][actualPosition - 1];
+    
+    // Cập nhật giao diện cho bảng này
+    // ...
+}

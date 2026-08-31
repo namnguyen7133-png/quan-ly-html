@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>TINH SO THEO TEN - can chi</title>
+<style>
+body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 30px; }
+.box { max-width: 1100px; margin: auto; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 0 10px #ccc; }
+h1 { color: #0d47a1; text-align: center; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+th { background: #0d47a1; color: white; }
+tr:nth-child(even) { background: #f9f9f9; }
+.search-box { width: 100%; padding: 10px; font-size: 16px; margin-bottom: 15px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 5px; }
+.back-btn { display: inline-block; margin-bottom: 15px; padding: 8px 15px; background: #555; color: white; text-decoration: none; border-radius: 4px; }
+.back-btn:hover { background: #333; }
+</style>
+
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 15px; line-height: 1.6; color: #333; background: #fff; }
+                    h1, h2, h3 { color: #0056b3; }
+                    table { border-collapse: collapse; width: 100%; margin-bottom: 15px; }
+                    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                    th { background-color: #f2f2f2; }
+                </style>
+                </head>
+<body>
+<div class="box">
+    <a href="index_menu.html" class="back-btn">⬅ Quay lại danh mục</a>
+    <h1>TINH SO THEO TEN - can chi</h1>
+    <input type="text" id="search" class="search-box" placeholder="🔍 Tìm kiếm nhanh trong trang này..." onkeyup="timKiem()">
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 80px;">STT</th>
+                <th>Nội dung chi tiết</th>
+            </tr>
+        </thead>
+        <tbody id="table-data">
+            <tr>
+                <td><b>1</b></td>
+                <td>CL | CL | MOD2 | MOD60 | MOD390 | HIỆU | TỔNG | MOD7 | MOD7 | MOD10 | MOD13 | TÍCH | TÍCH | TÍCH | MATHANG | MATHANG | MATN | MATN | 03/08/2026 | 03/08/2026 | GIO SINH | CULY SONHA | SN | TT</td>
+            </tr>
+            <tr>
+                <td><b>2</b></td>
+                <td>NGUYỄN KHẮC NĂNG | 4/6/1944 | 24/8/1943 | 19 | 10 | 164 | 17 | 77 | 3 | 7 | 7 | 12 | 24 | 192 | 4608 | 5 | 3 | 6 | 1 | 720252 | 727080 | 252 | 080 | NGUYỄN KHẮC NĂNG</td>
+            </tr>
+            <tr>
+                <td><b>3</b></td>
+                <td>TÔ THỊ HÀ | 29/8/1948 | 18/11/1947 | 23 | 37 | 138 | 7 | 109 | 7 | 4 | 7 | 5 | 232 | 198 | 45936 | 3 | 4 | 1 | 7 | 683124 | 689952 | 124 | 952 | TÔ THỊ HÀ</td>
+            </tr>
+            <tr>
+                <td><b>4</b></td>
+                <td>NGUYỄN MINH NAM | 3/3/1971 | 22/5/1970 | 22 | 6 | 200 | 16 | 68 | 2 | 5 | 6 | 3 | 9 | 110 | 990 | 4 | 2 | 9 | 4 | 485820 | 492648 | 21 | 00 | 820 | 648 | NGUYỄN MINH NAM</td>
+            </tr>
+            <tr>
+                <td><b>5</b></td>
+                <td>THÂN THỊ KIM ANH | 23/9/1981 | 12/12/1980 | 8 | 32 | 114 | 7 | 93 | 7 | 2 | 7 | 2 | 207 | 144 | 29808 | 6 | 6 | 3 | 9 | 393252 | 400080 | 9 | 00 | 252 | 080 | THÂN THỊ KIM ANH</td>
+            </tr>
+            <tr>
+                <td><b>6</b></td>
+                <td>NGUYỄN TÔ NGÂN AN | 28/9/2014 | 17/12/2013 | 13 | 37 | 50 | 7 | 79 | 7 | 2 | 7 | 1 | 252 | 204 | 51408 | 6 | 6 | 3 | 9 | 103860 | 110688 | 20 | 22 | 860 | 688 | NGUYỄN TÔ NGÂN AN</td>
+            </tr>
+            <tr>
+                <td><b>7</b></td>
+                <td>NGUYỄN TÔ MINH CHÂU | 25/7/2016 | 14/10/2015 | 15 | 32 | 212 | 7 | 73 | 7 | 3 | 7 | 8 | 175 | 140 | 24500 | 0 | 1 | 5 | 8 | 87876 | 94704 | 20 | 22 | 876 | 704 | NGUYỄN TÔ MINH CHÂU</td>
+            </tr>
+            <tr>
+                <td><b>8</b></td>
+                <td>NGUYỄN TÔ BÍCH NGỌC | 5/2/2020 | 26/4/2019 | 19 | 7 | 62 | 18 | 53 | 4 | 4 | 8 | 1 | 10 | 104 | 1040 | 4 | 0 | 7 | 8 | 56916 | 63744 | 20 | 22 | 916 | 744 | NGUYỄN TÔ BÍCH NGỌC</td>
+            </tr>
+            <tr>
+                <td><b>9</b></td>
+                <td>NGUYỄN THỊ MINH HẰNG | 7/1/1974 | 28/3/1973 | 1 | 8 | 332 | 18 | 80 | 4 | 3 | 8 | 2 | 7 | 84 | 588 | 1 | 4 | 8 | 9 | 460836 | 467664 | 7 | 30 | 836 | 664 | NGUYỄN THỊ MINH HẰNG</td>
+            </tr>
+            <tr>
+                <td><b>10</b></td>
+                <td>NGÔ QUÝ CƯỜNG | 23/5/1973 | 11/8/1972 | 0 | 28 | 264 | 8 | 86 | 1 | 2 | 8 | 8 | 115 | 88 | 10120 | 2 | 3 | 4 | 1 | 466332 | 473160 | 332 | 160 | NGÔ QUÝ CƯỜNG</td>
+            </tr>
+            <tr>
+                <td><b>11</b></td>
+                <td>NGÔ GIA BÁCH | 12/10/2000 | 1/1/2000 | 0 | 22 | 382 | 2 | 28 | 2 | 7 | 2 | 2 | 120 | 1 | 120 | 1 | 1 | 8 | 8 | 226236 | 233064 | 236 | 064 | NGÔ GIA BÁCH</td>
+            </tr>
+            <tr>
+                <td><b>12</b></td>
+                <td>NGÔ GIALINH | 5/4/2005 | 24/6/2004 | 4 | 9 | 144 | 16 | 52 | 2 | 3 | 6 | 13 | 20 | 144 | 2880 | 0 | 5 | 8 | 6 | 186972 | 193800 | 972 | 800 | NGÔ GIALINH</td>
+            </tr>
+            <tr>
+                <td><b>13</b></td>
+                <td>NGUYỄN THỊ MINH PHƯƠNG | 6/11/1978 | 25/1/1978 | 6 | 17 | 350 | 9 | 93 | 2 | 2 | 9 | 2 | 66 | 25 | 1650 | 4 | 1 | 7 | 8 | 418500 | 425328 | 23 | 00 | 500 | 328 | NGUYỄN THỊ MINH PHƯƠNG</td>
+            </tr>
+            <tr>
+                <td><b>14</b></td>
+                <td>HOÀNG ANH DŨNG | 21/9/1978 | 10/12/1977 | 5 | 30 | 258 | 7 | 101 | 7 | 3 | 7 | 10 | 189 | 120 | 22680 | 6 | 6 | 3 | 9 | 419604 | 426432 | 604 | 432 | HOÀNG ANH DŨNG</td>
+            </tr>
+            <tr>
+                <td><b>15</b></td>
+                <td>HOÀNG HẢI VINH | 3/6/2010 | 22/8/2009 | 9 | 9 | 14 | 16 | 53 | 2 | 4 | 6 | 1 | 18 | 176 | 3168 | 5 | 3 | 6 | 1 | 141732 | 148560 | 732 | 560 | HOÀNG HẢI VINH</td>
+            </tr>
+            <tr>
+                <td><b>16</b></td>
+                <td>HOÀNG THIÊN BẠCH ANH | 14/11/2015 | 2/2/2015 | 15 | 25 | 94 | 3 | 45 | 3 | 3 | 3 | 6 | 154 | 4 | 616 | 4 | 4 | 7 | 7 | 93972 | 100800 | 972 | 800 | HOÀNG THIÊN BẠCH ANH</td>
+            </tr>
+            <tr>
+                <td><b>17</b></td>
+                <td>TÔ KIM HUỆ | 9/8/1960 | 29/10/1959 | 11 | 17 | 284 | 17 | 96 | 3 | 5 | 7 | 5 | 72 | 290 | 20880 | 3 | 1 | 1 | 8 | 578412 | 585240 | 412 | 240 | TÔ KIM HUỆ</td>
+            </tr>
+            <tr>
+                <td><b>18</b></td>
+                <td>NGUYỄN TUẤN ANH | 23/10/1983 | 11/1/1983 | 11 | 33 | 74 | 3 | 87 | 3 | 3 | 3 | 9 | 230 | 11 | 2530 | 1 | 1 | 8 | 8 | 375012 | 381840 | 012 | 840 | NGUYỄN TUẤN ANH</td>
+            </tr>
+            <tr>
+                <td><b>19</b></td>
+                <td>NGUYỄN THẾ ANH | 24/3/2001 | 12/6/2000 | 0 | 27 | 318 | 8 | 50 | 1 | 1 | 8 | 11 | 72 | 72 | 5184 | 4 | 5 | 9 | 6 | 222324 | 229152 | 324 | 152 | NGUYỄN THẾ ANH</td>
+            </tr>
+            <tr>
+                <td><b>20</b></td>
+                <td>NGÔ THỊ MAI | 12/12/1948 | 2/3/1948 | 0 | 24 | 348 | 1 | 73 | 1 | 3 | 1 | 8 | 144 | 6 | 864 | 6 | 4 | 9 | 9 | 680604 | 687432 | 604 | 432 | NGÔ THỊ MAI</td>
+            </tr>
+            <tr>
+                <td><b>21</b></td>
+                <td>TÔ VIỆT HƯNG | 17/6/1996 | 6/9/1995 | 23 | 23 | 346 | 7 | 87 | 7 | 3 | 7 | 9 | 102 | 54 | 5508 | 5 | 6 | 6 | 3 | 264108 | 270936 | 108 | 936 | TÔ VIỆT HƯNG</td>
+            </tr>
+            <tr>
+                <td><b>22</b></td>
+                <td>TÔ THỊ HỒNG | 10/10/1964 | 30/12/1963 | 15 | 20 | 210 | 17 | 101 | 3 | 3 | 7 | 10 | 100 | 360 | 36000 | 1 | 6 | 8 | 9 | 541860 | 548688 | 860 | 688 | TÔ THỊ HỒNG</td>
+            </tr>
+            <tr>
+                <td><b>23</b></td>
+                <td>VŨ VĂN HIỆP | 24/4/1974 | 13/7/1973 | 1 | 28 | 156 | 7 | 89 | 7 | 5 | 7 | 11 | 96 | 91 | 8736 | 0 | 0 | 8 | 5 | 458268 | 465096 | 268 | 096 | VŨ VĂN HIỆP</td>
+            </tr>
+            <tr>
+                <td><b>24</b></td>
+                <td>NGUYỄN THỊ CHI | 8/2/1946 | 29/4/1945 | 21 | 10 | 222 | 18 | 82 | 4 | 5 | 8 | 4 | 16 | 116 | 1856 | 4 | 0 | 7 | 8 | 705516 | 712344 | 516 | 344 | NGUYỄN THỊ CHI</td>
+            </tr>
+            <tr>
+                <td><b>25</b></td>
+                <td>NGUYỄN TẤN BẮC | 30/11/1957 | 18/2/1957 | 9 | 41 | 268 | 3 | 105 | 3 | 7 | 3 | 1 | 330 | 36 | 11880 | 4 | 4 | 7 | 7 | 602004 | 608832 | 004 | 832 | NGUYỄN TẤN BẮC</td>
+            </tr>
+            <tr>
+                <td><b>26</b></td>
+                <td>NGUYỄN THỊ TÂM | 8/8/1954 | 27/10/1953 | 5 | 16 | 188 | 16 | 90 | 2 | 6 | 6 | 12 | 64 | 270 | 17280 | 3 | 1 | 1 | 8 | 631044 | 637872 | 044 | 872 | NGUYỄN THỊ TÂM</td>
+            </tr>
+            <tr>
+                <td><b>27</b></td>
+                <td>THÂN VĂN GIỮ  | 18/4/1955 | 7/7/1954 | 6 | 22 | 304 | 7 | 75 | 7 | 5 | 7 | 10 | 72 | 49 | 3528 | 0 | 0 | 8 | 5 | 624972 | 631800 | 972 | 800 | THÂN VĂN GIỮ </td>
+            </tr>
+            <tr>
+                <td><b>28</b></td>
+                <td>NGUYỄN THỊ BÌNH | 21/5/1958 | 9/8/1957 | 9 | 26 | 222 | 8 | 88 | 1 | 4 | 8 | 10 | 105 | 72 | 7560 | 2 | 3 | 4 | 1 | 597876 | 604704 | 876 | 704 | NGUYỄN THỊ BÌNH</td>
+            </tr>
+            <tr>
+                <td><b>29</b></td>
+                <td>THÂN THỊ BÍCH NGUYỆT | 21/5/1980 | 10/8/1979 | 7 | 26 | 304 | 7 | 88 | 7 | 4 | 7 | 10 | 105 | 80 | 8400 | 2 | 3 | 4 | 1 | 405012 | 411840 | 012 | 840 | THÂN THỊ BÍCH NGUYỆT</td>
+            </tr>
+            <tr>
+                <td><b>30</b></td>
+                <td>THÂN VĂN TUẤN | 21/5/1983 | 9/8/1982 | 10 | 26 | 154 | 8 | 84 | 1 | 7 | 8 | 6 | 105 | 72 | 7560 | 2 | 3 | 4 | 1 | 378732 | 385560 | 732 | 560 | THÂN VĂN TUẤN</td>
+            </tr>
+            <tr>
+                <td><b>31</b></td>
+                <td>THÂN YẾN NHI | 26/3/2010 | 14/6/2009 | 9 | 29 | 266 | 8 | 63 | 1 | 7 | 8 | 11 | 78 | 84 | 6552 | 4 | 5 | 9 | 6 | 143388 | 150216 | 388 | 216 | THÂN YẾN NHI</td>
+            </tr>
+            <tr>
+                <td><b>32</b></td>
+                <td>LÊ THỊ PHƯƠNG | 26/6/1990 | 14/9/1989 | 17 | 32 | 270 | 8 | 101 | 1 | 3 | 8 | 10 | 156 | 126 | 19656 | 5 | 6 | 6 | 3 | 316500 | 323328 | 500 | 328 | LÊ THỊ PHƯƠNG</td>
+            </tr>
+            <tr>
+                <td><b>33</b></td>
+                <td>NGUYỄN HOÀI NAM | 2/6/2004 | 22/8/2003 | 3 | 8 | 310 | 17 | 49 | 3 | 7 | 7 | 10 | 12 | 176 | 2112 | 5 | 3 | 6 | 1 | 194340 | 201168 | 340 | 168 | 3.0 | NGUYỄN HOÀI NAM | 357.0</td>
+            </tr>
+            <tr>
+                <td><b>34</b></td>
+                <td>NGUYỄN THỊ CHI | 8/2/1946 | 29/4/1945 | 21 | 10 | 222 | 18 | 82 | 4 | 5 | 8 | 4 | 16 | 116 | 1856 | 4 | 0 | 7 | 8 | 705516 | 712344 | 516 | 344</td>
+            </tr>
+            <tr>
+                <td><b>35</b></td>
+                <td>NGUYỄN THỊ CHI</td>
+            </tr>
+            <tr>
+                <td><b>36</b></td>
+                <td>8/2/1946</td>
+            </tr>
+            <tr>
+                <td><b>37</b></td>
+                <td>29/4/1945</td>
+            </tr>
+            <tr>
+                <td><b>38</b></td>
+                <td>21</td>
+            </tr>
+            <tr>
+                <td><b>39</b></td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td><b>40</b></td>
+                <td>222</td>
+            </tr>
+            <tr>
+                <td><b>41</b></td>
+                <td>18</td>
+            </tr>
+            <tr>
+                <td><b>42</b></td>
+                <td>82</td>
+            </tr>
+            <tr>
+                <td><b>43</b></td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td><b>44</b></td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td><b>45</b></td>
+                <td>8</td>
+            </tr>
+            <tr>
+                <td><b>46</b></td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td><b>47</b></td>
+                <td>16</td>
+            </tr>
+            <tr>
+                <td><b>48</b></td>
+                <td>116</td>
+            </tr>
+            <tr>
+                <td><b>49</b></td>
+                <td>1856</td>
+            </tr>
+            <tr>
+                <td><b>50</b></td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td><b>51</b></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td><b>52</b></td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td><b>53</b></td>
+                <td>8</td>
+            </tr>
+            <tr>
+                <td><b>54</b></td>
+                <td>705516</td>
+            </tr>
+            <tr>
+                <td><b>55</b></td>
+                <td>712344</td>
+            </tr>
+            <tr>
+                <td><b>56</b></td>
+                <td>516</td>
+            </tr>
+            <tr>
+                <td><b>57</b></td>
+                <td>344</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script>
+function timKiem() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let rows = document.getElementById("table-data").getElementsByTagName("tr");
+    for (let i = 0; i < rows.length; i++) {
+        let text = rows[i].textContent.toLowerCase();
+        rows[i].style.display = text.includes(input) ? "" : "none";
+    }
+}
+</script>
+<script src="bg-music.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hành Trình Cashflow của Nam</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; background: #f4f4f9; }
+        .box { background: white; padding: 15px; margin-bottom: 20px; border-radius: 8px; border-left: 5px solid #2ecc71; }
+        input { margin-bottom: 10px; width: 100%; padding: 8px; }
+    </style>
+
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 15px; line-height: 1.6; color: #333; background: #fff; }
+                    h1, h2, h3 { color: #0056b3; }
+                    table { border-collapse: collapse; width: 100%; margin-bottom: 15px; }
+                    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                    th { background-color: #f2f2f2; }
+                </style>
+                </head>
+<body>
+    <h1>Lộ trình Cashflow: Từ Con số 0 đến Tự do</h1>
+
+    <!-- Giai đoạn 1: Tích lũy -->
+    <div class="box">
+        <h3>1. Giai đoạn Tích lũy (Kiểm soát chi tiêu)</h3>
+        <input type="number" id="income" placeholder="Thu nhập hàng tháng (VNĐ)">
+        <input type="number" id="expense" placeholder="Chi phí cố định (VNĐ)">
+        <button onclick="calcSaving()">Tính khả năng tích lũy</button>
+        <p id="savingResult"></p>
+    </div>
+
+    <!-- Giai đoạn 2: Kinh doanh (Affiliate/Bán lẻ) -->
+    <div class="box">
+        <h3>2. Giai đoạn Kinh doanh (Đòn bẩy thời gian)</h3>
+        <input type="number" id="effort" placeholder="Số giờ làm việc mỗi ngày">
+        <input type="number" id="profit" placeholder="Lợi nhuận mỗi đơn hàng">
+        <button onclick="calcBusiness()">Tính tiềm năng thu nhập</button>
+        <p id="businessResult"></p>
+    </div>
+
+    <!-- Giai đoạn 3: Kim tứ đồ (Dòng tiền) -->
+    <div class="box">
+        <h3>3. Giai đoạn Dòng tiền (Kim Tứ Đồ)</h3>
+        <p>Mục tiêu: Thu nhập thụ động > Chi phí sống</p>
+        <input type="number" id="passive" placeholder="Thu nhập thụ động (Cho thuê, cổ tức)">
+        <button onclick="calcCashflow()">Kiểm tra trạng thái</button>
+        <p id="statusResult"></p>
+    </div>
+
+    <script>
+        function calcSaving() {
+            let s = document.getElementById('income').value - document.getElementById('expense').value;
+            document.getElementById('savingResult').innerText = "Số tiền tích lũy được: " + s.toLocaleString() + " VNĐ. Đây là vốn khởi nghiệp của bạn.";
+        }
+        function calcBusiness() {
+            let p = document.getElementById('effort').value * 2 * document.getElementById('profit').value;
+            document.getElementById('businessResult').innerText = "Tiềm năng thu nhập thêm: " + p.toLocaleString() + " VNĐ/ngày.";
+        }
+        function calcCashflow() {
+            let p = document.getElementById('passive').value;
+            let e = document.getElementById('expense').value;
+            let msg = (p >= e) ? "Chúc mừng! Bạn đã đạt tự do tài chính." : "Cần tăng thu nhập thụ động để đạt tự do tài chính.";
+            document.getElementById('statusResult').innerText = msg;
+        }
+    </script>
+</body>
+</html>
